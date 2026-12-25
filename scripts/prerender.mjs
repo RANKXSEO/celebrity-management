@@ -26,7 +26,14 @@ async function page(path) {
   const url = SITE + path, title = esc(seo.title), desc = esc(seo.description), noindex = seo.noindex || path === "/404";
   const image = (seo.jsonLd?.["@graph"] || []).find((x) => x.image)?.image || `${SITE}/og-image.png`;
   // One graph per page. The company is described once, page data refers to it.
-  const own = (seo.jsonLd?.["@graph"] || []).filter((x) => x["@type"] !== "Organization");
+  const plain = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\*\*/g, "");
+  const clean = (o) => (typeof o === "string" ? plain(o) : Array.isArray(o) ? o.map(clean) : o && typeof o === "object" ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, clean(v)])) : o);
+  const own = clean((seo.jsonLd?.["@graph"] || []).filter((x) => x["@type"] !== "Organization"));
+  if (path !== "/" && !own.some((x) => x["@type"] === "BreadcrumbList")) {
+    const name = (html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1].replace(/<[^>]+>/g, "").trim();
+    if (!own.length) own.push({ "@type": "WebPage", url, name, isPartOf: { "@id": `${SITE}/#website` } });
+    own.push({ "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: SITE }, { "@type": "ListItem", position: 2, name, item: url }] });
+  }
   const head = [
     `<title>${title}</title>`,
     `<meta name="description" content="${desc}">`,

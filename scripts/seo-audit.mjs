@@ -26,6 +26,9 @@ for (const f of files) {
   if (!h1[0]?.replace(/<[^>]+>/g, "").trim()) add("P0", p, "empty H1");
   if (h1.length !== 1) add("P1", p, `${h1.length} H1`);
   if (!noindex) {
+    if (/…/.test(title[0] + desc[0])) add("P1", p, "title or description cut off");
+    if (p !== "/" && !t.includes('"BreadcrumbList"')) add("P1", p, "no breadcrumb schema");
+    if (/\]\((\/|http)/.test(t.replace(/<style[\s\S]*?<\/style>/g, ""))) add("P1", p, "raw markdown link in page or schema");
     (titles[title[0]] ??= []).push(p); (descs[desc[0]] ??= []).push(p);
     if (title[0]?.length > 60) add("P2", p, `title ${title[0].length}: ${title[0]}`);
     if (desc[0]?.length > 160 || desc[0]?.length < 70) add("P2", p, `description ${desc[0]?.length}: ${desc[0]}`);

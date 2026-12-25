@@ -117,7 +117,7 @@ const ServicePage = () => {
                     <div className="w-8 h-8 rounded-full bg-gold/10 border border-gold/30 flex items-center justify-center flex-shrink-0 text-sm font-bold text-gold">{i + 1}</div>
                     <div>
                       <h3 className="font-body text-[15px] font-bold text-foreground mb-1">{step.step}</h3>
-                      <p className="text-sm text-muted-foreground leading-relaxed">{step.desc}</p>
+                      <ContentRenderer content={step.desc} className="text-sm text-muted-foreground leading-relaxed" />
                     </div>
                   </div>
                 ))}

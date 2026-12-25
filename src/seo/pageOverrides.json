@@ -156,7 +156,8 @@
     "title": "Reputation Monitoring and Protection for Public Figures"
   },
   "/who-we-serve/executives-ceos": {
-    "title": "Reputation Management for CEOs and Executives"
+    "title": "Reputation Management for CEOs and Executives",
+    "description": "Reputation management for CEOs and founders: search checks before deals, personal and company results kept apart, and crisis planning."
   },
   "/blog/ai-reputation-management": {
     "title": "AI Reputation Management: Fix What ChatGPT Says",
@@ -325,5 +326,41 @@
   "/blog/yelp-review-removal": {
     "title": "Yelp Review Removal: What Yelp Will Take Down",
     "description": "Which reviews Yelp removes, how its recommendation filter works, how to report one and how to answer an attack."
+  },
+  "/services/social-media-reputation": {
+    "description": "Monitoring and response on Instagram, X, TikTok, Reddit and YouTube for public figures: what we watch, what platforms remove and how we answer."
+  },
+  "/solutions/old-arrest-records-online": {
+    "description": "Old arrest records or mugshots on Google? What changes after a dismissal or expungement, who can remove the record and what to do first."
+  },
+  "/solutions/cancel-culture-reputation-repair": {
+    "description": "What to do during and after a cancel campaign: first response, search results, social media and the way back to work. Confidential help."
+  },
+  "/solutions/defamation-fake-news-removal": {
+    "description": "False claims about you online? Publisher corrections, platform reports, legal routes and search work, and when each one makes sense."
+  },
+  "/blog/celebrity-scandal-48-hour-playbook": {
+    "description": "A scandal just broke. A step-by-step plan for the first 48 hours: facts, roles, statement, social media and search results."
+  },
+  "/blog/10-celebrity-reputation-disasters": {
+    "description": "Ten public reputation disasters, the mistake behind each one and what a better first response could have looked like."
+  },
+  "/blog/surviving-cancel-culture": {
+    "description": "How public figures get through a cancel campaign: when to apologise, when to stay quiet and how to rebuild trust afterwards."
+  },
+  "/blog/digital-pr-for-reputation-management": {
+    "description": "How earned coverage in serious outlets changes what people find about you, how to earn it and which paid offers to avoid."
+  },
+  "/blog/celebrity-wikipedia-mistakes": {
+    "description": "Five mistakes that get celebrity Wikipedia pages flagged, reverted or deleted, and the disclosed way to request a correction."
+  },
+  "/blog/how-to-respond-to-negative-press": {
+    "description": "Negative article about you? When to ask for a correction, when to comment and when silence works better, with steps to follow."
+  },
+  "/blog/how-to-protect-your-online-reputation": {
+    "description": "Protect your name before a crisis: accurate profiles, monitoring, privacy checks and a contact plan you can set up now."
+  },
+  "/blog/wikipedia-notability-explained": {
+    "description": "What Wikipedia means by notability, which sources count for public figures and how to check whether an article has a chance."
   }
 }

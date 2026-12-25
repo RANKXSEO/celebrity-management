@@ -2,7 +2,7 @@
 
 Written by `npm run links` from the built pages. Do not edit by hand.
 
-105 pages, 8250 internal links, of these 2713 in texts and topic blocks. Broken rules: 0.
+105 pages, 8252 internal links, of these 2715 in texts and topic blocks. Broken rules: 0.
 
 ## Hubs
 
@@ -86,14 +86,14 @@ Written by `npm run links` from the built pages. Do not edit by hand.
 | /services/ai-search-reputation | ai search reputation | 42 | 70 | 33 | ai search reputation (16%) |
 | /services/celebrity-crisis-management | crisis management celebrities | 46 | 75 | 25 | crisis management (19%) |
 | /services/complaint-site-removal | complaint site removal | 12 | 16 | 11 | complaint site removal (31%) |
-| /services/content-suppression | content suppression services | 23 | 30 | 14 | content suppression (40%) |
+| /services/content-suppression | content suppression services | 24 | 31 | 15 | content suppression (39%) |
 | /services/court-records-removal | court record removal | 7 | 12 | 8 | court records removal (25%) |
 | /services/digital-pr-tier-one-placements | celebrity pr agency | 30 | 41 | 23 | tier-one digital pr placements (15%) |
 | /services/google-results-removal | google content removal | 33 | 46 | 20 | google content removal (24%) |
 | /services/google-review-removal | remove negative google reviews policy | 9 | 10 | 7 | google review removal (30%) |
 | /services/knowledge-panel-management | google knowledge panel management | 30 | 43 | 14 | knowledge panel (30%) |
 | /services/mugshot-removal | mugshot removal service | 11 | 15 | 9 | mugshot removal (47%) |
-| /services/negative-search-results | suppress negative search results | 78 | 134 | 34 | negative search result suppression (28%) |
+| /services/negative-search-results | suppress negative search results | 78 | 135 | 34 | negative search result suppression (27%) |
 | /services/news-article-removal | news article removal | 11 | 11 | 7 | remove news articles from google (27%) |
 | /services/people-search-removal | remove personal information from the internet | 13 | 22 | 14 | people-search removal (14%) |
 | /services/personal-reputation-management | personal reputation management services | 12 | 5 | 3 | /services/personal-reputation-management (60%) |
