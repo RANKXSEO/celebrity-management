@@ -16,7 +16,7 @@ const HUBS = ["/services", "/solutions", "/who-we-serve", "/blog"];
 
 const HUB_BLURBS: Record<string, string> = {
   "/services":
-    "Every reputation service we deliver — from Google suppression to AI search reputation — in one catalogue.",
+    "Every reputation service we deliver, from Google suppression to AI search reputation, in one catalogue.",
   "/solutions":
     "Every reputation problem type we handle, mapped to the exact solution framework we deploy.",
   "/who-we-serve":
@@ -33,22 +33,22 @@ const HubCrossLinks = ({ current }: HubCrossLinksProps) => {
       aria-label="Explore related hubs"
       className="mt-16 pt-10 border-t border-border"
     >
-      <h2 className="font-display text-xl font-bold mb-6 text-center">
+      <h2 className="font-display text-xl font-semibold mb-6">
         Explore the rest of our reputation knowledge base
       </h2>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-x-10 gap-y-8">
         {siblings.map((path) => (
           <div
             key={path}
-            className="bg-card border border-border rounded-sm p-6"
+            className="border-t-2 border-gold pt-4"
           >
-            <p className="text-sm text-muted-foreground leading-relaxed mb-3">
+            <p className="text-base text-muted-foreground leading-relaxed mb-2">
               {HUB_BLURBS[path]}
             </p>
             <SmartLink
               to={path}
               role="exact"
-              className="text-sm text-gold font-bold hover:text-gold-light"
+              className="text-link"
               
             />
           </div>

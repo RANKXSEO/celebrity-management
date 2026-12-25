@@ -8,7 +8,7 @@ const audiences = [
   { to: "/who-we-serve/executives-ceos", title: "CEOs & High-Profile Executives", desc: "Separating personal reputation from corporate brand. Board-level reputation risk management, activist investor campaigns, and media scrutiny during transactions" },
   { to: "/who-we-serve/politicians-public-officials", title: "Politicians & Public Officials", desc: "Opposition research countermeasures, election-cycle reputation defence, and managing media narratives during legislative or policy controversies" },
   { to: "/who-we-serve/reality-tv-personalities", title: "Reality TV Personalities", desc: "The aftermath of production narratives lasts years. We help manage the ongoing public attention, gossip site coverage, and social media commentary" },
-  { to: "/blog/reputation-management-for-high-profile-individuals", title: "High-Net-Worth Individuals & Public Figures", desc: "Authors, speakers, philanthropists, heirs, socialites — anyone whose name carries professional and personal value worth protecting" },
+  { to: "/blog/reputation-management-for-high-profile-individuals", title: "High-Net-Worth Individuals & Public Figures", desc: "Authors, speakers, philanthropists, heirs, socialites: anyone whose name carries professional and personal value worth protecting" },
 ];
 
 const WhoWeServeSection = () => (

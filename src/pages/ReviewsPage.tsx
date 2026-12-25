@@ -18,7 +18,7 @@ const ReviewsPage = () => {
             Celebrity Reputation Management Reviews
           </h1>
           <p className="text-primary-foreground/85 text-lg leading-relaxed mb-6 max-w-[600px] mx-auto">
-            Evaluate the evidence behind claims about <Link to="/services" className="text-gold hover:text-gold-light underline-offset-2 hover:underline">online reputation management services</Link>.
+            Evaluate the evidence behind claims about <Link to="/services" className="text-link">online reputation management services</Link>.
           </p>
           <p className="text-primary-foreground/70 text-[13px]">Client confidentiality does not replace verifiable evidence.</p>
         </div>
