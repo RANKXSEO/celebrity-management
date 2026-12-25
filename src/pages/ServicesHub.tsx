@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import PageLayout from "@/components/PageLayout";
 import HubIntro, { faqJsonLd } from "@/components/HubIntro";
+import RouteList from "@/components/RouteList";
 import HubCrossLinks from "@/components/HubCrossLinks";
 import { servicePages } from "@/data/servicePages";
 import CtaBanner from "@/components/CtaBanner";
@@ -47,41 +48,29 @@ const ServicesHub = () => {
   });
   return (
     <PageLayout>
-      <section className="bg-primary pt-[118px] pb-[clamp(52px,7vw,80px)]">
-        <div className="max-w-[800px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="font-display text-[clamp(2rem,4vw,3.5rem)] text-primary-foreground font-bold mb-4">
+      <section className="page-head">
+        <div className="wrap">
+          <h1 className="page-title">
             Celebrity Reputation Management Services
           </h1>
-          <p className="text-primary-foreground/85 text-lg leading-relaxed mb-6">
-            Comprehensive reputation management services designed exclusively for celebrities, athletes, and high-profile public figures. From <Link to="/services/negative-search-results" className="text-link">negative content suppression</Link> to <Link to="/services/celebrity-crisis-management" className="text-link">crisis management</Link>.
+          <p className="lede">
+            Every service, sorted by what it does to a page about you and by who has the last word on it. If a story is breaking, start with <Link to="/services/celebrity-crisis-management" className="text-link">crisis management</Link>. If it is an old one, start with <Link to="/services/negative-search-results" className="text-link">negative content suppression</Link>.
           </p>
-          <div className="flex items-center justify-center gap-3 flex-wrap">
-            <Link to="/free-consultation" className="btn btn-gold">
-              Get a Free Reputation Assessment
+          <div className="flex gap-3 flex-wrap">
+            <Link to="/free-consultation" className="btn btn-main">
+              Get a free reputation audit
             </Link>
           </div>
         </div>
       </section>
 
-      <section className="py-[clamp(52px,7vw,80px)] bg-background">
-        <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="band bg-background">
+        <div className="wrap">
           <HubIntro
             intro={HUB_INTRO}
            
             faqs={HUB_FAQS}>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {servicePages.map((svc, i) => (
-              <article key={svc.slug}>
-                <Link to={`/services/${svc.slug}`} className="block bg-card border border-border rounded-sm p-6 group h-full">
-                  <h2 className="font-body text-[16px] font-bold text-primary mb-2 group-hover:text-gold">{svc.title}</h2>
-                  <p className="text-sm text-ink-muted leading-relaxed mb-3">{svc.heroDesc.split(/(?<=[.!?])\s/)[0]}</p>
-                  <span className="text-sm font-semibold text-gold inline-flex items-center gap-1.5 group-hover:gap-2.5">
-                    Read about this service
-                  </span>
-                </Link>
-              </article>
-            ))}
-          </div>
+          <RouteList heading="h2" />
           </HubIntro>
 
           <HubCrossLinks current="/services" />

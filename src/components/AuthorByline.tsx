@@ -4,53 +4,30 @@ import { Link } from 'react-router-dom';
 
 interface Props {
   author?: string;
-  authorRole?: string;
   reviewedBy?: string;
   reviewerRole?: string;
   updated?: string;
-  published?: string;
 }
 
 const DEFAULT_AUTHOR = "CRM Editorial Team";
-const DEFAULT_AUTHOR_ROLE =
-  "Celebrity Reputation Management";
 const DEFAULT_REVIEWER = "";
 const DEFAULT_REVIEWER_ROLE = "";
 const DEFAULT_UPDATED = "";
 
+const long = (d: string) => new Date(d + (d.length === 10 ? "T00:00:00Z" : " UTC")).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+
 const AuthorByline = ({
   author = DEFAULT_AUTHOR,
-  authorRole = DEFAULT_AUTHOR_ROLE,
   reviewedBy = DEFAULT_REVIEWER,
   reviewerRole = DEFAULT_REVIEWER_ROLE,
   updated = DEFAULT_UPDATED,
-  published,
 }: Props) => {
   return (
-    <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6 border-y border-border py-4 mb-8 text-[13px]">
-      <div className="flex items-center gap-3">
-        <div>
-          <Link to="/about" className="font-bold text-foreground hover:text-gold">By {author}</Link>
-          <div className="text-muted-foreground text-[13px]">{authorRole}</div>
-        </div>
-      </div>
-      {updated && <div className="hidden sm:block w-px h-8 bg-border" aria-hidden="true" />}
-      <div className="text-[13px] text-muted-foreground">
-        {reviewedBy && <div>
-          <span className="font-semibold text-foreground/85">
-            Reviewed by:
-          </span>{" "}
-          {reviewedBy}{reviewerRole ? `, ${reviewerRole}` : ""}
-        </div>}
-        {updated && <div>
-          <span className="font-semibold text-foreground/85">
-            Last updated:
-          </span>{" "}
-          <time dateTime={updated}>{updated}</time>
-          {published ? <> · <span className="font-semibold text-foreground/85">Published:</span> <time dateTime={published}>{published}</time></> : null}
-        </div>}
-      </div>
-    </div>
+    <p className="mb-8 text-muted-foreground">
+      By the <Link to="/about" className="text-link">{author}</Link>
+      {updated && <>, updated <time dateTime={updated}>{long(updated)}</time></>}
+      {reviewedBy && <>, reviewed by {reviewedBy}{reviewerRole ? `, ${reviewerRole}` : ""}</>}
+    </p>
   );
 };
 

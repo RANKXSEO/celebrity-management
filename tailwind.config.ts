@@ -1,26 +1,22 @@
 import type { Config } from "tailwindcss";
 
 const c = (name: string) => `hsl(var(--${name}) / <alpha-value>)`;
+const family = ["Schibsted Grotesk", "Schibsted Fallback", "Arial", "sans-serif"];
 
 export default {
   content: ["./index.html", "./src/**/*.{ts,tsx}"],
   theme: {
     extend: {
-      fontSize: { sm: ["0.9375rem", "1.45"] },
-      fontFamily: {
-        display: ["Cormorant Garamond", "Cormorant Fallback", "Georgia", "serif"],
-        body: ["DM Sans", "DM Sans Fallback", "Arial", "sans-serif"],
-      },
+      fontSize: { sm: ["0.9375rem", "1.5"] },
+      fontFamily: { display: family, body: family },
       colors: {
-        border: c("border"), field: c("field"), background: c("background"), foreground: c("foreground"), card: c("card"), secondary: c("secondary"),
+        border: c("border"), field: c("field"), background: c("background"), foreground: c("foreground"), card: c("card"),
         primary: { DEFAULT: c("primary"), foreground: c("primary-foreground") },
         muted: { DEFAULT: c("muted"), foreground: c("muted-foreground") },
-        navy: { mid: c("navy-mid") },
-        gold: { DEFAULT: c("gold"), light: c("gold-light"), pale: c("gold-pale") },
-        ink: { muted: c("muted-foreground") },
+        accent: { DEFAULT: c("accent"), pale: c("accent-pale") },
       },
-      // Gold text changes with the ground it stands on, see index.css
-      textColor: { gold: { DEFAULT: c("gold-text"), light: c("gold-text-strong") } },
+      // Accent text changes with the ground it stands on, see index.css
+      textColor: { accent: { DEFAULT: c("accent-text"), strong: c("accent-text-strong") } },
     },
   },
 } satisfies Config;

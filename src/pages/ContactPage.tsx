@@ -46,18 +46,18 @@ const ContactPage = () => {
   });
   return (
     <PageLayout>
-      <section className="bg-primary pt-[118px] pb-[clamp(40px,5vw,64px)]">
-        <div className="max-w-[1120px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="page-head">
+        <div className="wrap">
           <h1 className="page-title">Contact us in confidence</h1>
-          <p className="mt-4 text-lg leading-relaxed text-primary-foreground/85 max-w-[60ch]">For something that is happening now, call. For everything else, write. A manager, lawyer or family member can contact us for you.</p>
-          <dl className="mt-8 grid md:grid-cols-[auto_1fr] gap-px max-w-[860px] bg-primary-foreground/20">
-            <div className="bg-primary pr-8 py-2"><dt className="text-primary-foreground/75">Crisis line</dt><dd><a href={TEL} className="font-display text-3xl font-semibold text-gold-light">{PHONE}</a></dd></div>
-            <div className="bg-primary md:pl-8 py-2"><dt className="text-primary-foreground/75">Email</dt><dd><a href={`mailto:${EMAIL}`} className="inline-block py-1.5 text-gold-light underline break-words">{EMAIL.split("@")[0]}@<wbr />{EMAIL.split("@")[1]}</a></dd></div>
+          <p className="lede">For something that is happening now, call. For everything else, write. A manager, lawyer or family member can contact us for you.</p>
+          <dl className="mt-9 flex flex-wrap gap-x-16 gap-y-5">
+            <div><dt className="text-muted-foreground">Crisis line</dt><dd><a href={TEL} className="text-3xl font-extrabold tracking-[-0.03em] text-accent">{PHONE}</a></dd></div>
+            <div><dt className="text-muted-foreground">Email</dt><dd><a href={`mailto:${EMAIL}`} className="text-link inline-block py-1.5 text-lg break-words">{EMAIL.split("@")[0]}@<wbr />{EMAIL.split("@")[1]}</a></dd></div>
           </dl>
         </div>
       </section>
-      <section className="py-[clamp(48px,6vw,80px)] bg-background">
-        <div className="max-w-[1120px] mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1fr_1.35fr] gap-10 lg:gap-16">
+      <section className="band bg-background">
+        <div className="wrap grid lg:grid-cols-[1fr_1.35fr] gap-10 lg:gap-16">
           <div>
             <h2 className="section-title">What happens next</h2>
             <AuditSteps />

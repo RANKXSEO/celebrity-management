@@ -17,14 +17,14 @@ const hash = (s) => createHash("sha256").update(s).digest("hex").slice(0, 16);
 // The styles a page needs go into its HTML, so it is drawn from the first response. The full file follows without blocking.
 const css = new Beasties({ path: DIST, publicPath: "/", preload: "media", pruneSource: false, inlineFonts: true, preloadFonts: false, reduceInlineStyles: false, logLevel: "error" });
 const assets = readdirSync(join(DIST, "assets"));
-const fonts = [/^dm-sans-.*\.woff2$/, /^cormorant-(?!italic).*\.woff2$/].map((re) => assets.find((f) => re.test(f)));
+const fonts = [/^schibsted-.*\.woff2$/].map((re) => assets.find((f) => re.test(f)));
 if (fonts.some((f) => !f)) throw new Error("Font file missing");
 
 async function page(path) {
   const { html, seo } = renderPage(path);
   if (!seo.title || (html.match(/<h1/g) || []).length !== 1) throw new Error(`Incomplete page: ${path}`);
   const url = SITE + path, title = esc(seo.title), desc = esc(seo.description), noindex = seo.noindex || path === "/404";
-  const image = (seo.jsonLd?.["@graph"] || []).find((x) => x.image)?.image || `${SITE}/og-image.png`;
+  const image = (seo.jsonLd?.["@graph"] || []).find((x) => x.image)?.image || `${SITE}/og-image.png?v=2`;
   // One graph per page. The company is described once, page data refers to it.
   const plain = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\*\*/g, "");
   const clean = (o) => (typeof o === "string" ? plain(o) : Array.isArray(o) ? o.map(clean) : o && typeof o === "object" ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, clean(v)])) : o);

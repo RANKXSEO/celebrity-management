@@ -1,44 +1,46 @@
 import CtaPair from "./CtaPair";
 
-/** What a name search can look like, and which route each kind of result takes. Shown as an example, not as a client result. */
-const results = [
-  { source: "Tabloid", title: "Old story about [your name], repeated for years", route: "Outrank", why: "Lawful reporting stays online. Better pages compete with it." },
-  { source: "People-search site", title: "[Your name]: home address, phone, relatives", route: "Remove", why: "Opt-out at the source, privacy report to Google." },
-  { source: "Wikipedia", title: "[Your name], with an unsourced claim", route: "Correct", why: "Disclosed request with independent sources." },
-  { source: "AI answer", title: "“[Your name] is best known for the controversy…”", route: "Fix the source", why: "Models repeat what they cite, so we start there." },
-];
-
+/** A search page for a name, marked up like a proof. An illustration, not a client result. */
 const HeroSection = () => (
-  <section className="bg-primary pt-[70px]" aria-label="Introduction">
-    <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20 grid lg:grid-cols-[1.05fr_1fr] gap-12 lg:gap-16 items-center">
+  <section className="bg-card pt-[72px] overflow-hidden" aria-label="Introduction">
+    <div className="wrap grid lg:grid-cols-[1.02fr_1fr] gap-x-14 gap-y-12 items-center py-[clamp(44px,6vw,96px)]">
       <div>
-        <h1 className="font-display text-primary-foreground font-medium text-[clamp(2.6rem,5.6vw,4.6rem)] leading-[0.98]">
-          Celebrity reputation management for public figures
-        </h1>
-        <p className="mt-6 text-lg leading-relaxed text-primary-foreground/85 max-w-[36rem]">
-          People search your name before they cast you, sign you or invest in you. We find out what they see, remove what qualifies for removal, correct what is wrong and build pages that compete with the rest.
-        </p>
+        <h1 className="text-[clamp(2.5rem,5.3vw,4.35rem)] font-extrabold leading-[0.98] tracking-[-0.045em]">Celebrity reputation management for public figures</h1>
+        <p className="lede mt-6 max-w-[33rem]">Your name gets searched before you are cast, signed or funded. We take down what can come down, correct what is wrong and put accurate pages ahead of the rest.</p>
         <div className="mt-8"><CtaPair /></div>
-        <p className="mt-5 text-[15px] text-primary-foreground/75">Free and confidential. NDA available before you share details.</p>
+        <p className="mt-4 text-[15px] text-muted-foreground">Free and confidential. NDA available before you share details.</p>
       </div>
 
-      <figure className="record">
-        <figcaption className="flex items-baseline justify-between gap-4 pb-3 text-[15px] text-primary-foreground/75">
-          <span>What a search for your name can show</span><span>Route</span>
-        </figcaption>
-        <ol>
-          {results.map((r) => (
-            <li key={r.source} className="grid grid-cols-[1fr_auto] gap-x-5 border-t border-primary-foreground/20 py-4">
-              <div>
-                <p className="text-sm text-primary-foreground/70">{r.source}</p>
-                <p className="mt-0.5 text-[17px] leading-snug text-primary-foreground">{r.title}</p>
-                <p className="mt-1 text-[15px] leading-snug text-primary-foreground/70">{r.why}</p>
-              </div>
-              <p className="font-display italic text-[1.6rem] leading-tight text-gold-light text-right">{r.route}</p>
+      <figure>
+        <div className="proof bg-white rounded-[6px] border border-border px-5 sm:px-7 py-6">
+          <p className="flex items-center gap-3 border border-field/60 rounded-full px-4 py-2.5 text-[17px]">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><circle cx="6.5" cy="6.5" r="5" /><path d="m10.5 10.5 4 4" /></svg>
+            your name
+          </p>
+          <ol className="mt-2">
+            <li className="py-4 border-b border-border">
+              <p className="text-sm text-muted-foreground">people-search site</p>
+              <p className="text-[18px] font-semibold leading-snug"><del>Your Name: home address, phone, relatives</del></p>
+              <p className="proof-note mt-2">Taken down. Opt-out at the source, then a privacy request to Google.</p>
             </li>
-          ))}
-        </ol>
-        <p className="border-t border-primary-foreground/20 pt-3 text-sm text-primary-foreground/70">Example results. Google, publishers and editors make the final decision.</p>
+            <li className="py-4 border-b border-border">
+              <p className="text-sm text-muted-foreground">encyclopedia</p>
+              <p className="text-[18px] font-semibold leading-snug">Your Name, <del>former</del> <ins>current</ins> host and producer</p>
+              <p className="proof-note mt-2">Corrected. Disclosed request with an independent source.</p>
+            </li>
+            <li className="py-4 border-b border-border">
+              <p className="text-sm text-muted-foreground">magazine</p>
+              <p className="text-[18px] leading-snug"><ins>Interview: Your Name on the new season</ins></p>
+              <p className="proof-note mt-2">New. Coverage that an editor chose to publish.</p>
+            </li>
+            <li className="pt-4">
+              <p className="text-sm text-muted-foreground">gossip site</p>
+              <p className="text-[18px] font-semibold leading-snug text-muted-foreground">The 2014 story everyone still clicks</p>
+              <p className="proof-note mt-2">Still online, because it was accurate. Now further down.</p>
+            </li>
+          </ol>
+        </div>
+        <figcaption className="mt-3 text-sm text-muted-foreground">Illustration. Publishers, platforms and Google decide on every request.</figcaption>
       </figure>
     </div>
   </section>

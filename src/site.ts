@@ -28,7 +28,7 @@ document.querySelectorAll<HTMLFormElement>("form[data-enquiry]").forEach((form) 
       const body = await res.json().catch(() => ({}));
       if (!res.ok || !body.success) throw new Error(body.error);
       const done = document.createElement("div");
-      done.className = "bg-card border-2 border-gold p-8";
+      done.className = "bg-card border-2 border-accent p-8";
       done.tabIndex = -1;
       done.setAttribute("role", "status");
       done.innerHTML = '<h2 class="font-display text-3xl font-semibold">Your request was sent</h2><p class="mt-3 text-lg">We will read it and reply by email. If something changes in the meantime, call <a class="text-link" href="tel:+16462224346">(646) 222-4346</a>.</p>';

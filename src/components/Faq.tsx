@@ -5,7 +5,7 @@ const Faq = ({ items }: { items: { q: string; a: string }[] }) => (
   <div className="border-t border-border">
     {items.map((f) => (
       <details key={f.q} className="faq border-b border-border">
-        <summary className="flex items-start justify-between gap-4 py-4 text-[17px] font-semibold leading-snug text-foreground hover:text-gold">
+        <summary className="flex items-start justify-between gap-4 py-4 text-[17px] font-semibold leading-snug text-foreground hover:text-accent">
           {f.q}
           <span className="faq-mark" aria-hidden="true" />
         </summary>

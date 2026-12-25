@@ -2,7 +2,9 @@ import PageLayout from "@/components/PageLayout";
 import HeroSection from "@/components/HeroSection";
 import ProblemsSection from "@/components/ProblemsSection";
 import ServicesSection from "@/components/ServicesSection";
-import TopicalAuthoritySection from "@/components/TopicalAuthoritySection";
+import CommitmentsSection from "@/components/CommitmentsSection";
+import CrisisBand from "@/components/CrisisBand";
+import LimitsSection from "@/components/LimitsSection";
 import WhoWeServeSection from "@/components/WhoWeServeSection";
 import ProcessSection from "@/components/ProcessSection";
 import BlogPreview from "@/components/BlogPreview";
@@ -16,7 +18,7 @@ const jsonLd = { "@context": "https://schema.org", "@graph": [
   faqJsonLd(faqs),
 ] };
 
-// Order follows the visitor: promise, own problem, service, fit, process, doubts, request.
+// Order follows the visitor: promise, terms, own problem, emergency, routes, plan, fit, limits, reading, doubts, request.
 const Index = () => {
   usePageSEO({
     title: "Celebrity Reputation Management Agency | ORM for Public Figures",
@@ -27,11 +29,13 @@ const Index = () => {
   return (
     <PageLayout>
       <HeroSection />
+      <CommitmentsSection />
       <ProblemsSection />
+      <CrisisBand />
       <ServicesSection />
-      <WhoWeServeSection />
-      <TopicalAuthoritySection />
       <ProcessSection />
+      <WhoWeServeSection />
+      <LimitsSection />
       <BlogPreview />
       <FaqSection />
       <ContactSection />

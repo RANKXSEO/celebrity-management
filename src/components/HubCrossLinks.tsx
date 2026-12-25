@@ -15,45 +15,23 @@ interface HubCrossLinksProps {
 const HUBS = ["/services", "/solutions", "/who-we-serve", "/blog"];
 
 const HUB_BLURBS: Record<string, string> = {
-  "/services":
-    "Every reputation service we deliver — from Google suppression to AI search reputation — in one catalogue.",
-  "/solutions":
-    "Every reputation problem type we handle, mapped to the exact solution framework we deploy.",
-  "/who-we-serve":
-    "Industry-specialised playbooks for actors, musicians, athletes, executives, politicians, creators, and reality TV.",
-  "/blog":
-    "In-depth guides on crisis response, Google suppression, Wikipedia, Knowledge Panel, and AI search reputation.",
+  "/services": "Sorted by what each one does to a page: take down, correct, outrank, respond.",
+  "/solutions": "Start from the problem: leaks, false claims, old arrests, a scandal that will not fade.",
+  "/who-we-serve": "What matters for actors, musicians, athletes, creators, executives and politicians.",
+  "/blog": "Guides with links to the policies and primary sources behind them.",
 };
 
 const HubCrossLinks = ({ current }: HubCrossLinksProps) => {
   const siblings = HUBS.filter((h) => h !== current && anchorMap[h]);
 
   return (
-    <section
-      aria-label="Explore related hubs"
-      className="mt-16 pt-10 border-t border-border"
-    >
-      <h2 className="font-display text-xl font-bold mb-6 text-center">
-        Explore the rest of our reputation knowledge base
-      </h2>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-        {siblings.map((path) => (
-          <div
-            key={path}
-            className="bg-card border border-border rounded-sm p-6"
-          >
-            <p className="text-sm text-muted-foreground leading-relaxed mb-3">
-              {HUB_BLURBS[path]}
-            </p>
-            <SmartLink
-              to={path}
-              role="exact"
-              className="text-sm text-gold font-bold hover:text-gold-light"
-              
-            />
-          </div>
-        ))}
-      </div>
+    <section aria-label="Explore related hubs" className="mt-16 grid md:grid-cols-3 gap-x-10">
+      {siblings.map((path) => (
+        <div key={path} className="link-list border-t border-border py-6">
+          <SmartLink to={path} role="exact" className="text-link text-xl font-bold" />
+          <p className="mt-1 leading-relaxed text-muted-foreground">{HUB_BLURBS[path]}</p>
+        </div>
+      ))}
     </section>
   );
 };

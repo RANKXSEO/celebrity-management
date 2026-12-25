@@ -279,6 +279,30 @@ export const anchorMap: Record<string, AnchorTarget> = {
   }),
 
   // ---------------- BLOG PILLARS ----------------
+  "/blog/10-celebrity-reputation-disasters": t("/blog/10-celebrity-reputation-disasters", "blog", {
+    exact: ["celebrity reputation disasters"],
+    partial: ["ten public mistakes and what they cost", "what went wrong in ten known cases"],
+    branded: ["our list of reputation disasters", "our review of ten public failures"],
+    generic: ["learn from other cases", "ten cases to learn from"],
+  }),
+  "/blog/how-to-fix-bad-reputation": t("/blog/how-to-fix-bad-reputation", "blog", {
+    exact: ["how to fix a bad reputation"],
+    partial: ["steps to repair a damaged name", "fixing a bad reputation step by step"],
+    branded: ["our repair steps for public figures", "our step-by-step repair guide"],
+    generic: ["where to start with a damaged name", "first steps for repair"],
+  }),
+  "/blog/how-to-respond-to-negative-press": t("/blog/how-to-respond-to-negative-press", "blog", {
+    exact: ["how to respond to negative press"],
+    partial: ["answering a bad article", "when to answer the press and when not to"],
+    branded: ["our guide to negative press", "our advice for press replies"],
+    generic: ["before you answer a journalist", "reply or stay silent"],
+  }),
+  "/blog/online-reputation-management-strategies": t("/blog/online-reputation-management-strategies", "blog", {
+    exact: ["online reputation management strategies"],
+    partial: ["strategies for a name search", "which reputation strategies hold up"],
+    branded: ["our strategy guide", "our working strategies"],
+    generic: ["compare the strategies", "pick a strategy"],
+  }),
   "/blog/online-reputation-management-complete-guide": t("/blog/online-reputation-management-complete-guide", "blog", {
     exact: ["online reputation management guide"],
     partial: ["the complete ORM playbook", "how online reputation management works end to end"],

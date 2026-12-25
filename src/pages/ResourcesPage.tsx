@@ -43,55 +43,48 @@ const ResourcesPage = () => {
   });
   return (
     <PageLayout>
-      <section className="bg-primary pt-[118px] pb-[clamp(52px,7vw,80px)]">
-        <div className="max-w-[800px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="font-display text-[clamp(2rem,4vw,3.5rem)] text-primary-foreground font-bold mb-4">
+      <section className="page-head">
+        <div className="wrap">
+          <h1 className="page-title">
             Celebrity Reputation Resources
           </h1>
-          <p className="text-primary-foreground/85 text-lg leading-relaxed">
+          <p className="lede">
             Free guides, checklists, and expert insights to help you understand and protect your online reputation.
           </p>
         </div>
       </section>
 
-      <section className="py-[clamp(52px,7vw,80px)] bg-background">
-        <div className="max-w-[1000px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="band bg-background">
+        <div className="wrap">
           <HubIntro intro={HUB_INTRO} faqs={HUB_FAQS} />
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-12">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-10 mb-12">
 
             {[
               {
                 to: "/blog/what-is-celebrity-reputation-management",
                 title: "The Complete Guide to Celebrity Reputation Management (2026)",
                 desc: "A starting point for search suppression, eligible removal, crisis communications and provider selection, with links to more detailed guides.",
-                tag: "Cornerstone Guide",
               },
               {
                 to: "/blog/first-48-hours-celebrity-crisis",
                 title: "The 48-Hour Crisis Checklist",
                 desc: "A step-by-step action plan for the first 48 hours after a reputation crisis. What to do, who to call, what to avoid. Save it before you need it — because when you need it, you won't have time to search.",
-                tag: "Crisis Guide",
               },
               {
                 to: "/blog/celebrity-reputation-management-cost",
                 title: "How Much Does Celebrity Reputation Management Cost?",
                 desc: "Compare scope, deliverables, fee models, response hours and asset ownership before signing. No unsupported market averages or invented agency rates.",
-                tag: "Pricing Guide",
               },
               {
                 to: "/blog/signs-you-need-reputation-management",
                 title: "10 Warning Signs You Need a Reputation Manager",
                 desc: "Not sure if you need professional help? These ten indicators — from what Google shows to what AI says about you — help you assess whether your reputation requires intervention.",
-                tag: "Self-Assessment",
               },
             ].map((item, i) => (
               <div key={item.to}>
-                <Link to={item.to} className="block bg-card border border-border rounded-sm p-6 group h-full">
-                  <div className="flex items-center gap-2 mb-3">
-                    <span className="text-[13px] font-bold tracking-[0.1em] text-gold bg-gold/10 px-2 py-0.5 rounded-full">{item.tag}</span>
-                  </div>
-                  <h2 className="font-body text-lg font-bold text-foreground group-hover:text-gold mb-2">{item.title}</h2>
+                <Link to={item.to} className="block border-t border-border pt-5 pb-7 group h-full">
+                  <h2 className="text-xl text-foreground group-hover:text-accent mb-2">{item.title}</h2>
                   <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
                 </Link>
               </div>
@@ -100,33 +93,33 @@ const ResourcesPage = () => {
 
           {/* Topic clusters */}
           <h2 className="font-display text-2xl font-bold mb-6">Browse by Topic</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-12">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-x-10 mb-12">
             {[
               { title: "Crisis Management", links: [
                 { to: "/blog/first-48-hours-celebrity-crisis", label: "The first 48 hours after a story breaks" },
                 { to: "/blog/surviving-cancel-culture", label: "How to survive a cancel culture attack" },
                 { to: "/blog/social-media-crisis-guide", label: "Social media crisis management guide" },
-                { to: "/services/celebrity-crisis-management", label: "Our crisis management services →" },
+                { to: "/services/celebrity-crisis-management", label: "Our crisis management services" },
               ]},
               { title: "Google & Search Results", links: [
                 { to: "/blog/how-long-suppress-negative-google", label: "How long to suppress negative results" },
                 { to: "/blog/google-knowledge-panel-guide", label: "Knowledge Panel complete guide" },
                 { to: "/blog/old-tabloid-articles-ranking", label: "Why old tabloid articles keep ranking" },
-                { to: "/services/negative-search-results", label: "Our suppression services →" },
+                { to: "/services/negative-search-results", label: "Our suppression services" },
               ]},
               { title: "Wikipedia & AI Search", links: [
                 { to: "/blog/how-to-get-wikipedia-page", label: "Getting a Wikipedia page" },
                 { to: "/blog/what-chatgpt-says-about-you", label: "What does ChatGPT say about you?" },
                 { to: "/blog/wikipedia-notability-explained", label: "Wikipedia notability explained" },
-                { to: "/services/ai-search-reputation", label: "Our AI search services →" },
+                { to: "/services/ai-search-reputation", label: "Our AI search services" },
               ]},
             ].map((cluster) => (
-              <div key={cluster.title} className="bg-card border border-border rounded-sm p-5">
-                <h3 className="font-body font-bold text-foreground mb-3">{cluster.title}</h3>
+              <div key={cluster.title} className="border-t border-border py-5">
+                <h3 className="text-lg text-foreground mb-3">{cluster.title}</h3>
                 <ul className="space-y-2">
                   {cluster.links.map((link) => (
                     <li key={link.to}>
-                      <Link to={link.to} className="text-sm text-gold hover:text-gold-light">{link.label}</Link>
+                      <Link to={link.to} className="text-link">{link.label}</Link>
                     </li>
                   ))}
                 </ul>

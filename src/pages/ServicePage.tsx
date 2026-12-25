@@ -1,9 +1,9 @@
 import { useMemo } from "react";
 import { useParams, Link } from "react-router-dom";
 import PageLayout from "@/components/PageLayout";
+import LinkRow from "@/components/LinkRow";
 import ContentRenderer from "@/components/ContentRenderer";
 import TableOfContents from "@/components/TableOfContents";
-import AuthorByline, { DEFAULT_UPDATED } from "@/components/AuthorByline";
 import RelatedLinks from "@/components/RelatedLinks";
 import Crumbs from "@/components/Crumbs";
 import CtaPair from "@/components/CtaPair";
@@ -78,30 +78,29 @@ const ServicePage = () => {
       ]
     : [];
 
-  if (!page) return <PageLayout><div className="pt-32 pb-20 text-center"><h1 className="font-display text-3xl">Service not found</h1><Link to="/services" className="text-gold mt-4 inline-block">← Back to all services</Link></div></PageLayout>;
+  if (!page) return <PageLayout><div className="pt-32 pb-20 text-center"><h1 className="font-display text-3xl">Service not found</h1><Link to="/services" className="text-accent mt-4 inline-block">← Back to all services</Link></div></PageLayout>;
 
 
   return (
     <PageLayout>
       {/* Hero */}
-      <section className="bg-primary pt-[118px] pb-[clamp(52px,7vw,80px)]">
-        <div className="max-w-[800px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="page-head">
+        <div className="wrap">
           <Crumbs hub="/services" label="Services" here={page.h1} />
-          <h1 className="font-display text-[clamp(2rem,4vw,3rem)] text-primary-foreground font-bold mb-4">{page.h1}</h1>
-          <p className="text-primary-foreground/85 text-lg leading-relaxed mb-8">{page.heroDesc}</p>
+          <h1 className="page-title">{page.h1}</h1>
+          <p className="lede">{page.heroDesc}</p>
           <CtaPair />
         </div>
       </section>
 
       {/* Content sections */}
-      <section className="py-[clamp(52px,7vw,80px)] bg-background">
-        <div className="max-w-[800px] mx-auto px-4 sm:px-6 lg:px-8">
-          <AuthorByline updated={DEFAULT_UPDATED} />
+      <section className="band bg-background">
+        <div className="wrap article">
           <TableOfContents headings={tocHeadings} />
 
           {page.sections.map((sec, i) => (
             <div key={i} className="mb-10">
-              <h2 id={slugifyHeading(sec.title)} className="font-display text-[clamp(1.5rem,2.5vw,2rem)] mb-3 scroll-mt-24">{sec.title}</h2>
+              <h2 id={slugifyHeading(sec.title)} className="font-display mb-3 scroll-mt-24">{sec.title}</h2>
               {sec.content.split('\n\n').map((paragraph, j) => <ContentRenderer key={j} content={paragraph} className="text-muted-foreground text-base leading-relaxed mb-4" />)}
             </div>
           ))}
@@ -109,14 +108,14 @@ const ServicePage = () => {
           {/* Process steps */}
           {page.process && (
             <div className="mb-12">
-              <h2 id={slugifyHeading("Our Process")} className="font-display text-[clamp(1.5rem,2.5vw,2rem)] mb-6 scroll-mt-24">Our Process</h2>
+              <h2 id={slugifyHeading("Our Process")} className="font-display mb-6 scroll-mt-24">Our Process</h2>
 
-              <div className="space-y-4">
+              <div>
                 {page.process.map((step, i) => (
-                  <div key={i} className="flex items-start gap-4 bg-card border border-border rounded-sm p-5">
-                    <div className="w-8 h-8 rounded-full bg-gold/10 border border-gold/30 flex items-center justify-center flex-shrink-0 text-sm font-bold text-gold">{i + 1}</div>
+                  <div key={i} className="flex items-start gap-4 border-t border-border py-5">
+                    <div className="w-6 flex-shrink-0 text-lg font-extrabold text-accent">{i + 1}</div>
                     <div>
-                      <h3 className="font-body text-[15px] font-bold text-foreground mb-1">{step.step}</h3>
+                      <h3 className="text-lg text-foreground mb-1">{step.step}</h3>
                       <ContentRenderer content={step.desc} className="text-sm text-muted-foreground leading-relaxed" />
                     </div>
                   </div>
@@ -125,17 +124,15 @@ const ServicePage = () => {
             </div>
           )}
 
-          <aside className="border-l-4 border-gold bg-card px-6 py-5 mb-12">
+          <aside className="bg-card p-6 sm:p-8 mb-12">
             <h2 className="font-display text-2xl font-semibold">Not sure this is the right service?</h2>
             <p className="mt-1.5 mb-4 text-muted-foreground">The free audit tells you which routes apply to your links, and which do not. Comparing providers? Read <Link to="/reviews" className="text-link">{["how to check reputation management reviews", "what to verify before you hire", "how to judge a claimed result"][servicePages.indexOf(page) % 3]}</Link> first.</p>
-            <Link to="/free-consultation" className="btn btn-gold">Check my case for free</Link>
+            <Link to="/free-consultation" className="btn btn-main">Check my case for free</Link>
           </aside>
 
           {/* Related services */}
           {page.relatedServices.length > 0 && (
-            <div className="bg-card border border-border rounded-sm p-6 mb-10">
-              <h3 className="font-display text-xl font-bold mb-3">Related Reputation Management Services</h3>
-              <ul className="space-y-2">
+            <LinkRow title="Often combined with">
                 {page.relatedServices.map((rs) => (
                   <li key={rs.slug}>
                     <Link to={`/services/${rs.slug}`} className="text-link">
@@ -143,15 +140,12 @@ const ServicePage = () => {
                     </Link>
                   </li>
                 ))}
-              </ul>
-            </div>
+              </LinkRow>
           )}
 
           {/* Related blog posts */}
           {page.relatedBlog.length > 0 && (
-            <div className="bg-card border border-border rounded-sm p-6 mb-10">
-              <h3 className="font-display text-xl font-bold mb-3">Expert Guides</h3>
-              <ul className="space-y-2">
+            <LinkRow title="Guides">
                 {page.relatedBlog.map((rb) => (
                   <li key={rb.slug}>
                     <Link to={`/blog/${rb.slug}`} className="text-link">
@@ -159,8 +153,7 @@ const ServicePage = () => {
                     </Link>
                   </li>
                 ))}
-              </ul>
-            </div>
+              </LinkRow>
           )}
 
           {/* FAQ */}
@@ -173,7 +166,7 @@ const ServicePage = () => {
 
           {/* Reverse-silo: same-silo siblings + equity up to hub */}
           <RelatedLinks
-            title="Other Reputation Management Services"
+            title="Other services"
             siblings={neighbours(servicePages, page.slug)
               .map(s => `/services/${s.slug}`)}
             hubUp={{ to: "/services" }}

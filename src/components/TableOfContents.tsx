@@ -19,7 +19,7 @@ const TableOfContents = ({ headings, label = "On this page" }: Props) => {
       <nav aria-label="Table of contents">
         <ol className="pb-4 sm:columns-2 gap-8">
           {headings.map((h) => (
-            <li key={h} className="break-inside-avoid"><a href={`#${slugifyHeading(h)}`} className="inline-block py-1.5 leading-snug text-muted-foreground underline decoration-border underline-offset-4 hover:text-gold">{h}</a></li>
+            <li key={h} className="break-inside-avoid"><a href={`#${slugifyHeading(h)}`} className="inline-block py-1.5 leading-snug text-muted-foreground underline decoration-border underline-offset-4 hover:text-accent">{h}</a></li>
           ))}
         </ol>
       </nav>

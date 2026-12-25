@@ -1,7 +1,6 @@
 import { ReactNode } from "react";
 import Faq from "@/components/Faq";
 import ContentRenderer from "@/components/ContentRenderer";
-import AuthorByline, { DEFAULT_UPDATED } from "@/components/AuthorByline";
 import { slugifyHeading } from "@/lib/slugify";
 
 interface HubIntroProps {
@@ -18,23 +17,22 @@ interface HubIntroProps {
 const HubIntro = ({ intro, sections, faqs, children }: HubIntroProps) => {
   return (
     <>
-      <div className="max-w-[800px] mx-auto mb-12">
-        <AuthorByline updated={DEFAULT_UPDATED} />
-        <ContentRenderer content={intro} className="text-muted-foreground text-base leading-relaxed" />
+      <div className="max-w-[760px] mb-12">
+        <ContentRenderer content={intro} className="text-muted-foreground text-lg leading-relaxed" />
       </div>
 
       {sections && sections.map((s, i) => (
-        <div key={i} className="max-w-[800px] mx-auto mb-10">
+        <div key={i} className="max-w-[760px] mb-10">
           <h2 id={slugifyHeading(s.title)} className="font-display text-[clamp(1.5rem,2.5vw,2rem)] mb-3 scroll-mt-24">{s.title}</h2>
-          <ContentRenderer content={s.content} className="text-muted-foreground text-base leading-relaxed" />
+          <ContentRenderer content={s.content} className="text-muted-foreground text-lg leading-relaxed" />
         </div>
       ))}
 
       {children}
 
       {faqs && faqs.length > 0 && (
-        <div className="max-w-[800px] mx-auto mb-12 mt-12">
-          <h2 id={slugifyHeading("Frequently Asked Questions")} className="font-display text-2xl font-bold mb-4 scroll-mt-24">Frequently Asked Questions</h2>
+        <div className="max-w-[760px] mb-12 mt-12">
+          <h2 id={slugifyHeading("Frequently Asked Questions")} className="font-display text-[clamp(1.5rem,2.4vw,1.95rem)] mb-5 scroll-mt-24">Frequently Asked Questions</h2>
           <Faq items={faqs} />
         </div>
       )}

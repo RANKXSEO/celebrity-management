@@ -5,7 +5,7 @@ import { AppRoutes, redirects } from "../routes";
 import { servicePages } from "../data/servicePages";
 import { solutionPages } from "../data/solutionPages";
 import { audiencePages } from "../data/audiencePages";
-import { blogPosts } from "../pages/BlogHub";
+import { blogPosts } from "../data/blogPosts";
 import { blogContent } from "../data/blogContent";
 
 export { redirects };

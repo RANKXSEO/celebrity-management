@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
 import { useMemo } from "react";
 import PageLayout from "@/components/PageLayout";
-import AboutCitationBlock from "@/components/AboutCitationBlock";
 import CtaBanner from "@/components/CtaBanner";
 import usePageSEO, { BASE_URL } from "@/hooks/usePageSEO";
 
@@ -47,19 +46,19 @@ const AboutPage = () => {
   });
   return (
     <PageLayout>
-      <section className="bg-primary pt-[118px] pb-[clamp(52px,7vw,80px)]">
-        <div className="max-w-[800px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="font-display text-[clamp(2rem,4vw,3.5rem)] text-primary-foreground font-bold mb-4">
+      <section className="page-head">
+        <div className="wrap">
+          <h1 className="page-title">
             About Celebrity Reputation Management
           </h1>
-          <p className="text-primary-foreground/85 text-lg leading-relaxed">
+          <p className="lede">
             Reputation management and digital PR for celebrities, public figures, executives, entrepreneurs and businesses. Our approach starts with evidence and separates eligible removals from search suppression.
           </p>
         </div>
       </section>
 
-      <section className="py-[clamp(52px,7vw,80px)] bg-background">
-        <div className="max-w-[800px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="band bg-background">
+        <div className="wrap article">
 
           <div>
             <h2 className="font-display text-2xl font-bold mb-4">Who the Work Is For</h2>
@@ -81,8 +80,8 @@ const AboutPage = () => {
                 { title: "Evidence and reporting", desc: "Record the affected URLs, queries and starting state. Agree a reporting cadence that distinguishes actions taken, responses received and changes actually observed." },
                 { title: "Crisis escalation", desc: "Define an approval contact, response hours, backup decision-maker and channels for urgent requests in the engagement terms. Do not assume an around-the-clock response or a fixed turnaround without a written agreement." },
               ].map((item) => (
-                <div key={item.title} className="bg-card border border-border rounded-sm p-5">
-                  <h3 className="font-body text-[15px] font-bold text-foreground mb-1.5">{item.title}</h3>
+                <div key={item.title} className="border-t border-border py-5">
+                  <h3 className="text-lg text-foreground mb-1.5">{item.title}</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
                 </div>
               ))}
@@ -96,23 +95,22 @@ const AboutPage = () => {
           </section>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
-            <Link to="/services" className="bg-card border border-border rounded-sm p-5 group">
-              <h3 className="font-body font-bold text-foreground group-hover:text-gold mb-1">Our Services</h3>
-              <p className="text-sm text-muted-foreground">Explore our full range of <span className="text-gold">celebrity reputation management services</span></p>
+            <Link to="/services" className="border-t border-border py-5 group">
+              <h3 className="text-lg text-foreground group-hover:text-accent mb-1">Our Services</h3>
+              <p className="text-sm text-muted-foreground">All <span className="text-accent">celebrity reputation management services</span></p>
             </Link>
-            <Link to="/who-we-serve" className="bg-card border border-border rounded-sm p-5 group">
-              <h3 className="font-body font-bold text-foreground group-hover:text-gold mb-1">Who We Serve</h3>
-              <p className="text-sm text-muted-foreground">Reputation management by <span className="text-gold">industry and profession</span></p>
+            <Link to="/who-we-serve" className="border-t border-border py-5 group">
+              <h3 className="text-lg text-foreground group-hover:text-accent mb-1">Who We Serve</h3>
+              <p className="text-sm text-muted-foreground">Reputation management by <span className="text-accent">industry and profession</span></p>
             </Link>
-            <Link to="/blog" className="bg-card border border-border rounded-sm p-5 group">
-              <h3 className="font-body font-bold text-foreground group-hover:text-gold mb-1">Expert Insights</h3>
-              <p className="text-sm text-muted-foreground">Read our <span className="text-gold">celebrity reputation management blog</span></p>
+            <Link to="/blog" className="border-t border-border py-5 group">
+              <h3 className="text-lg text-foreground group-hover:text-accent mb-1">Guides</h3>
+              <p className="text-sm text-muted-foreground">Read the <span className="text-accent">celebrity reputation management blog</span></p>
             </Link>
           </div>
 
         </div>
       </section>
-      <AboutCitationBlock />
       <CtaBanner />
     </PageLayout>
   );

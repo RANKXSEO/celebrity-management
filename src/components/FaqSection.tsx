@@ -13,10 +13,10 @@ export const faqs = [
 ];
 
 const FaqSection = () => (
-  <section id="faq" className="py-[clamp(56px,7vw,100px)] bg-card border-y border-border" aria-labelledby="faq-title">
-    <div className="max-w-[1120px] mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1fr_1.7fr] gap-8 lg:gap-16">
+  <section id="faq" className="band" aria-labelledby="faq-title">
+    <div className="wrap grid lg:grid-cols-[minmax(0,4fr)_minmax(0,9fr)] gap-x-16 gap-y-8">
       <div>
-        <h2 id="faq-title" className="section-title">Celebrity reputation management: questions and answers</h2>
+        <h2 id="faq-title" className="section-title">Questions we get before the first call</h2>
         <p className="mt-4 text-lg text-muted-foreground">More background is in our <Link to="/resources" className="text-link">free resources</Link>.</p>
       </div>
       <Faq items={faqs} />

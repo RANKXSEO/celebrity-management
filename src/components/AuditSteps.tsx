@@ -8,7 +8,7 @@ const AuditSteps = () => (
   <ol className="mt-8 space-y-5">
     {steps.map(([title, text], i) => (
       <li key={title} className="grid grid-cols-[2rem_1fr] gap-3">
-        <span className="font-display text-2xl leading-none text-gold" aria-hidden="true">{i + 1}</span>
+        <span className="text-2xl font-extrabold leading-none text-accent" aria-hidden="true">{i + 1}</span>
         <div><p className="font-semibold">{title}</p><p className="mt-0.5 text-muted-foreground">{text}</p></div>
       </li>
     ))}

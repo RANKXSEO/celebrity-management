@@ -1,3 +1,4 @@
+import LinkRow from "@/components/LinkRow";
 import SmartLink from "@/components/SmartLink";
 
 interface RelatedLinksProps {
@@ -31,41 +32,12 @@ const RelatedLinks = ({
   className = "",
 }: RelatedLinksProps) => {
   return (
-    <aside
-      aria-label={title}
-      className={`bg-card border border-border rounded-sm p-6 mb-10 ${className}`}
-    >
-      <h3 className="font-display text-lg font-bold mb-3">{title}</h3>
-      <ul className="space-y-2 mb-3">
-        {siblings.slice(0, 3).map((path) => (
-          <li key={path}>
-            <SmartLink
-              to={path}
-              className="text-sm text-gold hover:text-gold-light font-medium"
-              
-            />
-          </li>
-        ))}
-        {bridges.slice(0, 2).map((path) => (
-          <li key={path}>
-            <SmartLink
-              to={path}
-              className="text-sm text-gold hover:text-gold-light font-medium"
-              
-            />
-          </li>
-        ))}
-      </ul>
-      {hubUp && (
-        <SmartLink
-          to={hubUp.to}
-          className="text-sm text-gold hover:text-gold-light font-bold inline-block"
-          
-        >
-          {hubUp.label}
-        </SmartLink>
-      )}
-    </aside>
+    <LinkRow title={title} className={className}>
+      {[...siblings.slice(0, 3), ...bridges.slice(0, 2)].map((path) => (
+        <li key={path}><SmartLink to={path} className="text-link" /></li>
+      ))}
+      {hubUp && <li><SmartLink to={hubUp.to} className="text-link font-semibold">{hubUp.label}</SmartLink></li>}
+    </LinkRow>
   );
 };
 

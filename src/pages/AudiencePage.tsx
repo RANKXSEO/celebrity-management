@@ -2,7 +2,6 @@ import { useMemo } from "react";
 import { useParams, Link } from "react-router-dom";
 import PageLayout from "@/components/PageLayout";
 import ContentRenderer from "@/components/ContentRenderer";
-import AuthorByline, { DEFAULT_UPDATED } from "@/components/AuthorByline";
 import KeyTakeaways from "@/components/KeyTakeaways";
 import TableOfContents from "@/components/TableOfContents";
 import RelatedLinks from "@/components/RelatedLinks";
@@ -75,23 +74,22 @@ const AudiencePage = () => {
     ...(page.faqs && page.faqs.length > 0 ? ["Frequently Asked Questions"] : []),
   ] : [];
 
-  if (!page) return <PageLayout><div className="pt-32 pb-20 text-center"><h1 className="font-display text-3xl">Page not found</h1><Link to="/who-we-serve" className="text-gold mt-4 inline-block">← Back to who we serve</Link></div></PageLayout>;
+  if (!page) return <PageLayout><div className="pt-32 pb-20 text-center"><h1 className="font-display text-3xl">Page not found</h1><Link to="/who-we-serve" className="text-accent mt-4 inline-block">← Back to who we serve</Link></div></PageLayout>;
 
   return (
     <PageLayout>
-      <section className="bg-primary pt-[118px] pb-[clamp(52px,7vw,80px)]">
-        <div className="max-w-[800px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="page-head">
+        <div className="wrap">
           <Crumbs hub="/who-we-serve" label="Who we serve" here={page.h1} />
-          <h1 className="font-display text-[clamp(2rem,4vw,3rem)] text-primary-foreground font-bold mb-4">{page.h1}</h1>
-          <p className="text-primary-foreground/85 text-lg leading-relaxed mb-8">{page.heroDesc}</p>
+          <h1 className="page-title">{page.h1}</h1>
+          <p className="lede">{page.heroDesc}</p>
           <CtaPair />
         </div>
       </section>
 
-      <section className="py-[clamp(52px,7vw,80px)] bg-background">
-        <div className="max-w-[800px] mx-auto px-4 sm:px-6 lg:px-8">
-          <AuthorByline updated={DEFAULT_UPDATED} />
-          {page.keyTakeaways && page.keyTakeaways.length > 0 && (
+      <section className="band bg-background">
+        <div className="wrap article">
+                    {page.keyTakeaways && page.keyTakeaways.length > 0 && (
             <KeyTakeaways items={page.keyTakeaways} title="Key takeaways" />
           )}
           <TableOfContents headings={tocHeadings} />
@@ -99,7 +97,7 @@ const AudiencePage = () => {
           {/* Long-form SEO sections */}
           {page.sections.map((sec, i) => (
             <div key={i} className="mb-10">
-              <h2 id={slugifyHeading(sec.title)} className="font-display text-[clamp(1.5rem,2.5vw,2rem)] mb-3 scroll-mt-24">{sec.title}</h2>
+              <h2 id={slugifyHeading(sec.title)} className="font-display mb-3 scroll-mt-24">{sec.title}</h2>
               <ContentRenderer content={sec.content} className="text-muted-foreground text-base leading-relaxed" />
             </div>
           ))}
@@ -107,8 +105,8 @@ const AudiencePage = () => {
           <h2 id={slugifyHeading("The Reputation Challenges You Face")} className="font-display text-2xl font-bold mb-6 scroll-mt-24">The Reputation Challenges You Face</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-12">
             {page.challenges.map((c, i) => (
-              <div key={i} className="bg-card border border-border rounded-sm p-5">
-                <h3 className="font-body text-[15px] font-bold text-foreground mb-1.5">{c.title}</h3>
+              <div key={i} className="border-t border-border py-5">
+                <h3 className="text-lg text-foreground mb-1.5">{c.title}</h3>
                 <ContentRenderer content={c.desc} className="text-sm text-muted-foreground leading-relaxed" />
               </div>
             ))}
@@ -117,10 +115,10 @@ const AudiencePage = () => {
           <h2 id={slugifyHeading("How We Help")} className="font-display text-2xl font-bold mb-4 scroll-mt-24">How We Help</h2>
           <div className="space-y-4 mb-12">
             {page.relevantServices.map((rs) => (
-              <div key={rs.slug} className="flex items-start gap-3 bg-card border border-border rounded-sm p-5">
+              <div key={rs.slug} className="flex items-start gap-3 border-t border-border py-5">
                 <div>
-                  <h3 className="font-body text-[15px] font-bold text-foreground mb-1">{rs.title}</h3>
-                  <Link to={`/services/${rs.slug}`} className="text-sm text-gold hover:text-gold-light font-medium">
+                  <h3 className="text-lg text-foreground mb-1">{rs.title}</h3>
+                  <Link to={`/services/${rs.slug}`} className="text-sm text-accent hover:text-accent-strong font-medium">
                     Learn about {rs.anchor}
                   </Link>
                 </div>
@@ -138,7 +136,7 @@ const AudiencePage = () => {
 
           {/* Reverse-silo: same-silo siblings + equity up to hub */}
           <RelatedLinks
-            title="Reputation Management for Similar Public Figures"
+            title="Similar fields"
             siblings={neighbours(audiencePages, page.slug)
               .map(a => `/who-we-serve/${a.slug}`)}
             hubUp={{ to: "/who-we-serve" }}

@@ -1,410 +1,410 @@
 {
  "/": {
-  "hash": "d34e4759ed028691",
+  "hash": "ca85171bfd71db2a",
   "date": "2026-12-25"
  },
  "/services": {
-  "hash": "299a154c34699f22",
+  "hash": "7424a455052ed4bf",
   "date": "2026-12-25"
  },
  "/services/personal-reputation-management": {
-  "hash": "bda2417d97df23a3",
+  "hash": "0241f9e28a6a9d14",
   "date": "2026-12-25"
  },
  "/services/negative-search-results": {
-  "hash": "99c65d24c8d8b216",
+  "hash": "1e650008a42fbfe4",
   "date": "2026-12-25"
  },
  "/services/google-results-removal": {
-  "hash": "2e8bb66a7e4d6914",
+  "hash": "391a61164ba90086",
   "date": "2026-12-25"
  },
  "/services/celebrity-crisis-management": {
-  "hash": "da3e4b284dac4564",
+  "hash": "ca9e6608e3a83ceb",
   "date": "2026-12-25"
  },
  "/services/wikipedia-for-celebrities": {
-  "hash": "96f72c1e41dde24d",
+  "hash": "3203a71f64733e39",
   "date": "2026-12-25"
  },
  "/services/knowledge-panel-management": {
-  "hash": "5d2903e091a7d460",
+  "hash": "8115c2a6a1e05977",
   "date": "2026-12-25"
  },
  "/services/ai-search-reputation": {
-  "hash": "8b826dd88ed13d87",
+  "hash": "780a56a5e59e8296",
   "date": "2026-12-25"
  },
  "/services/social-media-reputation": {
-  "hash": "4cb8c159f2459b6c",
+  "hash": "852eea4fb65ebc2a",
   "date": "2026-12-25"
  },
  "/services/content-suppression": {
-  "hash": "c7177d4232489b5d",
+  "hash": "f749d9a352425ddd",
   "date": "2026-12-25"
  },
  "/services/review-management": {
-  "hash": "cfd08b52674d10c2",
+  "hash": "04374dd2f560f8f7",
   "date": "2026-12-25"
  },
  "/services/reputation-protection": {
-  "hash": "ed5effe742ed49a8",
+  "hash": "c7354b4e7d6ea334",
   "date": "2026-12-25"
  },
  "/services/google-review-removal": {
-  "hash": "b0b758ebb05b289d",
+  "hash": "17714950d6e741a7",
   "date": "2026-12-25"
  },
  "/services/digital-pr-tier-one-placements": {
-  "hash": "fa8faec86878977c",
+  "hash": "21f29dd5b7560566",
   "date": "2026-12-25"
  },
  "/services/website-takedown-service": {
-  "hash": "632542ad3c5f341e",
+  "hash": "b974042de10ce287",
   "date": "2026-12-25"
  },
  "/services/mugshot-removal": {
-  "hash": "c6f47a8721210f68",
+  "hash": "9742566934396768",
   "date": "2026-12-25"
  },
  "/services/people-search-removal": {
-  "hash": "fb2371340ba0d9c3",
+  "hash": "c081e90703e9c57a",
   "date": "2026-12-25"
  },
  "/services/court-records-removal": {
-  "hash": "d475d12b3b2eae90",
+  "hash": "2a613b9f19b6510e",
   "date": "2026-12-25"
  },
  "/services/youtube-video-removal": {
-  "hash": "897e782d636b474f",
+  "hash": "a6fc6f433aea25c2",
   "date": "2026-12-25"
  },
  "/services/complaint-site-removal": {
-  "hash": "b80005a5eae547a6",
+  "hash": "48e0f05ef006c150",
   "date": "2026-12-25"
  },
  "/services/news-article-removal": {
-  "hash": "e87b9449575ceeb8",
+  "hash": "e9e00f9dbcd262c1",
   "date": "2026-12-25"
  },
  "/solutions": {
-  "hash": "dda7c984066f26f4",
+  "hash": "af7e8b1d7cf6ae28",
   "date": "2026-12-25"
  },
  "/solutions/cancel-culture-reputation-repair": {
-  "hash": "90b6203d5ede5963",
+  "hash": "10b78f55ee0b52f2",
   "date": "2026-12-25"
  },
  "/solutions/defamation-fake-news-removal": {
-  "hash": "65c4a2cbee9f662e",
+  "hash": "6f1da413c1bbf6d6",
   "date": "2026-12-25"
  },
  "/solutions/paparazzi-tabloid-content": {
-  "hash": "f68cb944dd7b30d2",
+  "hash": "b8af20ca7fcb0e49",
   "date": "2026-12-25"
  },
  "/solutions/old-arrest-records-online": {
-  "hash": "5b7c6b5094f540fe",
+  "hash": "14e9633d05359308",
   "date": "2026-12-25"
  },
  "/solutions/leaked-content-removal": {
-  "hash": "c406f77dc52a5aec",
+  "hash": "bb078626cb0de467",
   "date": "2026-12-25"
  },
  "/solutions/scandal-recovery": {
-  "hash": "d4870e2ecb7904a2",
+  "hash": "e90297fab7f53031",
   "date": "2026-12-25"
  },
  "/who-we-serve": {
-  "hash": "07d6ae85c0e82448",
+  "hash": "ca7f0544099306c1",
   "date": "2026-12-25"
  },
  "/who-we-serve/actors-entertainers": {
-  "hash": "fd68a0e271f461de",
+  "hash": "47b0a1c7a98e00a7",
   "date": "2026-12-25"
  },
  "/who-we-serve/musicians-artists": {
-  "hash": "eb239a2b4373f4ad",
+  "hash": "299267345e70b48c",
   "date": "2026-12-25"
  },
  "/who-we-serve/athletes-sports-stars": {
-  "hash": "174e46fbe4dc3be2",
+  "hash": "c3d4dd11a35d89b9",
   "date": "2026-12-25"
  },
  "/who-we-serve/influencers-content-creators": {
-  "hash": "25a69626781d38cf",
+  "hash": "3fb9e3dae3d7fc11",
   "date": "2026-12-25"
  },
  "/who-we-serve/executives-ceos": {
-  "hash": "9a233f1c87dd7cf5",
+  "hash": "3f041aeecfdcd429",
   "date": "2026-12-25"
  },
  "/who-we-serve/politicians-public-officials": {
-  "hash": "a1d2626b73f4cde9",
+  "hash": "4166ab96f636ecf4",
   "date": "2026-12-25"
  },
  "/who-we-serve/reality-tv-personalities": {
-  "hash": "12c2f24a154b6169",
+  "hash": "588e8767667af47e",
   "date": "2026-12-25"
  },
  "/blog": {
-  "hash": "a1e97527f73c1a7a",
+  "hash": "99e7a901fa9df8f1",
   "date": "2026-12-25"
  },
  "/blog/how-long-does-reputation-management-take": {
-  "hash": "64d07c438c29c4ed",
+  "hash": "78edd21aaeadeccb",
   "date": "2026-12-25"
  },
  "/blog/how-to-file-a-dmca-takedown": {
-  "hash": "f42323f2085b7899",
+  "hash": "28c82e5090c9a9b1",
   "date": "2026-12-25"
  },
  "/blog/how-to-remove-a-google-review": {
-  "hash": "9b4d0241c57576d7",
+  "hash": "23249e92faf62f68",
   "date": "2026-12-25"
  },
  "/blog/depp-heard-defamation-trial-reputation-lessons": {
-  "hash": "627f681d5e7c338d",
+  "hash": "e0e12755b0c3f072",
   "date": "2026-12-25"
  },
  "/blog/will-smith-oscars-slap-crisis-management-case-study": {
-  "hash": "52ebc6067e00138f",
+  "hash": "5dad41d823dbccc5",
   "date": "2026-12-25"
  },
  "/blog/celebrity-deepfake-scandal-reputation-management": {
-  "hash": "8df52d3a368d0b07",
+  "hash": "182b23ab53dc1671",
   "date": "2026-12-25"
  },
  "/blog/hollywood-pr-war-litigation-reputation-lessons": {
-  "hash": "acd1b61de79d3d07",
+  "hash": "d4b480172ae6eff5",
   "date": "2026-12-25"
  },
  "/blog/luxury-brand-campaign-backlash-case-study": {
-  "hash": "4a6981ce58f5f9b1",
+  "hash": "ef106de5672ace57",
   "date": "2026-12-25"
  },
  "/blog/consumer-boycott-brand-reputation-case-study": {
-  "hash": "9208ff0d68a80f45",
+  "hash": "ab057195dc82406f",
   "date": "2026-12-25"
  },
  "/blog/brand-reputation-management": {
-  "hash": "c4b85131a716db9b",
+  "hash": "b231105b7391f448",
   "date": "2026-12-25"
  },
  "/blog/personal-reputation-management": {
-  "hash": "b3d0bffdc32cc682",
+  "hash": "bccc643503420455",
   "date": "2026-12-25"
  },
  "/blog/how-to-choose-a-reputation-management-company": {
-  "hash": "31aedcdbb2d0f087",
+  "hash": "8833f09056816ed7",
   "date": "2026-12-25"
  },
  "/blog/reputation-management-software-vs-agency": {
-  "hash": "5034cb85ba872663",
+  "hash": "cfcffe48f335422e",
   "date": "2026-12-25"
  },
  "/blog/ai-reputation-management": {
-  "hash": "f79133b100a286df",
+  "hash": "95981db91104cfbd",
   "date": "2026-12-25"
  },
  "/blog/ripoff-report-removal": {
-  "hash": "49c85cd7dc8dbb29",
+  "hash": "07aa7dff4bac671a",
   "date": "2026-12-25"
  },
  "/blog/glassdoor-review-removal": {
-  "hash": "796eaf0205cd045b",
+  "hash": "f76763656633cdaa",
   "date": "2026-12-25"
  },
  "/blog/yelp-review-removal": {
-  "hash": "31b985aff8e19cef",
+  "hash": "7623e8e7fcf12457",
   "date": "2026-12-25"
  },
  "/blog/executive-reputation-management": {
-  "hash": "cfc1e832b70d7b2c",
+  "hash": "ef1805dfb05946df",
   "date": "2026-12-25"
  },
  "/blog/reputation-repair-guide": {
-  "hash": "1b5a943b4938f87a",
+  "hash": "f24f573a3b68a414",
   "date": "2026-12-25"
  },
  "/blog/defamation-lawyer-vs-reputation-management": {
-  "hash": "d01efdc65a5f0eee",
+  "hash": "b968e20131c8d4e6",
   "date": "2026-12-25"
  },
  "/blog/remove-negative-google-reviews": {
-  "hash": "f5beab6c9b7bfb72",
+  "hash": "e3fcea80576018ba",
   "date": "2026-12-25"
  },
  "/blog/online-reputation-management-complete-guide": {
-  "hash": "419bde65047036c8",
+  "hash": "2fe85c7550cc7036",
   "date": "2026-12-25"
  },
  "/blog/business-reputation-management-guide": {
-  "hash": "eb81073689ca9cb1",
+  "hash": "97272f5426603930",
   "date": "2026-12-25"
  },
  "/blog/crisis-communication-plan-guide": {
-  "hash": "6cb882429555d361",
+  "hash": "1ac5c0ea31356334",
   "date": "2026-12-25"
  },
  "/blog/remove-personal-information-from-internet": {
-  "hash": "b5b296f418ae6033",
+  "hash": "44bacdfaa7edb723",
   "date": "2026-12-25"
  },
  "/blog/personal-brand-authority-building": {
-  "hash": "f62582053ca25b5c",
+  "hash": "bc0a6eeee55e4c9b",
   "date": "2026-12-25"
  },
  "/blog/digital-pr-for-reputation-management": {
-  "hash": "8d83e25f9a494585",
+  "hash": "8d7307fbf3c6d9fc",
   "date": "2026-12-25"
  },
  "/blog/how-to-get-featured-in-forbes": {
-  "hash": "f8e161bbecb8fba1",
+  "hash": "2c5808f3e9c81ab2",
   "date": "2026-12-25"
  },
  "/blog/website-takedown-service-guide": {
-  "hash": "539de7478185d18c",
+  "hash": "05a92386958275ff",
   "date": "2026-12-25"
  },
  "/blog/generative-engine-optimization-guide": {
-  "hash": "db26f13f5873d9f2",
+  "hash": "680e1f972d553a2f",
   "date": "2026-12-25"
  },
  "/blog/first-48-hours-celebrity-crisis": {
-  "hash": "b2225179368dd98f",
+  "hash": "a5916cdcc4188b45",
   "date": "2026-12-25"
  },
  "/blog/what-chatgpt-says-about-you": {
-  "hash": "56df8c59619fd765",
+  "hash": "31e793199b1933ad",
   "date": "2026-12-25"
  },
  "/blog/how-to-get-wikipedia-page": {
-  "hash": "9be1f05d80603637",
+  "hash": "47d758c5e6ec8efc",
   "date": "2026-12-25"
  },
  "/blog/surviving-cancel-culture": {
-  "hash": "a59cf18f0f034dbc",
+  "hash": "4db09598b2b34663",
   "date": "2026-12-25"
  },
  "/blog/celebrity-scandal-48-hour-playbook": {
-  "hash": "6f2e5a956e9e1611",
+  "hash": "a12b6bf907f19a1c",
   "date": "2026-12-25"
  },
  "/blog/right-to-be-forgotten-celebrities": {
-  "hash": "8e43c554e7368d60",
+  "hash": "45ce06384cb00be8",
   "date": "2026-12-25"
  },
  "/blog/how-long-suppress-negative-google": {
-  "hash": "d0ebdb84b4f3ac5c",
+  "hash": "86b82676f8b608b3",
   "date": "2026-12-25"
  },
  "/blog/google-knowledge-panel-guide": {
-  "hash": "80ff53cb64cf3f8a",
+  "hash": "bdb30aae0069b867",
   "date": "2026-12-25"
  },
  "/blog/old-tabloid-articles-ranking": {
-  "hash": "feee75b9fc428738",
+  "hash": "d8d73705520e1d2a",
   "date": "2026-12-25"
  },
  "/blog/wikipedia-notability-explained": {
-  "hash": "01b9908b4a5f7fd4",
+  "hash": "3e57e16e944712ac",
   "date": "2026-12-25"
  },
  "/blog/celebrity-wikipedia-mistakes": {
-  "hash": "b6417b7c9f6a3c66",
+  "hash": "df2ca0eb230e9bc6",
   "date": "2026-12-25"
  },
  "/blog/what-is-celebrity-reputation-management": {
-  "hash": "97e66cb6cf461c52",
+  "hash": "26da3e31a3efcf1e",
   "date": "2026-12-25"
  },
  "/blog/celebrity-reputation-management-cost": {
-  "hash": "7a870ff1d11153fd",
+  "hash": "572ca1baa8ea19d2",
   "date": "2026-12-25"
  },
  "/blog/reputation-management-vs-pr": {
-  "hash": "e689462ff50f0c73",
+  "hash": "83160eb2d7628f06",
   "date": "2026-12-25"
  },
  "/blog/social-media-crisis-guide": {
-  "hash": "764f34a7db36976b",
+  "hash": "861dfb46aa204f43",
   "date": "2026-12-25"
  },
  "/blog/reddit-celebrity-reputation": {
-  "hash": "3fb1192666affec8",
+  "hash": "5e504d387760d70d",
   "date": "2026-12-25"
  },
  "/blog/10-celebrity-reputation-disasters": {
-  "hash": "1a7001c4ba92ecda",
+  "hash": "0d7a0344f42b5eb5",
   "date": "2026-12-25"
  },
  "/blog/signs-you-need-reputation-management": {
-  "hash": "6e29265231b573a2",
+  "hash": "fa4669a232742d1c",
   "date": "2026-12-25"
  },
  "/blog/does-reputation-management-work": {
-  "hash": "0133d7250fcabcb5",
+  "hash": "2062f4345a118fab",
   "date": "2026-12-25"
  },
  "/blog/how-to-remove-negative-articles-from-google": {
-  "hash": "72c1139fa4563f84",
+  "hash": "2b5eb98e42268fcb",
   "date": "2026-12-25"
  },
  "/blog/can-you-sue-for-online-defamation": {
-  "hash": "680e9e0cb3b48b15",
+  "hash": "e03069a9679647c0",
   "date": "2026-12-25"
  },
  "/blog/how-to-fix-bad-reputation": {
-  "hash": "4a312fb0f1547946",
+  "hash": "84485075e726cbf4",
   "date": "2026-12-25"
  },
  "/blog/why-is-reputation-management-important": {
-  "hash": "84cd357ee22a68a2",
+  "hash": "033d6571ed8be9a2",
   "date": "2026-12-25"
  },
  "/blog/what-do-reputation-management-companies-do": {
-  "hash": "d6da2eda2aa09441",
+  "hash": "95a791919f7956e7",
   "date": "2026-12-25"
  },
  "/blog/how-to-respond-to-negative-press": {
-  "hash": "51e0f008122d4462",
+  "hash": "222f9ef6757cb423",
   "date": "2026-12-25"
  },
  "/blog/online-reputation-management-strategies": {
-  "hash": "8f318460d75f5373",
+  "hash": "4d13eab010beb729",
   "date": "2026-12-25"
  },
  "/blog/how-to-protect-your-online-reputation": {
-  "hash": "16ddd20ae8a3da89",
+  "hash": "26ff2b4194b1bd47",
   "date": "2026-12-25"
  },
  "/blog/reputation-management-for-high-profile-individuals": {
-  "hash": "1475085de01b059d",
+  "hash": "e09df40075fe55de",
   "date": "2026-12-25"
  },
  "/blog/how-to-remove-mugshots-from-google": {
-  "hash": "7955b986d12135b0",
+  "hash": "0df2f06eb813b51d",
   "date": "2026-12-25"
  },
  "/resources": {
-  "hash": "be72cf4c39d77220",
+  "hash": "0a1a36252d590fbc",
   "date": "2026-12-25"
  },
  "/about": {
-  "hash": "27eb703e0a58aab7",
+  "hash": "ea227ac2d899f80f",
   "date": "2026-12-25"
  },
  "/reviews": {
-  "hash": "35c5ccedfa095539",
+  "hash": "0ef5b4ab82694928",
   "date": "2026-12-25"
  },
  "/wikipedia-policy": {
-  "hash": "5ffc78509fa8c578",
+  "hash": "c345f76572133a4f",
   "date": "2026-12-25"
  },
  "/free-consultation": {
-  "hash": "5e3c673ef2196cd9",
+  "hash": "180d74ac0e73cf65",
   "date": "2026-12-25"
  },
  "/contact": {

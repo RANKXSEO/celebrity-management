@@ -24,6 +24,8 @@ for (const f of files) {
   for (const id of twice(/\sid="([^"]+)"/g)) add("P1", p, `id used twice: ${id}`);
   for (const m of twice(/<meta[^>]*(?:name|property)="(viewport|robots|description|og:title|og:url|og:description|google-site-verification)"/g)) add("P1", p, `meta tag twice: ${m}`);
   if (!h1[0]?.replace(/<[^>]+>/g, "").trim()) add("P0", p, "empty H1");
+  // Claims that need proof from the owner
+  for (const m of body.replace(/<[^>]+>/g, " ").matchAll(/(we've helped|we have helped|our experience managing|we have run this|hundreds of (celebrity|public figures|times\b)|dozens of public figures|roughly 10x|\b40% of|24\/7|\d+\+ (clients|campaigns|cases))/gi)) if (!/hundreds of times a (week|day)/i.test(m.input.slice(m.index, m.index + 30))) add("P1", p, `claim without proof: ${m[0]}`);
   if (h1.length !== 1) add("P1", p, `${h1.length} H1`);
   if (!noindex) {
     if (/…/.test(title[0] + desc[0])) add("P1", p, "title or description cut off");

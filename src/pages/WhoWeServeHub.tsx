@@ -47,27 +47,27 @@ const WhoWeServeHub = () => {
   });
   return (
     <PageLayout>
-      <section className="bg-primary pt-[118px] pb-[clamp(52px,7vw,80px)]">
-        <div className="max-w-[800px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="font-display text-[clamp(2rem,4vw,3.5rem)] text-primary-foreground font-bold mb-4">
+      <section className="page-head">
+        <div className="wrap">
+          <h1 className="page-title">
             Reputation Management for Every Public Figure
           </h1>
-          <p className="text-primary-foreground/85 text-lg leading-relaxed">
-            We serve exclusively high-profile individuals. From <Link to="/who-we-serve/actors-entertainers" className="text-link">actors and entertainers</Link> to <Link to="/who-we-serve/executives-ceos" className="text-link">CEOs and executives</Link> — whatever your industry, we understand the unique reputational threats you face.
+          <p className="lede">
+            What people look for in your name depends on what you do. From <Link to="/who-we-serve/actors-entertainers" className="text-link">actors and entertainers</Link> to <Link to="/who-we-serve/executives-ceos" className="text-link">CEOs and executives</Link>, each page covers the risks of one field and what helps there.
           </p>
         </div>
       </section>
 
-      <section className="py-[clamp(52px,7vw,80px)] bg-background">
-        <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="band bg-background">
+        <div className="wrap">
           <HubIntro intro={HUB_INTRO} faqs={HUB_FAQS}>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10">
             {audiencePages.map((aud, i) => (
               <article key={aud.slug}>
-                <Link to={`/who-we-serve/${aud.slug}`} className="block bg-card border border-border rounded-sm p-6 group h-full">
-                  <h2 className="font-body text-[16px] font-bold text-primary mb-2 group-hover:text-gold">{aud.h1}</h2>
-                  <p className="text-sm text-ink-muted leading-relaxed mb-3">{aud.heroDesc.split(/(?<=[.!?])\s/)[0]}</p>
-                  <span className="text-sm font-semibold text-gold">See how we help</span>
+                <Link to={`/who-we-serve/${aud.slug}`} className="block border-t border-border pt-5 pb-7 group h-full">
+                  <h2 className="text-xl text-foreground mb-2 group-hover:text-accent">{aud.h1}</h2>
+                  <p className="text-sm text-muted-foreground leading-relaxed mb-3">{aud.heroDesc.split(/(?<=[.!?])\s/)[0]}</p>
+                  <span className="text-sm font-semibold text-accent">See how we help</span>
                 </Link>
               </article>
             ))}
