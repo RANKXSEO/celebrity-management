@@ -1,20 +1,17 @@
-# Builds, checks and uploads the site to All-Inkl on every change to main, or by hand under "Actions".
-# Needs two repository secrets: FTP_USER and FTP_PASSWORD. Without them nothing is uploaded.
+# Builds and checks the site on every change to main, or by hand under "Actions". If everything passes, the finished
+# files go to the branch "live" and the server fetches them from there (public/api/update.php). No password is needed.
 name: Deploy to All-Inkl
 on:
   push:
     branches: [main]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 concurrency: deploy
 jobs:
   deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    env:
-      LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
-      FTP_USER: ${{ secrets.FTP_USER }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -23,13 +20,7 @@ jobs:
       - run: npm run check && npm test
       - run: npm run build
       - run: npm run audit && npm run links
-      - name: Upload
-        if: env.LFTP_PASSWORD != '' && env.FTP_USER != ''
-        env:
-          FTP_DIR: ${{ secrets.FTP_DIR }}
-        run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq lftp
-          ./scripts/deploy.sh
-      - name: Access data missing
-        if: env.LFTP_PASSWORD == '' || env.FTP_USER == ''
-        run: echo "::notice::Not uploaded. Add the secrets FTP_USER and FTP_PASSWORD first."
+      - name: Put the finished site on the branch "live"
+        run: ./scripts/publish-live.sh
+      - name: Let the server fetch it
+        run: ./scripts/deploy.sh
