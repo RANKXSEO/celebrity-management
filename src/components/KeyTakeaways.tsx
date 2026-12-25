@@ -12,7 +12,7 @@ const KeyTakeaways = ({ items, title = "Key Takeaways" }: Props) => {
   return (
     <aside
       aria-label={title}
-      className="bg-card border border-border rounded-2xl p-6 mb-10"
+      className="bg-card border border-border rounded-sm p-6 mb-10"
     >
       <h2 className="font-display text-xl font-bold mb-3">{title}</h2>
       <ul className="space-y-2 text-sm text-muted-foreground">

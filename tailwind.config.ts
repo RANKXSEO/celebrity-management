@@ -1,109 +1,26 @@
 import type { Config } from "tailwindcss";
 
+const c = (name: string) => `hsl(var(--${name}) / <alpha-value>)`;
+
 export default {
-  darkMode: ["class"],
-  content: ["./pages/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}", "./app/**/*.{ts,tsx}", "./src/**/*.{ts,tsx}"],
-  prefix: "",
+  content: ["./index.html", "./src/**/*.{ts,tsx}"],
   theme: {
-    container: {
-      center: true,
-      padding: "2rem",
-      screens: {
-        "2xl": "1400px",
-      },
-    },
     extend: {
+      fontSize: { sm: ["0.9375rem", "1.45"] },
       fontFamily: {
-        display: ["'Cormorant Garamond'", "Georgia", "serif"],
-        body: ["'DM Sans'", "-apple-system", "sans-serif"],
+        display: ["Cormorant Garamond", "Cormorant Fallback", "Georgia", "serif"],
+        body: ["DM Sans", "DM Sans Fallback", "Arial", "sans-serif"],
       },
       colors: {
-        border: "hsl(var(--border))",
-        input: "hsl(var(--input))",
-        ring: "hsl(var(--ring))",
-        background: "hsl(var(--background))",
-        foreground: "hsl(var(--foreground))",
-        primary: {
-          DEFAULT: "hsl(var(--primary))",
-          foreground: "hsl(var(--primary-foreground))",
-        },
-        secondary: {
-          DEFAULT: "hsl(var(--secondary))",
-          foreground: "hsl(var(--secondary-foreground))",
-        },
-        destructive: {
-          DEFAULT: "hsl(var(--destructive))",
-          foreground: "hsl(var(--destructive-foreground))",
-        },
-        muted: {
-          DEFAULT: "hsl(var(--muted))",
-          foreground: "hsl(var(--muted-foreground))",
-        },
-        accent: {
-          DEFAULT: "hsl(var(--accent))",
-          foreground: "hsl(var(--accent-foreground))",
-        },
-        popover: {
-          DEFAULT: "hsl(var(--popover))",
-          foreground: "hsl(var(--popover-foreground))",
-        },
-        card: {
-          DEFAULT: "hsl(var(--card))",
-          foreground: "hsl(var(--card-foreground))",
-        },
-        navy: {
-          DEFAULT: "hsl(var(--navy))",
-          mid: "hsl(var(--navy-mid))",
-          light: "hsl(var(--navy-light))",
-        },
-        gold: {
-          DEFAULT: "hsl(var(--gold))",
-          light: "hsl(var(--gold-light))",
-          pale: "hsl(var(--gold-pale))",
-        },
-        cream: "hsl(var(--cream))",
-        ink: {
-          DEFAULT: "hsl(var(--ink))",
-          muted: "hsl(var(--ink-muted))",
-          light: "hsl(var(--ink-light))",
-        },
-        sidebar: {
-          DEFAULT: "hsl(var(--sidebar-background))",
-          foreground: "hsl(var(--sidebar-foreground))",
-          primary: "hsl(var(--sidebar-primary))",
-          "primary-foreground": "hsl(var(--sidebar-primary-foreground))",
-          accent: "hsl(var(--sidebar-accent))",
-          "accent-foreground": "hsl(var(--sidebar-accent-foreground))",
-          border: "hsl(var(--sidebar-border))",
-          ring: "hsl(var(--sidebar-ring))",
-        },
+        border: c("border"), field: c("field"), background: c("background"), foreground: c("foreground"), card: c("card"), secondary: c("secondary"),
+        primary: { DEFAULT: c("primary"), foreground: c("primary-foreground") },
+        muted: { DEFAULT: c("muted"), foreground: c("muted-foreground") },
+        navy: { mid: c("navy-mid") },
+        gold: { DEFAULT: c("gold"), light: c("gold-light"), pale: c("gold-pale") },
+        ink: { muted: c("muted-foreground") },
       },
-      borderRadius: {
-        lg: "var(--radius)",
-        md: "calc(var(--radius) - 2px)",
-        sm: "calc(var(--radius) - 4px)",
-      },
-      boxShadow: {
-        'sm-custom': 'var(--shadow-sm)',
-        'md-custom': 'var(--shadow-md)',
-        'lg-custom': 'var(--shadow-lg)',
-        'gold': 'var(--shadow-gold)',
-      },
-      keyframes: {
-        "accordion-down": {
-          from: { height: "0" },
-          to: { height: "var(--radix-accordion-content-height)" },
-        },
-        "accordion-up": {
-          from: { height: "var(--radix-accordion-content-height)" },
-          to: { height: "0" },
-        },
-      },
-      animation: {
-        "accordion-down": "accordion-down 0.2s ease-out",
-        "accordion-up": "accordion-up 0.2s ease-out",
-      },
+      // Gold text changes with the ground it stands on, see index.css
+      textColor: { gold: { DEFAULT: c("gold-text"), light: c("gold-text-strong") } },
     },
   },
-  plugins: [require("tailwindcss-animate")],
 } satisfies Config;

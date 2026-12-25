@@ -1,87 +1,40 @@
-import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 
 const services = [
-  { icon: "🛡️", slug: "negative-search-results", title: "Negative Search Result Removal & Suppression", desc: "Assess each negative result for removal eligibility or an accurate competing record. Search suppression changes relative visibility; it does not delete the source or guarantee permanent rankings.", featured: false },
-  { icon: "🗑️", slug: "google-results-removal", title: "Google Content Removal & Takedowns", desc: "DMCA filings, legal demand letters, Google policy violation reports, and direct publisher negotiation. If content qualifies for deletion, we pursue every available channel simultaneously.", featured: false },
-  { icon: "⚡", slug: "celebrity-crisis-management", title: "24/7 Celebrity Crisis Management", desc: "Scandals, false accusations, cancel culture pile-ons, leaked content, arrest records — we pick up the phone at 11pm and have a plan in motion by morning. The first 48 hours determine everything.", featured: true },
-  { icon: "📖", slug: "wikipedia-for-celebrities", title: "Wikipedia Page Creation, Editing & Monitoring", desc: "Your Wikipedia page feeds directly into Google Knowledge Panels and AI search results. We create new pages, correct inaccuracies, remove unsourced claims, and monitor for vandalism — all within Wikipedia's editorial policies.", featured: false },
-  { icon: "🔍", slug: "knowledge-panel-management", title: "Google Knowledge Panel Optimization", desc: "That information box on the right side of Google is the first thing most people read about you. We claim, verify, and optimise it — correct photo, accurate bio, proper social links, current career details.", featured: false },
-  { icon: "🤖", slug: "ai-search-reputation", title: "AI Search Reputation & Generative Engine Optimization", desc: "ChatGPT, Google Gemini, Perplexity, and Copilot now summarise public figures in a single paragraph. If your web footprint skews negative, so does the AI's answer. We shape the source material these models rely on.", featured: false },
-  { icon: "📱", slug: "social-media-reputation", title: "Social Media Reputation Defense", desc: "Real-time sentiment tracking across Instagram, X, TikTok, Reddit, YouTube, and Threads. Coordinated attack detection, toxic content reporting, platform escalation, and positive narrative amplification.", featured: false },
-  { icon: "⭐", slug: "review-management", title: "Review & Public Rating Management", desc: "IMDb scores, Google reviews, Rotten Tomatoes ratings, Glassdoor — public ratings influence casting decisions, endorsement deals, and fan perception. We help improve and protect them ethically.", featured: false },
-  { icon: "🗑️", slug: "google-review-removal", title: "Google Review Removal Service", desc: "Fake one-star reviews, competitor attacks, and bot spam can destroy your Google rating overnight. We flag, report, and remove policy-violating reviews through every available channel.", featured: false },
-  { icon: "🔐", slug: "reputation-protection", title: "Ongoing Reputation Monitoring & Protection", desc: "24/7 web monitoring, early-warning alerts, and rapid response capability. We catch new threats before they gain traction — because cleaning up a problem costs ten times more than preventing one.", featured: false },
+  { slug: "negative-search-results", title: "Negative Search Result Removal & Suppression", desc: "Assess each negative result for removal eligibility or an accurate competing record. Search suppression changes relative visibility; it does not delete the source or guarantee permanent rankings." },
+  { slug: "google-results-removal", title: "Google Content Removal & Takedowns", desc: "DMCA filings, legal demand letters, Google policy violation reports, and direct publisher negotiation. If content qualifies for deletion, we use every route that applies." },
+  { slug: "celebrity-crisis-management", title: "Celebrity Crisis Management", desc: "Scandals, false accusations, cancel culture pile-ons, leaked content, arrest records — tell us what was published and where it is spreading. The first 48 hours matter most." },
+  { slug: "wikipedia-for-celebrities", title: "Wikipedia Page Creation, Editing & Monitoring", desc: "Your Wikipedia page feeds directly into Google Knowledge Panels and AI search results. We assess notability, prepare disclosed drafts and correction requests, and watch for vandalism, all within Wikipedia's editorial policies." },
+  { slug: "knowledge-panel-management", title: "Google Knowledge Panel Optimization", desc: "That information box on the right side of Google is the first thing most people read about you. We claim, verify, and optimise it — correct photo, accurate bio, proper social links, current career details." },
+  { slug: "ai-search-reputation", title: "AI Search Reputation & Generative Engine Optimization", desc: "ChatGPT, Google Gemini, Perplexity, and Copilot now summarise public figures in a single paragraph. If your web footprint skews negative, so does the AI's answer. We shape the source material these models rely on." },
+  { slug: "social-media-reputation", title: "Social Media Reputation Defense", desc: "Real-time sentiment tracking across Instagram, X, TikTok, Reddit, YouTube, and Threads. Coordinated attack detection, toxic content reporting, platform escalation, and positive narrative amplification." },
+  { slug: "review-management", title: "Review & Public Rating Management", desc: "IMDb scores, Google reviews, Rotten Tomatoes ratings, Glassdoor — public ratings influence casting decisions, endorsement deals, and fan perception. We help improve and protect them ethically." },
+  { slug: "google-review-removal", title: "Google Review Removal Service", desc: "Fake one-star reviews, competitor attacks, and bot spam can destroy your Google rating overnight. We flag, report, and remove policy-violating reviews through every available channel." },
+  { slug: "reputation-protection", title: "Ongoing Reputation Monitoring & Protection", desc: "Web monitoring with early-warning alerts, so new threats are seen while they are still small and easier to answer." },
 ];
 
-const ServicesSection = () => {
-  return (
-    <section id="services" className="py-[clamp(64px,8vw,108px)] bg-background" aria-label="Celebrity reputation management services">
-      <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
-        <header className="text-center max-w-[640px] mx-auto mb-12">
-          <div className="inline-flex items-center gap-2.5 mb-4" aria-hidden="true">
-            <div className="w-6 h-px bg-gold" />
-            <span className="text-[11px] tracking-[0.14em] uppercase text-gold font-bold">Our Services</span>
-            <div className="w-6 h-px bg-gold" />
-          </div>
-          <h2 className="font-display text-[clamp(1.625rem,2.8vw,2.5rem)] tracking-tight mb-4">
-            Celebrity Reputation Management <em className="text-gold italic">Services</em> — Full-Service Online Protection
-          </h2>
-          <p className="text-muted-foreground text-[17px] leading-relaxed">
-            Specialized services covering every surface where your reputation lives — Google search, our <Link to="/services/website-takedown-service" className="text-gold hover:text-gold-light underline">website takedown service</Link>, <Link to="/services/wikipedia-for-celebrities" className="text-gold hover:text-gold-light underline">Wikipedia</Link>, <Link to="/services/ai-search-reputation" className="text-gold hover:text-gold-light underline">AI-generated summaries</Link>, and social media.
-          </p>
-        </header>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-border border border-border overflow-hidden">
-          {services.map((svc, i) => (
-            <motion.article
-              key={svc.title}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: i * 0.05, duration: 0.5 }}
-              className={`p-[clamp(24px,3vw,38px)] relative group transition-colors ${
-                svc.featured ? "bg-primary" : "bg-card hover:bg-secondary"
-              }`}
-            >
-              <div className="absolute top-0 inset-x-0 h-px bg-gold scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-500" aria-hidden="true" />
-              <div
-                className={`font-display text-sm tracking-[0.2em] mb-5 ${
-                  svc.featured ? "text-gold-light" : "text-gold"
-                }`}
-                aria-hidden="true"
-              >
-                {String(i + 1).padStart(2, "0")}
-              </div>
-              <h3 className={`font-display text-[1.35rem] font-normal mb-2.5 leading-[1.2] ${svc.featured ? "text-primary-foreground" : "text-primary"}`}>
-                {svc.title}
-              </h3>
-              <p className={`text-sm leading-[1.75] mb-5 ${svc.featured ? "text-primary-foreground/70" : "text-ink-muted"}`}>
-                {svc.desc}
-              </p>
-              <Link to={`/services/${svc.slug}`} className={`text-[10px] uppercase tracking-[0.2em] font-bold inline-flex items-center gap-2 group-hover:gap-3 transition-all ${svc.featured ? "text-gold-light" : "text-gold"}`}>
-                Learn more
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </Link>
-            </motion.article>
-          ))}
-        </div>
-
-
-        <div className="text-center mt-10">
-          <p className="text-muted-foreground text-sm mb-3">
-            Not sure where to start? That's normal — most clients aren't. See our <Link to="/reviews" className="text-gold hover:text-gold-light transition-colors font-medium">celebrity reputation management reviews</Link>.
-          </p>
-          <Link
-            to="/free-consultation"
-            className="inline-flex items-center gap-2 bg-gold text-primary-foreground px-6 py-3 rounded text-sm font-bold shadow-gold hover:bg-gold-light hover:-translate-y-0.5 transition-all"
-          >
-            Talk to Us — We'll Figure It Out Together
-          </Link>
-        </div>
-      </div>
-    </section>
-  );
-};
+const ServicesSection = () => (
+  <section id="services" className="py-[clamp(56px,7vw,100px)] bg-card border-y border-border" aria-labelledby="services-title">
+    <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 id="services-title" className="section-title max-w-[22ch]">Celebrity reputation management services</h2>
+      <p className="mt-4 text-lg leading-relaxed text-muted-foreground max-w-[62ch]">
+        We cover the places where a public name lives: Google search, our <Link to="/services/website-takedown-service" className="text-link">website takedown service</Link>, <Link to="/services/wikipedia-for-celebrities" className="text-link">Wikipedia</Link>, <Link to="/services/ai-search-reputation" className="text-link">AI answers</Link> and social media.
+      </p>
+      <ul className="mt-10 grid md:grid-cols-2 gap-x-12 border-t border-border">
+        {services.map((svc) => (
+          <li key={svc.slug} className="border-b border-border">
+            <Link to={`/services/${svc.slug}`} className="group block py-6">
+              <h3 className="font-display text-2xl font-semibold leading-tight group-hover:text-gold">{svc.title}</h3>
+              <p className="mt-2 text-base leading-relaxed text-muted-foreground">{svc.desc}</p>
+            </Link>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-8 text-lg">
+        <Link to="/services" className="text-link">Compare all services</Link> or read <Link to="/reviews" className="text-link">how to check reputation management reviews</Link> before you hire anyone.
+      </p>
+    </div>
+  </section>
+);
 
 export default ServicesSection;

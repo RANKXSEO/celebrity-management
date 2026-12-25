@@ -1,24 +1,15 @@
-import { useState, useEffect } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
+import { TEL } from "@/lib/site";
 
+/** Fixed bar on phones: call or ask for the audit. Not shown where the form already is. */
 const FloatingCta = () => {
-  const [visible, setVisible] = useState(false);
-
-  useEffect(() => {
-    const timer = setTimeout(() => setVisible(true), 2000);
-    return () => clearTimeout(timer);
-  }, []);
-
-  if (!visible) return null;
-
+  const { pathname } = useLocation();
+  if (["/free-consultation", "/contact", "/thank-you"].includes(pathname)) return null;
   return (
-    <Link
-      to="/free-consultation"
-      className="fixed bottom-6 right-6 z-50 bg-gold text-primary px-6 py-3.5 text-[10px] font-bold uppercase tracking-[0.22em] shadow-gold border border-gold-light/40 hover:bg-gold-light hover:-translate-y-0.5 transition-all"
-      aria-label="Request a free reputation audit"
-    >
-      Free Reputation Audit
-    </Link>
+    <nav aria-label="Contact" className="phone-bar lg:hidden fixed inset-x-0 bottom-0 z-40 grid grid-cols-[1fr_2fr] bg-primary border-t border-gold/40">
+      <a href={TEL} className="flex items-center justify-center min-h-[52px] font-semibold text-primary-foreground">Call</a>
+      <Link to="/free-consultation" className="flex items-center justify-center min-h-[52px] font-semibold bg-gold text-primary">Get a free audit</Link>
+    </nav>
   );
 };
 

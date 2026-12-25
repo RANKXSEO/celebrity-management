@@ -33,7 +33,7 @@ const RelatedLinks = ({
   return (
     <aside
       aria-label={title}
-      className={`bg-card border border-border rounded-2xl p-6 mb-10 ${className}`}
+      className={`bg-card border border-border rounded-sm p-6 mb-10 ${className}`}
     >
       <h3 className="font-display text-lg font-bold mb-3">{title}</h3>
       <ul className="space-y-2 mb-3">
@@ -41,9 +41,8 @@ const RelatedLinks = ({
           <li key={path}>
             <SmartLink
               to={path}
-              role="exact"
-              className="text-sm text-gold hover:text-gold-light transition-colors font-medium"
-              suffix=" →"
+              className="text-sm text-gold hover:text-gold-light font-medium"
+              
             />
           </li>
         ))}
@@ -51,9 +50,8 @@ const RelatedLinks = ({
           <li key={path}>
             <SmartLink
               to={path}
-              role="partial"
-              className="text-sm text-gold hover:text-gold-light transition-colors font-medium"
-              suffix=" →"
+              className="text-sm text-gold hover:text-gold-light font-medium"
+              
             />
           </li>
         ))}
@@ -61,9 +59,8 @@ const RelatedLinks = ({
       {hubUp && (
         <SmartLink
           to={hubUp.to}
-          role="branded"
-          className="text-sm text-gold hover:text-gold-light transition-colors font-bold inline-block"
-          suffix=" →"
+          className="text-sm text-gold hover:text-gold-light font-bold inline-block"
+          
         >
           {hubUp.label}
         </SmartLink>

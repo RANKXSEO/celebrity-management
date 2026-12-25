@@ -79,7 +79,7 @@ export const clusters: Cluster[] = [
     ],
   },
   {
-    label: "Crisis response",
+    label: "Crisis planning and response",
     pillar: "/blog/crisis-communication-plan-guide",
     spokes: [
       "/blog/first-48-hours-celebrity-crisis",

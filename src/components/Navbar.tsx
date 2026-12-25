@@ -1,116 +1,42 @@
-import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import Logo from "./Logo";
+import { PHONE, TEL } from "@/lib/site";
 
-const navLinks = [
+const links = [
   { label: "Services", href: "/services" },
-  { label: "Google Review Removal", href: "/services/google-review-removal" },
-  { label: "Who We Serve", href: "/who-we-serve" },
-  { label: "Solutions", href: "/solutions" },
+  { label: "Review removal", href: "/services/google-review-removal", wide: true },
+  { label: "Problems we solve", href: "/solutions" },
+  { label: "Who we serve", href: "/who-we-serve" },
+  { label: "Guides", href: "/blog" },
   { label: "About", href: "/about" },
-  { label: "Blog", href: "/blog" },
-  { label: "FAQ", href: "/resources/faq" },
 ];
 
+/** The phone menu is opened by src/site.ts through data-menu. */
 const Navbar = () => {
-  const [scrolled, setScrolled] = useState(false);
-  const [mobileOpen, setMobileOpen] = useState(false);
-  const location = useLocation();
-  const isHome = location.pathname === "/";
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 30);
-    window.addEventListener("scroll", onScroll);
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
-
-  useEffect(() => {
-    setMobileOpen(false);
-  }, [location]);
-
-  const getHref = (link: typeof navLinks[0]) => {
-    if (isHome) {
-      if (link.label === "Services") return "#services";
-      if (link.label === "Who We Serve") return "#who-we-serve";
-      if (link.label === "Blog") return "#blog";
-      if (link.label === "FAQ") return "#faq";
-    }
-    return link.href;
-  };
-
-  const renderLink = (link: typeof navLinks[0], className: string, onClick?: () => void) => {
-    const href = getHref(link);
-    if (href.startsWith("#")) {
-      return <a key={link.label} href={href} className={className} onClick={onClick}>{link.label}<span className="absolute -bottom-1 inset-x-0 h-px bg-gold scale-x-0 group-hover:scale-x-100 transition-transform origin-left" aria-hidden="true" /></a>;
-    }
-    return <Link key={link.label} to={href} className={className} onClick={onClick}>{link.label}<span className="absolute -bottom-1 inset-x-0 h-px bg-gold scale-x-0 group-hover:scale-x-100 transition-transform origin-left" aria-hidden="true" /></Link>;
-  };
-
+  const { pathname } = useLocation();
+  const current = (href: string) => (pathname === href ? ({ "aria-current": "page" } as const) : {});
   return (
-    <nav
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 border-b ${
-        scrolled
-          ? "bg-primary/95 backdrop-blur-xl border-gold/20"
-          : "bg-transparent border-primary-foreground/10"
-      }`}
-      aria-label="Main navigation"
-    >
-      <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-[70px]">
-        <Link to="/" aria-label="Celebrity Reputation Management Agency — Home">
-          <Logo light />
-        </Link>
-
-        <div className="hidden lg:flex items-center gap-7">
-          {navLinks.map((link) =>
-            renderLink(link, "text-[10px] uppercase tracking-[0.18em] font-medium text-primary-foreground/60 hover:text-gold-light transition-colors relative group")
-          )}
-        </div>
-
+    <header className="site-head fixed inset-x-0 top-0 z-50 bg-primary border-b border-primary-foreground/15">
+      <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-6 h-[70px]">
+        <Link to="/" aria-label="Celebrity Reputation Management Agency, home"><Logo /></Link>
+        <nav aria-label="Main navigation" className="hidden lg:flex items-center gap-6 xl:gap-8">
+          {links.map((l) => (
+            <Link key={l.href} to={l.href} {...current(l.href)} className={`nav-link py-2 text-[15px] text-primary-foreground/85 hover:text-gold-light ${l.wide ? "hidden xl:block" : ""}`}>{l.label}</Link>
+          ))}
+        </nav>
         <div className="hidden lg:flex items-center gap-5 flex-shrink-0">
-          <a href="tel:+16462224346" className="text-[11px] uppercase tracking-[0.14em] text-primary-foreground/60 hover:text-primary-foreground transition-colors">
-            <strong className="text-gold-light font-bold">(646) 222-4346</strong>
-          </a>
-          <Link to="/free-consultation" className="border border-gold text-gold-light px-4 py-2.5 text-[10px] font-bold uppercase tracking-[0.2em] hover:bg-gold hover:text-primary transition-all">
-            Free Audit
-          </Link>
+          <a href={TEL} className="hidden xl:block text-[15px] font-semibold text-primary-foreground hover:text-gold-light">{PHONE}</a>
+          <Link to="/free-consultation" className="btn btn-gold btn-small">Free audit</Link>
         </div>
-
-
-        <button
-          className="lg:hidden flex flex-col gap-[5px] p-1.5"
-          onClick={() => setMobileOpen(!mobileOpen)}
-          aria-label="Toggle menu"
-          aria-expanded={mobileOpen}
-        >
-          <span className={`block w-[22px] h-0.5 bg-primary-foreground rounded transition-transform ${mobileOpen ? 'rotate-45 translate-y-[7px]' : ''}`} />
-          <span className={`block w-[22px] h-0.5 bg-primary-foreground rounded transition-opacity ${mobileOpen ? 'opacity-0' : ''}`} />
-          <span className={`block w-[22px] h-0.5 bg-primary-foreground rounded transition-transform ${mobileOpen ? '-rotate-45 -translate-y-[7px]' : ''}`} />
-        </button>
+        <button type="button" data-menu aria-expanded="false" aria-controls="phone-menu" className="lg:hidden -mr-2 px-2 min-h-[48px] font-semibold text-primary-foreground">Menu</button>
       </div>
-
-      {mobileOpen && (
-        <div className="lg:hidden bg-navy-mid border-t border-gold/10 py-3">
-          {navLinks.map((link) => {
-            const href = getHref(link);
-            if (href.startsWith("#")) {
-              return (
-                <a key={link.label} href={href} onClick={() => setMobileOpen(false)} className="block px-6 py-3 text-base text-primary-foreground/70 hover:text-primary-foreground font-medium border-b border-primary-foreground/[0.04]">
-                  {link.label}
-                </a>
-              );
-            }
-            return (
-              <Link key={link.label} to={href} onClick={() => setMobileOpen(false)} className="block px-6 py-3 text-base text-primary-foreground/70 hover:text-primary-foreground font-medium border-b border-primary-foreground/[0.04]">
-                {link.label}
-              </Link>
-            );
-          })}
-          <Link to="/free-consultation" onClick={() => setMobileOpen(false)} className="flex justify-center items-center mx-6 mt-4 bg-gold text-primary-foreground py-3 rounded font-bold">
-            Free Reputation Audit
-          </Link>
-        </div>
-      )}
-    </nav>
+      <nav id="phone-menu" aria-label="Phone navigation" hidden className="lg:hidden bg-primary border-t border-primary-foreground/15 px-4 sm:px-6 pb-6 max-h-[calc(100dvh-70px)] overflow-y-auto">
+        {[...links, { label: "Questions and answers", href: "/resources" }, { label: "Contact", href: "/contact" }].map((l) => (
+          <Link key={l.href} to={l.href} {...current(l.href)} className="flex items-center min-h-[52px] text-lg text-primary-foreground border-b border-primary-foreground/10">{l.label}</Link>
+        ))}
+        <a href={TEL} className="btn btn-line w-full mt-5">Call {PHONE}</a>
+      </nav>
+    </header>
   );
 };
 

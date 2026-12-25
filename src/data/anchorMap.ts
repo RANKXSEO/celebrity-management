@@ -94,9 +94,9 @@ export const anchorMap: Record<string, AnchorTarget> = {
     generic: ["remove damaging results", "get URLs taken down"],
   }),
   "/services/celebrity-crisis-management": t("/services/celebrity-crisis-management", "services", {
-    exact: ["celebrity crisis management", "24/7 celebrity crisis response"],
+    exact: ["celebrity crisis management", "celebrity crisis response"],
     partial: ["emergency PR crisis desk", "first-48-hour crisis containment"],
-    branded: ["our celebrity crisis team", "our 24/7 crisis desk"],
+    branded: ["our celebrity crisis team", "our crisis desk"],
     generic: ["get emergency help", "crisis response now"],
   }),
   "/services/wikipedia-for-celebrities": t("/services/wikipedia-for-celebrities", "services", {
@@ -260,7 +260,7 @@ export const anchorMap: Record<string, AnchorTarget> = {
     generic: ["for influencers and creators", "creator reputation help"],
   }),
   "/who-we-serve/executives-ceos": t("/who-we-serve/executives-ceos", "audiences", {
-    exact: ["executive reputation management"],
+    exact: ["reputation management for executives"],
     partial: ["ORM for CEOs and public-company leaders", "C-suite reputation defence"],
     branded: ["how we work with executives", "our executive practice"],
     generic: ["for executives and CEOs", "executive reputation help"],
@@ -334,7 +334,7 @@ export const anchorMap: Record<string, AnchorTarget> = {
     generic: ["read the executive guide", "guide for company leaders"],
   }),
   "/blog/remove-negative-google-reviews": t("/blog/remove-negative-google-reviews", "blog", {
-    exact: ["remove negative Google reviews"],
+    exact: ["how to remove negative Google reviews"],
     partial: ["how to get fake reviews taken down", "handling review bombing"],
     branded: ["our review removal guide", "how our review desk works"],
     generic: ["read the reviews guide", "more on review problems"],

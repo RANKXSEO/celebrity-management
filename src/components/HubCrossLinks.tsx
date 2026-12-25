@@ -40,7 +40,7 @@ const HubCrossLinks = ({ current }: HubCrossLinksProps) => {
         {siblings.map((path) => (
           <div
             key={path}
-            className="bg-card border border-border rounded-2xl p-6 hover:-translate-y-0.5 hover:shadow-md-custom transition-all"
+            className="bg-card border border-border rounded-sm p-6"
           >
             <p className="text-sm text-muted-foreground leading-relaxed mb-3">
               {HUB_BLURBS[path]}
@@ -48,8 +48,8 @@ const HubCrossLinks = ({ current }: HubCrossLinksProps) => {
             <SmartLink
               to={path}
               role="exact"
-              className="text-sm text-gold font-bold hover:text-gold-light transition-colors"
-              suffix=" →"
+              className="text-sm text-gold font-bold hover:text-gold-light"
+              
             />
           </div>
         ))}

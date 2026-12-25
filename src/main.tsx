@@ -1,7 +1,8 @@
+// Only for `npm run dev`. The live site is plain HTML with src/site.ts, see vite.config.ts.
 import { createRoot } from "react-dom/client";
-import App from "./App.tsx";
+import { BrowserRouter } from "react-router-dom";
+import { AppRoutes } from "./routes";
 import "./index.css";
 
-// Bootstrap v2
-const root = document.getElementById('root');
-if (root) createRoot(root).render(<App />);
+createRoot(document.getElementById("root")!).render(<BrowserRouter><AppRoutes /></BrowserRouter>);
+setTimeout(() => import("./site"), 300);

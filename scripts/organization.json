@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://celebrity-reputation-management.com/#organization",
+      "name": "Celebrity Reputation Management Agency",
+      "alternateName": [
+        "Celebrity ORM Agency",
+        "CRMA"
+      ],
+      "url": "https://celebrity-reputation-management.com",
+      "description": "Online reputation management and digital PR for celebrities, public figures, executives, entrepreneurs and businesses. Content removal eligibility, search suppression, Wikipedia advisory, Knowledge Panels and AI-search reputation.",
+      "areaServed": [
+        "United States",
+        "United Kingdom",
+        "Worldwide"
+      ],
+      "slogan": "One bad headline shouldn't define your legacy.",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+1-646-222-4346",
+          "contactType": "customer service",
+          "availableLanguage": [
+            "English"
+          ],
+          "email": "contact@celebrity-reputation-management.com"
+        }
+      ],
+      "knowsAbout": [
+        "Online Reputation Management",
+        "Celebrity Reputation Management",
+        "Public Figure Reputation Management",
+        "Search Engine Result Suppression",
+        "Google Content Removal",
+        "DMCA Takedowns",
+        "Celebrity Crisis Management",
+        "Cancel Culture Reputation Repair",
+        "Wikipedia Page Management",
+        "Wikipedia Editing for Celebrities",
+        "Google Knowledge Panel Management",
+        "Generative Engine Optimization",
+        "AI Search Reputation Management",
+        "Social Media Reputation Management",
+        "Defamation Removal",
+        "Leaked Content Removal",
+        "Scandal Recovery",
+        "Reputation Monitoring"
+      ],
+      "email": "contact@celebrity-reputation-management.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://celebrity-reputation-management.com/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://celebrity-reputation-management.com/og-image.png"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://celebrity-reputation-management.com/#website",
+      "url": "https://celebrity-reputation-management.com",
+      "name": "Celebrity Reputation Management Agency",
+      "publisher": {
+        "@id": "https://celebrity-reputation-management.com/#organization"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}

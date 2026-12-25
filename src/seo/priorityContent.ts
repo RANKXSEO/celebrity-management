@@ -5,8 +5,6 @@ export function applyPriorityContent(pages: ServicePageData[]) {
   const search = pages.find(page => page.slug === 'negative-search-results');
   if (search) {
     search.heroDesc = 'Some Google results qualify for policy removal. Others are lawful reporting and need an accurate competing record, not a deletion promise. We assess each URL, document the available route and build a search strategy around your name and goals. Google, publishers and courts control their own decisions.';
-    search.stats = undefined;
-    search.testimonial = undefined;
     search.sections = [
       { title: 'Which results are removable and which need suppression?', content: '| Result type | Starting route | Important limit |\n| --- | --- | --- |\n| Exposed personal information | Google privacy report and source request | Public-interest exceptions can apply |\n| Copyright infringement | Rights-holder notice to the relevant provider | Copyright ownership must be established |\n| Corrected or deleted page | Google outdated-content tool | The source must already have changed |\n| Disputed factual reporting | Documented publisher correction request | A dispute alone is not a removal order |\n| Lawful, accurate negative coverage | Improve competing owned and earned assets | The original remains online and rankings can change |\n\n[Google’s personal-information policy](https://support.google.com/websearch/answer/9673730) and [outdated-content instructions](https://support.google.com/websearch/answer/7041154) describe distinct eligibility tests. A reputation agency cannot replace those tests with a payment or a blanket guarantee.' },
       { title: 'How does search suppression work?', content: 'Suppression means improving the visibility of relevant pages for a particular query so they can compete with an unfavorable result. It does not delete that result or make it inaccessible. Start with an accurate owned biography, coherent verified profiles and substantive work that can support legitimate coverage. Our [digital PR service](/services/digital-pr-tier-one-placements) develops editorial opportunities rather than a network of empty pages.\n\nA campaign needs enough useful material to answer the same name query. A press release syndicated across many domains is not the same as independent coverage. Google explains its approach in the [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide). Buying manipulative links or manufacturing endorsements is not a sustainable substitute for relevance.' },
@@ -33,9 +31,7 @@ export function applyPriorityContent(pages: ServicePageData[]) {
   const ai = pages.find(page => page.slug === 'ai-search-reputation');
   if (ai) ai.heroDesc = 'AI reputation management records what assistants say about you and checks the sources behind factual claims. We work on correctable source errors, clear official information and legitimate public coverage. Retrieval and model behavior vary by platform and prompt. We cannot directly edit a model’s training data or guarantee an answer.';
   for (const page of pages) {
-    const override = (overrides as Record<string, { h1: string }>)[`/services/${page.slug}`];
-    if (override) page.h1 = override.h1;
-    page.stats = undefined;
-    page.testimonial = undefined;
+    const override = (overrides as Record<string, { h1?: string }>)[`/services/${page.slug}`];
+    if (override?.h1) page.h1 = override.h1;
   }
 }

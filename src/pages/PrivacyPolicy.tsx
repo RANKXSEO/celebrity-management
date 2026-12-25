@@ -10,12 +10,12 @@ const PrivacyPolicy = () => {
 
   return (
     <PageLayout>
-      <section className="bg-primary pt-[120px] pb-[clamp(40px,5vw,60px)]">
+      <section className="bg-primary pt-[118px] pb-[clamp(40px,5vw,60px)]">
         <div className="max-w-[800px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="font-display text-[clamp(2rem,4vw,3rem)] text-primary-foreground font-bold tracking-tight mb-3">
+          <h1 className="font-display text-[clamp(2rem,4vw,3rem)] text-primary-foreground font-bold mb-3">
             Privacy Policy
           </h1>
-          <p className="text-primary-foreground/75 text-sm">Last updated: February 28, 2026</p>
+          <p className="text-primary-foreground/75 text-sm">Last updated: December 25, 2026</p>
         </div>
       </section>
 
@@ -30,9 +30,9 @@ const PrivacyPolicy = () => {
 
             <div>
               <h2 className="font-display text-xl font-bold text-primary mb-3">2. Information We Collect</h2>
-              <p><strong>Personal Information You Provide:</strong> When you submit our contact or consultation forms, we collect your name, email address, phone number, industry, and the details you share about your situation. All submissions are treated as strictly confidential.</p>
-              <p className="mt-2"><strong>Automatically Collected Information:</strong> We may collect your IP address, browser type, operating system, device identifiers, referring URLs, pages visited, and timestamps through standard web server logs and analytics tools.</p>
-              <p className="mt-2"><strong>Cookies and Tracking Technologies:</strong> We use essential cookies for site functionality, performance cookies for speed optimisation, and analytics cookies to understand how visitors use our site. We also use local storage for user preferences. You can control cookie preferences through your browser settings. For more information, see Section 12 below.</p>
+              <p><strong>Personal Information You Provide:</strong> When you submit our contact or consultation forms, we collect your name, email address, phone number (if you enter it), how urgent the matter is, the page you wrote from and the details you share. The request is sent to us by email and stored on our web server, in a folder that is not reachable from the internet. All submissions are treated as strictly confidential.</p>
+              <p className="mt-2"><strong>Automatically Collected Information:</strong> We may collect your IP address, browser type, operating system, device identifiers, referring URLs, pages visited, and timestamps through standard web server logs kept by our hosting provider. We do not use analytics tools on this website.</p>
+              <p className="mt-2"><strong>Cookies and Tracking Technologies:</strong> This website does not set cookies and does not store anything in your browser. Fonts and images come from our own server, not from third parties.</p>
               <p className="mt-2"><strong>Third-Party Data:</strong> We may receive information from publicly available sources during the course of our reputation management services. This data is used solely for the purposes of client engagements and is subject to all confidentiality protections described herein.</p>
             </div>
 
@@ -42,7 +42,7 @@ const PrivacyPolicy = () => {
               <ul className="list-disc pl-6 space-y-1.5 mt-2">
                 <li><strong>Consent:</strong> When you voluntarily submit a form or subscribe to communications</li>
                 <li><strong>Contractual Necessity:</strong> When processing is necessary to perform our services under an engagement agreement</li>
-                <li><strong>Legitimate Interest:</strong> For website analytics, security, and fraud prevention, balanced against your privacy rights</li>
+                <li><strong>Legitimate Interest:</strong> For website security and fraud prevention, balanced against your privacy rights</li>
                 <li><strong>Legal Obligation:</strong> When we are required to retain or disclose data under applicable law</li>
               </ul>
             </div>
@@ -87,7 +87,6 @@ const PrivacyPolicy = () => {
               <ul className="list-disc pl-6 space-y-1.5 mt-2">
                 <li><strong>Contact form submissions:</strong> Retained for up to 24 months unless you request earlier deletion</li>
                 <li><strong>Client engagement data:</strong> Retained for the duration of the engagement plus 7 years for legal and regulatory compliance</li>
-                <li><strong>Website analytics data:</strong> Aggregated and anonymised within 26 months</li>
                 <li><strong>Financial records:</strong> Retained for 7 years as required by tax and accounting regulations</li>
               </ul>
               <p className="mt-2">Upon expiry of retention periods, data is securely deleted or irreversibly anonymised.</p>
@@ -106,7 +105,7 @@ const PrivacyPolicy = () => {
                 <li><strong>Withdraw Consent:</strong> Where processing is based on consent, withdraw it at any time without affecting the lawfulness of prior processing</li>
                 <li><strong>Non-Discrimination (CCPA):</strong> California residents will not be discriminated against for exercising their privacy rights</li>
               </ul>
-              <p className="mt-2">To exercise any of these rights, contact us at <a href="mailto:contact@celebrity-reputation-management.com" className="text-gold hover:text-gold-light transition-colors font-medium">contact@celebrity-reputation-management.com</a>. We will respond within 30 days (or sooner where required by law).</p>
+              <p className="mt-2">To exercise any of these rights, contact us at <a href="mailto:contact@celebrity-reputation-management.com" className="text-link">contact@celebrity-reputation-management.com</a>. We will respond within 30 days (or sooner where required by law).</p>
             </div>
 
             <div>
@@ -119,7 +118,7 @@ const PrivacyPolicy = () => {
                 <li>The right to correct inaccurate personal information</li>
                 <li>The right to limit use of sensitive personal information</li>
               </ul>
-              <p className="mt-2">We do <strong>not</strong> sell personal information. We do <strong>not</strong> share personal information for cross-context behavioural advertising. To submit a CCPA request, email <a href="mailto:contact@celebrity-reputation-management.com" className="text-gold hover:text-gold-light transition-colors">contact@celebrity-reputation-management.com</a>.</p>
+              <p className="mt-2">We do <strong>not</strong> sell personal information. We do <strong>not</strong> share personal information for cross-context behavioural advertising. To submit a CCPA request, email <a href="mailto:contact@celebrity-reputation-management.com" className="text-link">contact@celebrity-reputation-management.com</a>.</p>
             </div>
 
             <div>
@@ -136,7 +135,7 @@ const PrivacyPolicy = () => {
               <h2 className="font-display text-xl font-bold text-primary mb-3">11. Third-Party Services and Sharing</h2>
               <p>We may share your information with the following categories of third parties, solely for the purposes described in this policy:</p>
               <ul className="list-disc pl-6 space-y-1.5 mt-2">
-                <li><strong>Service providers:</strong> Hosting, analytics, email delivery, and payment processing partners who are contractually bound to protect your data</li>
+                <li><strong>Service providers:</strong> Hosting, email delivery, and payment processing partners who are contractually bound to protect your data</li>
                 <li><strong>Professional advisors:</strong> Legal counsel, accountants, and auditors under professional confidentiality obligations</li>
                 <li><strong>Law enforcement:</strong> When required by law, subpoena, or court order</li>
               </ul>
@@ -145,13 +144,7 @@ const PrivacyPolicy = () => {
 
             <div>
               <h2 className="font-display text-xl font-bold text-primary mb-3">12. Cookies Policy</h2>
-              <p>Our website uses the following categories of cookies:</p>
-              <ul className="list-disc pl-6 space-y-1.5 mt-2">
-                <li><strong>Strictly Necessary:</strong> Required for the website to function (session management, security). These cannot be disabled.</li>
-                <li><strong>Performance:</strong> Help us understand how visitors interact with our site by collecting anonymised usage data.</li>
-                <li><strong>Functional:</strong> Remember your preferences and settings to enhance your experience.</li>
-              </ul>
-              <p className="mt-2">You can manage cookie preferences through your browser settings. Disabling certain cookies may affect website functionality. We do not use advertising or tracking cookies.</p>
+              <p>This website does not use cookies. If that changes, we will describe each cookie here and ask for your consent where the law requires it.</p>
             </div>
 
             <div>
@@ -173,8 +166,8 @@ const PrivacyPolicy = () => {
               <h2 className="font-display text-xl font-bold text-primary mb-3">16. Data Protection Officer</h2>
               <p>For GDPR and UK GDPR purposes, our designated Data Protection contact can be reached at:</p>
               <p className="mt-2">
-                <strong>Email:</strong> <a href="mailto:contact@celebrity-reputation-management.com" className="text-gold hover:text-gold-light transition-colors">contact@celebrity-reputation-management.com</a><br />
-                <strong>Phone:</strong> <a href="tel:+16462224346" className="text-gold hover:text-gold-light transition-colors">(646) 222-4346</a> (available 24/7)
+                <strong>Email:</strong> <a href="mailto:contact@celebrity-reputation-management.com" className="text-link">contact@celebrity-reputation-management.com</a><br />
+                <strong>Phone:</strong> <a href="tel:+16462224346" className="text-link">(646) 222-4346</a>
               </p>
             </div>
 
@@ -182,9 +175,9 @@ const PrivacyPolicy = () => {
               <h2 className="font-display text-xl font-bold text-primary mb-3">17. Complaints</h2>
               <p>If you are not satisfied with our response to a privacy concern, you have the right to lodge a complaint with a supervisory authority:</p>
               <ul className="list-disc pl-6 space-y-1.5 mt-2">
-                <li><strong>UK:</strong> Information Commissioner's Office (ICO) — <a href="https://ico.org.uk" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-light transition-colors">ico.org.uk</a></li>
+                <li><strong>UK:</strong> Information Commissioner's Office (ICO) — <a href="https://ico.org.uk" target="_blank" rel="noopener noreferrer" className="text-link">ico.org.uk</a></li>
                 <li><strong>EU:</strong> Your local Data Protection Authority</li>
-                <li><strong>US:</strong> Federal Trade Commission (FTC) — <a href="https://ftc.gov" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-light transition-colors">ftc.gov</a></li>
+                <li><strong>US:</strong> Federal Trade Commission (FTC) — <a href="https://ftc.gov" target="_blank" rel="noopener noreferrer" className="text-link">ftc.gov</a></li>
               </ul>
             </div>
 
@@ -192,15 +185,15 @@ const PrivacyPolicy = () => {
               <h2 className="font-display text-xl font-bold text-primary mb-3">18. Contact Us</h2>
               <p>If you have questions about this Privacy Policy or wish to exercise your data rights, contact us:</p>
               <p className="mt-2">
-                <strong>Email:</strong> <a href="mailto:contact@celebrity-reputation-management.com" className="text-gold hover:text-gold-light transition-colors">contact@celebrity-reputation-management.com</a><br />
-                <strong>Phone:</strong> <a href="tel:+16462224346" className="text-gold hover:text-gold-light transition-colors">(646) 222-4346</a> (available 24/7)
+                <strong>Email:</strong> <a href="mailto:contact@celebrity-reputation-management.com" className="text-link">contact@celebrity-reputation-management.com</a><br />
+                <strong>Phone:</strong> <a href="tel:+16462224346" className="text-link">(646) 222-4346</a>
               </p>
             </div>
           </div>
 
           <div className="mt-12 text-center">
-            <Link to="/free-consultation" className="inline-block bg-gold text-primary-foreground px-6 py-3 rounded-lg text-sm font-bold hover:bg-gold-light hover:-translate-y-0.5 transition-all shadow-gold">
-              Request a Confidential Consultation →
+            <Link to="/free-consultation" className="btn btn-gold">
+              Request a Confidential Consultation
             </Link>
           </div>
         </article>

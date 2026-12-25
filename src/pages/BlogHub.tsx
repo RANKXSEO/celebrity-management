@@ -2,16 +2,17 @@ import { Link } from "react-router-dom";
 import PageLayout from "@/components/PageLayout";
 import HubIntro, { faqJsonLd } from "@/components/HubIntro";
 import HubCrossLinks from "@/components/HubCrossLinks";
+import CtaBanner from "@/components/CtaBanner";
 import usePageSEO, { BASE_URL } from "@/hooks/usePageSEO";
 import { useMemo } from "react";
 import { clusters } from '@/data/blogClusters';
 
-import imgDefamationTrial from "@/assets/blog/defamation-trial.jpg";
-import imgAwardsStage from "@/assets/blog/awards-stage-crisis.jpg";
-import imgFashionBacklash from "@/assets/blog/fashion-brand-backlash.jpg";
-import imgBrandBoycott from "@/assets/blog/brand-boycott.jpg";
-import imgDeepfake from "@/assets/blog/deepfake-reputation.jpg";
-import imgPrWar from "@/assets/blog/pr-war.jpg";
+const imgDefamationTrial = "/images/blog/defamation-trial";
+const imgAwardsStage = "/images/blog/awards-stage-crisis";
+const imgFashionBacklash = "/images/blog/fashion-brand-backlash";
+const imgBrandBoycott = "/images/blog/brand-boycott";
+const imgDeepfake = "/images/blog/deepfake-reputation";
+const imgPrWar = "/images/blog/pr-war";
 
 const HUB_FAQS = [
   { q: "How often is the blog updated?", a: "Article dates are displayed on each guide. Platform policies can change; check the linked primary sources before submitting a request." },
@@ -87,19 +88,6 @@ const blogPosts: { slug: string; title: string; tag: string; date: string; read:
   { slug: "how-to-remove-mugshots-from-google", title: "How to Remove Mugshots and Arrest Records From Google Search Results", tag: "Google", date: "Jul 29, 2025", read: "8 min" },
 ];
 
-const tagColors: Record<string, string> = {
-  Crisis: "bg-red-500/10 text-red-400",
-  "AI Search": "bg-blue-500/10 text-blue-400",
-  Wikipedia: "bg-emerald-500/10 text-emerald-400",
-  Google: "bg-yellow-500/10 text-yellow-600",
-  Education: "bg-purple-500/10 text-purple-400",
-  Social: "bg-pink-500/10 text-pink-400",
-  Legal: "bg-amber-500/10 text-amber-400",
-  "Digital PR": "bg-indigo-500/10 text-indigo-400",
-  "Case Study": "bg-gold/15 text-gold",
-
-};
-
 const BlogHub = () => {
   const jsonLd = useMemo(() => ({
     "@context": "https://schema.org",
@@ -114,7 +102,7 @@ const BlogHub = () => {
           "@type": "BlogPosting",
           "headline": p.title,
           "url": `${BASE_URL}/blog/${p.slug}`,
-          "datePublished": p.date,
+          "datePublished": new Date(p.date + " UTC").toISOString().slice(0, 10),
         })),
       },
       {
@@ -136,35 +124,30 @@ const BlogHub = () => {
 
   return (
     <PageLayout>
-      <section className="bg-primary pt-[120px] pb-[clamp(52px,7vw,80px)]">
+      <section className="bg-primary pt-[118px] pb-[clamp(52px,7vw,80px)]">
         <div className="max-w-[800px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="font-display text-[clamp(2rem,4vw,3.5rem)] text-primary-foreground font-bold tracking-tight mb-4">
-            Celebrity Reputation <em className="text-gold-light italic">Insights</em>
+          <h1 className="font-display text-[clamp(2rem,4vw,3.5rem)] text-primary-foreground font-bold mb-4">
+            Celebrity Reputation Insights
           </h1>
           <p className="text-primary-foreground/85 text-lg leading-relaxed">
-            Expert guides on <Link to="/services/celebrity-crisis-management" className="text-gold-light hover:underline">crisis management</Link>, <Link to="/services/negative-search-results" className="text-gold-light hover:underline">search result suppression</Link>, <Link to="/services/wikipedia-for-celebrities" className="text-gold-light hover:underline">Wikipedia management</Link>, and <Link to="/services/ai-search-reputation" className="text-gold-light hover:underline">AI search reputation</Link>.
+            Expert guides on <Link to="/services/celebrity-crisis-management" className="text-link">crisis management</Link>, <Link to="/services/negative-search-results" className="text-link">search result suppression</Link>, <Link to="/services/wikipedia-for-celebrities" className="text-link">Wikipedia management</Link>, and <Link to="/services/ai-search-reputation" className="text-link">AI search reputation</Link>.
           </p>
         </div>
       </section>
 
       <section className="py-[clamp(52px,7vw,80px)] bg-background">
         <div className="max-w-[1000px] mx-auto px-4 sm:px-6 lg:px-8">
-          <HubIntro intro={HUB_INTRO} faqs={HUB_FAQS} stats={[
-            { num: `${blogPosts.length}`, label: "In-depth guides" },
-            { num: "Search", label: "Removal and visibility" },
-            { num: "PR", label: "Editorial authority" },
-            { num: "Privacy", label: "Policy-based requests" },
-          ]} />
+          <HubIntro intro={HUB_INTRO} faqs={HUB_FAQS}>
           <div className="space-y-4">
             <nav aria-label="Reputation management topics" className="border-y border-border py-6 mb-8">
               <h2 className="font-display text-2xl mb-4">Browse by topic</h2>
-              <ul className="grid sm:grid-cols-2 gap-3">{clusters.map(cluster => <li key={cluster.pillar}><Link to={cluster.pillar} className="text-gold hover:underline">{cluster.label}</Link></li>)}</ul>
+              <ul className="grid sm:grid-cols-2 gap-3">{clusters.map(cluster => <li key={cluster.pillar}><Link to={cluster.pillar} className="text-link">{cluster.label}</Link></li>)}</ul>
             </nav>
             {blogPosts.map((post) => (
-              <Link key={post.slug} to={`/blog/${post.slug}`} className="flex gap-4 items-start bg-card border border-border rounded-xl p-5 hover:-translate-y-0.5 hover:shadow-md-custom transition-all group">
+              <Link key={post.slug} to={`/blog/${post.slug}`} className="flex gap-4 items-start bg-card border border-border rounded-sm p-5 group">
                 {post.image && (
                   <img
-                    src={post.image}
+                    src={`${post.image}-320.webp`}
                     alt={post.imageAlt || post.title}
                     loading="lazy"
                     width={1280}
@@ -174,19 +157,21 @@ const BlogHub = () => {
                 )}
                 <div>
                   <div className="flex items-center gap-2 mb-2">
-                    <span className={`text-[9px] font-bold tracking-[0.1em] uppercase px-2 py-0.5 rounded-full ${tagColors[post.tag] || "bg-muted text-muted-foreground"}`}>{post.tag}</span>
-                    <span className="text-[11px] text-ink-muted">{post.date}</span>
-                    <span className="text-[11px] text-ink-muted">· {post.read}</span>
+                    <span className={`text-[13px] font-bold tracking-[0.1em] px-2 py-0.5 rounded-full text-gold`}>{post.tag}</span>
+                    <span className="text-[13px] text-ink-muted">{post.date}</span>
+                    <span className="text-[13px] text-ink-muted">· {post.read}</span>
                   </div>
-                  <h2 className="font-body text-[16px] font-bold text-primary group-hover:text-gold transition-colors">{post.title}</h2>
+                  <h2 className="font-body text-[16px] font-bold text-primary group-hover:text-gold">{post.title}</h2>
                 </div>
               </Link>
 
             ))}
           </div>
+          </HubIntro>
           </div>
           <HubCrossLinks current="/blog" />
       </section>
+      <CtaBanner />
     </PageLayout>
   );
 };

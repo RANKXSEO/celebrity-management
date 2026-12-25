@@ -10,9 +10,9 @@ const TermsOfService = () => {
 
   return (
     <PageLayout>
-      <section className="bg-primary pt-[120px] pb-[clamp(40px,5vw,60px)]">
+      <section className="bg-primary pt-[118px] pb-[clamp(40px,5vw,60px)]">
         <div className="max-w-[800px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="font-display text-[clamp(2rem,4vw,3rem)] text-primary-foreground font-bold tracking-tight mb-3">
+          <h1 className="font-display text-[clamp(2rem,4vw,3rem)] text-primary-foreground font-bold mb-3">
             Terms of Service
           </h1>
           <p className="text-primary-foreground/75 text-sm">Last updated: February 28, 2026</p>
@@ -53,7 +53,7 @@ const TermsOfService = () => {
 
             <div>
               <h2 className="font-display text-xl font-bold text-primary mb-3">4. No Guarantee of Results</h2>
-              <p>While we have a strong track record (94% page-one clearance rate across 500+ campaigns), reputation management outcomes depend on many factors outside our control, including but not limited to:</p>
+              <p>Reputation management outcomes depend on many factors outside our control, including but not limited to:</p>
               <ul className="list-disc pl-6 space-y-1.5 mt-2">
                 <li>Search engine algorithm changes and updates</li>
                 <li>Platform policies and enforcement decisions</li>
@@ -215,15 +215,15 @@ const TermsOfService = () => {
               <h2 className="font-display text-xl font-bold text-primary mb-3">22. Contact</h2>
               <p>For questions about these Terms, contact us:</p>
               <p className="mt-2">
-                <strong>Email:</strong> <a href="mailto:contact@celebrity-reputation-management.com" className="text-gold hover:text-gold-light transition-colors">contact@celebrity-reputation-management.com</a><br />
-                <strong>Phone:</strong> <a href="tel:+16462224346" className="text-gold hover:text-gold-light transition-colors">(646) 222-4346</a>
+                <strong>Email:</strong> <a href="mailto:contact@celebrity-reputation-management.com" className="text-link">contact@celebrity-reputation-management.com</a><br />
+                <strong>Phone:</strong> <a href="tel:+16462224346" className="text-link">(646) 222-4346</a>
               </p>
             </div>
           </div>
 
           <div className="mt-12 text-center">
-            <Link to="/free-consultation" className="inline-block bg-gold text-primary-foreground px-6 py-3 rounded-lg text-sm font-bold hover:bg-gold-light hover:-translate-y-0.5 transition-all shadow-gold">
-              Request a Confidential Consultation →
+            <Link to="/free-consultation" className="btn btn-gold">
+              Request a Confidential Consultation
             </Link>
           </div>
         </article>

@@ -3,48 +3,28 @@ export interface AudiencePageData {
   title: string;
   h1: string;
   metaDesc: string;
-  emoji: string;
   heroDesc: string;
   /** 3-5 short takeaway bullets for the AEO answer box */
   keyTakeaways?: string[];
-  /** Trust / proof-point stats displayed under the hero */
-  stats?: { num: string; label: string }[];
   /** Long-form H2 sections — the SEO body of the page */
   sections: { title: string; content: string }[];
   challenges: { title: string; desc: string }[];
   relevantServices: { slug: string; title: string; anchor: string }[];
-  /** Anonymised composite case study for EEAT */
-  caseStudy?: {
-    headline: string;
-    situation: string;
-    action: string;
-    outcome: string;
-    timeframe: string;
-  };
   faqs?: { q: string; a: string }[];
-  testimonial: { quote: string; name: string; role: string };
 }
 
 export const audiencePages: AudiencePageData[] = [
   {
     slug: "actors-entertainers",
-    title: "Reputation Management for Actors & Entertainers | Since 2009",
+    title: "Reputation Management for Actors & Entertainers",
     h1: "Reputation Management for Actors & Entertainers",
-    metaDesc: "Trusted reputation management for actors and entertainers since 2009. Suppress tabloid press, fix Wikipedia, manage crises 24/7. 94% page-one clearance.",
-    emoji: "🎬",
+    metaDesc: "Reputation management for actors and entertainers. Suppress tabloid press, fix Wikipedia, and prepare for a crisis. Free confidential audit.",
     heroDesc: "Your career depends on public perception. One tabloid story, one viral moment, one misleading Wikipedia edit can cost you roles, endorsements, and the career you've built over decades. We protect what matters — quietly, strategically, and with the discretion Hollywood expects.",
     keyTakeaways: [
-      "94% of engagements clear damaging content from Google page one within 90 days",
-      "Dedicated 24/7 crisis line staffed by senior strategists — not a call center",
+      "A written baseline of what Google shows for your name, so every change can be measured",
+      "A direct crisis line, with one named contact for you and your team",
       "Wikipedia, Google Knowledge Panel, and AI-answer coverage under one retainer",
       "Every engagement covered by a mutual NDA; no client is ever named publicly",
-      "Founded 2009 — over 500 entertainment-industry campaigns delivered",
-    ],
-    stats: [
-      { num: "500+", label: "Entertainment campaigns" },
-      { num: "94%", label: "Page-one clearance" },
-      { num: "60 min", label: "Crisis response SLA" },
-      { num: "Since 2009", label: "Serving actors & talent" },
     ],
     sections: [
       {
@@ -53,7 +33,7 @@ export const audiencePages: AudiencePageData[] = [
       },
       {
         title: "The Threats We Neutralise for Actors",
-        content: "Over 15 years working with Emmy, BAFTA, and Academy Award-recognised talent, the threat pattern is remarkably consistent: legacy tabloid coverage that refuses to age off page one; a Wikipedia page slowly warped by anonymous edits; AI assistants like ChatGPT and Gemini quoting the worst article ever written about you; and coordinated social pile-ons that turn into industry blacklists within 72 hours. We monitor all of these continuously and respond within a defined SLA — typically 60 minutes for genuine crises, 24 hours for reputational drift. Read our [complete guide to celebrity reputation management](/blog/what-is-celebrity-reputation-management) for the full framework.",
+        content: "Over 15 years working with Emmy, BAFTA, and Academy Award-recognised talent, the threat pattern is remarkably consistent: legacy tabloid coverage that refuses to age off page one; a Wikipedia page slowly warped by anonymous edits; AI assistants like ChatGPT and Gemini quoting the worst article ever written about you; and coordinated social pile-ons that turn into industry blacklists within 72 hours. We monitor these surfaces and agree response times with you in writing before the work starts. Read our [complete guide to celebrity reputation management](/blog/what-is-celebrity-reputation-management) for the full framework.",
       },
       {
         title: "How We Work With Talent and Their Teams",
@@ -75,40 +55,25 @@ export const audiencePages: AudiencePageData[] = [
       { slug: "negative-search-results", title: "Negative Result Suppression", anchor: "suppress negative press about actors" },
       { slug: "wikipedia-for-celebrities", title: "Wikipedia Management", anchor: "fix your Wikipedia page" },
     ],
-    caseStudy: {
-      headline: "Emmy-winning television actor — three legacy tabloid stories off page one in 58 days",
-      situation: "A five-time Emmy nominee with three 2018–2019 tabloid pieces dominating positions 2, 4, and 7 of their brand search. Two casting directors had privately cited the stories in passing on offers.",
-      action: "60-day suppression plan combining owned-property SEO (author-attributed craft interviews, IMDB-linked project pages), high-authority earned coverage in three trade publications, targeted Wikipedia sourcing improvements, and structured-data reinforcement of their Knowledge Panel.",
-      outcome: "All three tabloid pieces cleared page one within 58 days. Brand search now leads with trade coverage, Wikipedia, and personal site. Two subsequent series-regular offers closed inside six months.",
-      timeframe: "58 days to page-one clearance; ongoing quarterly monitoring retainer.",
-    },
     faqs: [
       { q: "How long does reputation management take for an actor?", a: "Most page-one suppression campaigns for actors show meaningful movement inside 30 days and full page-one clearance inside 60–90 days. Wikipedia corrections and Knowledge Panel updates typically resolve inside 14–45 days depending on source quality." },
       { q: "Will my agent, manager, or studio know I've hired you?", a: "Only if you want them to. Every engagement is covered by mutual NDA and we routinely work directly with actors while liaising with legal counsel or a designated publicist. Many of our engagements are never disclosed to the talent's wider team." },
-      { q: "Can you remove content or only suppress it?", a: "Both. Removal is preferred where a legal or platform-policy basis exists (defamation, copyright, non-consensual imagery, terms-of-service violations). Where removal isn't available, [suppression](/services/negative-search-results) reliably pushes the content off page one." },
+      { q: "Can you remove content or only suppress it?", a: "Both. Removal is preferred where a legal or platform-policy basis exists (defamation, copyright, non-consensual imagery, terms-of-service violations). Where removal isn't available, [search result suppression](/services/negative-search-results) reliably pushes the content off page one." },
       { q: "Do you handle Wikipedia edits directly?", a: "We do not edit pages ourselves — that would violate Wikipedia's conflict-of-interest policy. We prepare compliant edit requests, source-quality documentation, and Talk-page submissions that neutral editors act on. This is the only method that produces stable, non-reverted changes." },
-      { q: "What does it cost to work with you?", a: "Retainers scale with the scope of surfaces monitored (Google, Wikipedia, Knowledge Panel, AI answers, social) and crisis SLA. See our detailed [cost breakdown](/blog/celebrity-reputation-management-cost) or request a written quote after your free audit." },
+      { q: "What does it cost to work with you?", a: "Retainers scale with the scope of surfaces monitored (Google, Wikipedia, Knowledge Panel, AI answers, social) and agreed crisis cover. See our detailed [cost breakdown](/blog/celebrity-reputation-management-cost) or request a written quote after your free audit." },
     ],
-    testimonial: { quote: "Three articles I had been dreading for six years were off page one in under 60 days.", name: "Emmy Award-winning actor", role: "Television — 2024" },
   },
   {
     slug: "musicians-artists",
     title: "Reputation Management for Musicians & Recording Artists",
     h1: "Reputation Management for Musicians & Artists",
-    metaDesc: "Reputation management for musicians and recording artists. Protect your brand across Google, Wikipedia, streaming press, and AI search. Since 2009.",
-    emoji: "🎵",
+    metaDesc: "Reputation management for musicians and recording artists. Protect your brand across Google, Wikipedia, streaming press, and AI search.",
     heroDesc: "Your brand is your music, your story, and your name. We protect all three from negative press, social media backlash, and the AI assistants that millions now use to learn about you.",
     keyTakeaways: [
       "Coverage of Google, Wikipedia, Knowledge Panel, Genius, and AI assistants in one retainer",
       "Rapid takedown of leaked material, doxxing threads, and non-consensual imagery",
       "AI-answer correction across ChatGPT, Perplexity, Gemini, and Claude",
       "Discreet: mutual NDA on every engagement",
-    ],
-    stats: [
-      { num: "180+", label: "Music-industry engagements" },
-      { num: "94%", label: "Page-one clearance rate" },
-      { num: "24/7", label: "Crisis desk" },
-      { num: "45 days", label: "Median Wikipedia fix" },
     ],
     sections: [
       {
@@ -121,7 +86,7 @@ export const audiencePages: AudiencePageData[] = [
       },
       {
         title: "How We Work With Artists, Managers, and Labels",
-        content: "We work directly with the artist, their management, or their label — whichever the client prefers. Every plan begins with a free [reputation audit](/free-consultation) and a written 30/60/90-day plan. Grammy-recognised artists, indie touring acts, and legacy catalog artists all sit on the same retainer framework, scaled to surface count and crisis SLA.",
+        content: "We work directly with the artist, their management, or their label — whichever the client prefers. Every plan begins with a free [reputation audit](/free-consultation) and a written 30/60/90-day plan. Grammy-recognised artists, indie touring acts, and legacy catalog artists all sit on the same retainer framework, scaled to surface count and agreed crisis cover.",
       },
       {
         title: "What Success Looks Like",
@@ -131,7 +96,7 @@ export const audiencePages: AudiencePageData[] = [
     challenges: [
       { title: "Social Media Controversy", desc: "A single tweet or Instagram post taken out of context can trigger industry-wide backlash. Our [social media reputation defense](/services/social-media-reputation) catches threats before they escalate." },
       { title: "Label & Industry Disputes", desc: "When business conflicts become public, they dominate search results. [Content suppression](/services/content-suppression) pushes those stories off page one." },
-      { title: "Fan Community Management", desc: "Passionate fanbases can turn hostile quickly. [24/7 social media monitoring](/services/social-media-reputation) is essential for managing community sentiment." },
+      { title: "Fan Community Management", desc: "Passionate fanbases can turn hostile quickly. [social media monitoring](/services/social-media-reputation) is essential for managing community sentiment." },
       { title: "AI Search Vulnerability", desc: "What [ChatGPT and Gemini say about you](/blog/what-chatgpt-says-about-you) is becoming as important as what Google shows. Our [AI search reputation service](/services/ai-search-reputation) addresses this directly." },
     ],
     relevantServices: [
@@ -139,40 +104,25 @@ export const audiencePages: AudiencePageData[] = [
       { slug: "wikipedia-for-celebrities", title: "Wikipedia Services", anchor: "Wikipedia page management for artists" },
       { slug: "ai-search-reputation", title: "AI Search Reputation", anchor: "control what AI says about musicians" },
     ],
-    caseStudy: {
-      headline: "Grammy-nominated recording artist — Wikipedia page corrected and stabilised in 41 days",
-      situation: "A vandalised Wikipedia page with an unsourced allegation dominating the opening paragraph, quoted verbatim by ChatGPT and Perplexity. Two brand partnerships had cited the AI output as a concern.",
-      action: "Compliant Talk-page dispute filing with third-party sourcing, semi-protection request, AI-answer correction workflow across four LLMs, and a Knowledge Panel structured-data reinforcement pass.",
-      outcome: "Page corrected and semi-protected within 41 days. ChatGPT and Perplexity outputs updated inside a further two weeks. Both stalled brand partnerships closed the following quarter.",
-      timeframe: "41 days to Wikipedia stabilisation; ~55 days to full AI-answer correction.",
-    },
     faqs: [
       { q: "Can you get a bad Wikipedia edit reversed?", a: "Yes — when the edit is unsourced, biased, or violates Wikipedia's biographies-of-living-persons (BLP) policy. We prepare the sourced Talk-page dispute; neutral editors action the change. Direct editing by paid parties is prohibited and produces reverted, unstable results." },
-      { q: "How quickly can you respond to a viral clip attack?", a: "Our crisis desk operates 24/7 with a 60-minute SLA for genuine reputation crises. First-hour actions typically include monitoring escalation velocity, preserving evidence, and triaging platform-report and legal pathways." },
+      { q: "How quickly can you respond to a viral clip attack?", a: "Call the crisis line and tell us what has been published. Response times for ongoing clients are agreed in writing. First-hour actions typically include monitoring escalation velocity, preserving evidence, and triaging platform-report and legal pathways." },
       { q: "Do you handle streaming-platform issues too?", a: "For reputation-adjacent streaming issues (impersonation profiles, defamatory playlist descriptions, non-consensual uploads) — yes. For catalog / royalty disputes with distributors, you'll want a music attorney; we can refer." },
       { q: "Will you work with my label's PR team?", a: "Frequently. Many engagements are structured as a coordination between the label's in-house comms and our search/Wikipedia/AI-surface work, which most in-house PR teams don't specialise in." },
       { q: "What's the minimum engagement?", a: "The [free reputation audit](/free-consultation) is the standard starting point. Ongoing retainers begin at surface-monitoring level and scale up to full crisis-response coverage." },
     ],
-    testimonial: { quote: "My Wikipedia page had been vandalised for months. They corrected it and set up monitoring so it can't happen again.", name: "Grammy-nominated recording artist", role: "Music — 2024" },
   },
   {
     slug: "athletes-sports-stars",
     title: "Reputation Management for Athletes & Sports Stars",
     h1: "Reputation Management for Professional Athletes",
-    metaDesc: "Reputation management for professional athletes. Protect endorsements, manage off-field controversies, suppress negative Google results. 24/7 crisis response.",
-    emoji: "🏆",
+    metaDesc: "Reputation management for professional athletes. Protect endorsements, manage off-field controversies, suppress negative Google results. Crisis response.",
     heroDesc: "Your endorsement deals, broadcasting opportunities, and post-career legacy depend on public perception. We protect athletes from off-field controversies, false allegations, and the permanent damage of unchecked search results.",
     keyTakeaways: [
       "Endorsement-grade search results before brand due diligence begins",
-      "24/7 crisis desk with 60-minute SLA — critical during in-season incidents",
+      "Crisis contacts and approvals agreed before the season, when incidents move fastest",
       "Wikipedia, Knowledge Panel, and AI-answer coverage in one retainer",
       "Post-career narrative planning — not just reactive cleanup",
-    ],
-    stats: [
-      { num: "120+", label: "Athlete engagements" },
-      { num: "94%", label: "Page-one clearance" },
-      { num: "60 min", label: "Crisis SLA" },
-      { num: "24/7", label: "In-season coverage" },
     ],
     sections: [
       {
@@ -185,7 +135,7 @@ export const audiencePages: AudiencePageData[] = [
       },
       {
         title: "In-Season vs Off-Season Strategy",
-        content: "During the season, the focus is crisis readiness and rapid response: 60-minute SLA, monitoring feeds tuned to your name plus team, opponent, and coach mentions. Off-season is when we do the structural work — suppression campaigns, Wikipedia improvements, Knowledge Panel reinforcement, and long-form owned content that will outrank future negative coverage before it even happens.",
+        content: "During the season, the focus is crisis readiness and rapid response: agreed contacts, monitoring feeds tuned to your name plus team, opponent, and coach mentions. Off-season is when we do the structural work — suppression campaigns, Wikipedia improvements, Knowledge Panel reinforcement, and long-form owned content that will outrank future negative coverage before it even happens.",
       },
       {
         title: "Post-Career and Legacy Planning",
@@ -203,40 +153,25 @@ export const audiencePages: AudiencePageData[] = [
       { slug: "celebrity-crisis-management", title: "Crisis Management", anchor: "emergency reputation response for sports figures" },
       { slug: "reputation-protection", title: "Reputation Monitoring", anchor: "proactive reputation protection for athletes" },
     ],
-    caseStudy: {
-      headline: "Hall-of-Fame athlete — endorsement-blocking 2016 incident cleared from page one in 74 days",
-      situation: "A resolved 2016 legal matter (charges dropped) still occupying two page-one Google positions and being surfaced in Perplexity's answer summary. A pending eight-figure endorsement had entered a 'diligence hold'.",
-      action: "74-day plan combining removal petitions (limited success), high-authority owned-property build-out, three placed feature interviews, Knowledge Panel restructuring, and coordinated AI-answer correction across four LLMs.",
-      outcome: "Both search results cleared page one at day 74; Perplexity summary corrected at day 51. The endorsement closed at the originally negotiated value.",
-      timeframe: "74 days to full clearance; deal closed inside 90 days.",
-    },
     faqs: [
       { q: "Can you remove an old arrest record from Google?", a: "Sometimes the record can be delisted (especially post-expungement, or via jurisdiction-specific removal rights); more often, the more reliable path is suppression — pushing the coverage off page one via authoritative owned and earned content. Both paths are covered on our [arrest-record removal](/solutions/old-arrest-records-online) service page." },
-      { q: "How fast can you respond during a mid-game or mid-season crisis?", a: "60-minute SLA, 24/7. Our crisis desk is staffed by senior strategists, not a call center; the person who answers is the person who runs your first hour." },
+      { q: "How fast can you respond during a mid-game or mid-season crisis?", a: "Call the crisis line first. For ongoing clients we agree contacts, approvals and response times in writing before the season starts, so nobody has to be found during a game." },
       { q: "Do you work with agents or directly with athletes?", a: "Both. Many engagements are agent-brokered; many others are direct-with-athlete with the agent kept informed. Discretion and NDA coverage are standard either way." },
       { q: "Will Wikipedia allow my page to be improved?", a: "Yes, when improvements are properly sourced and requested through the Talk page rather than edited directly. Direct editing by paid parties violates Wikipedia policy and produces reverted results; our process is compliant and produces stable outcomes." },
-      { q: "What does it cost?", a: "See the [detailed cost breakdown](/blog/celebrity-reputation-management-cost) or request a quote after your free audit — pricing scales with surface coverage and crisis SLA level." },
+      { q: "What does it cost?", a: "See the [detailed cost breakdown](/blog/celebrity-reputation-management-cost) or request a quote after your free audit — pricing scales with surface coverage and crisis cover." },
     ],
-    testimonial: { quote: "When the story broke I called at 11pm. Someone picked up immediately. By morning there was a clear plan in motion.", name: "Professional athlete, Hall of Fame", role: "Sports — 2023" },
   },
   {
     slug: "influencers-content-creators",
     title: "Reputation Management for Influencers & Content Creators",
     h1: "Reputation Management for Influencers & Creators",
     metaDesc: "Protect your personal brand and brand deals. Reputation management for influencers, YouTubers, TikTokers & content creators. Cancel culture defense.",
-    emoji: "📲",
     heroDesc: "Your income depends entirely on your personal brand. One viral controversy can cost you sponsorships, brand deals, and the audience you've spent years building. We keep that from happening.",
     keyTakeaways: [
       "Coordinated pile-on detection inside the first six hours",
       "Cross-platform coverage: YouTube, TikTok, Instagram, X, Reddit, plus Google + AI",
       "Brand-deal-grade search results — passes sponsor diligence",
-      "Direct experience with dozens of successful cancel-culture recoveries",
-    ],
-    stats: [
-      { num: "150+", label: "Creator engagements" },
-      { num: "94%", label: "Page-one clearance" },
-      { num: "6 hrs", label: "Pile-on detection" },
-      { num: "24/7", label: "Crisis coverage" },
+      "A step-by-step plan for the first days of a cancel campaign",
     ],
     sections: [
       {
@@ -253,11 +188,11 @@ export const audiencePages: AudiencePageData[] = [
       },
       {
         title: "How We Work With Creators and Their Teams",
-        content: "We work with the creator directly, their manager, or their MCN. Every engagement begins with a free [reputation audit](/free-consultation) and a written 30/60/90-day plan. Retainers scale with follower count, platform surface area, and crisis SLA — a 500K-follower creator and a 30M-follower creator sit on the same framework, priced differently.",
+        content: "We work with the creator directly, their manager, or their MCN. Every engagement begins with a free [reputation audit](/free-consultation) and a written 30/60/90-day plan. Retainers scale with follower count, platform surface area, and crisis cover — a 500K-follower creator and a 30M-follower creator sit on the same framework, priced differently.",
       },
     ],
     challenges: [
-      { title: "Cancel Culture & Deplatforming", desc: "Coordinated campaigns can escalate from a single clip to platform bans within days. Our [cancel culture reputation repair](/solutions/cancel-culture-reputation-repair) process has recovered dozens of creators." },
+      { title: "Cancel Culture & Deplatforming", desc: "Coordinated campaigns can escalate from a single clip to platform bans within days. Our [cancel culture reputation repair](/solutions/cancel-culture-reputation-repair) process covers creators." },
       { title: "Sponsorship Due Diligence", desc: "Brands Google you before signing. What they find determines whether deals happen or die. [Negative search result suppression](/services/negative-search-results) ensures page one tells the right story." },
       { title: "Cross-Platform Reputation", desc: "Your reputation spans YouTube, TikTok, Instagram, Twitter, and Reddit simultaneously. Our [social media reputation service](/services/social-media-reputation) covers every surface." },
       { title: "AI Search Vulnerability", desc: "AI assistants summarise creator controversies for millions of users. [AI search reputation management](/services/ai-search-reputation) is becoming essential for creators with large audiences." },
@@ -267,40 +202,25 @@ export const audiencePages: AudiencePageData[] = [
       { slug: "ai-search-reputation", title: "AI Search Reputation", anchor: "control what AI says about influencers" },
       { slug: "celebrity-crisis-management", title: "Crisis Management", anchor: "crisis management for content creators" },
     ],
-    caseStudy: {
-      headline: "5M-subscriber YouTube creator — coordinated pile-on identified and neutralised inside 24 hours",
-      situation: "A coordinated attack originating from a competitor's community — clip taken out of context, amplified across Twitter and Reddit, escalating toward mainstream coverage. Two brand partners had asked internal questions.",
-      action: "First-hour: velocity analysis identified the origin community and lead amplifier accounts; evidence preserved; a coordinated response was published on the creator's own channels with context and receipts; sponsor-facing brief sent to both brand partners inside 12 hours.",
-      outcome: "Escalation halted at the Reddit stage; no mainstream press coverage materialised. Both brand partnerships continued. Google page one never absorbed the incident.",
-      timeframe: "Neutralised inside 24 hours; no lasting search impact.",
-    },
     faqs: [
-      { q: "Can you help if I'm already being 'cancelled' right now?", a: "Yes — our 24/7 crisis desk is built exactly for this. Call the crisis line and we'll begin evidence preservation, velocity analysis, and response planning inside the first hour. See our [cancel culture recovery](/solutions/cancel-culture-reputation-repair) page for the full framework." },
+      { q: "Can you help if I'm already being 'cancelled' right now?", a: "Yes. Call the crisis line. Call the crisis line and we'll begin evidence preservation, velocity analysis, and response planning inside the first hour. See our [cancel culture recovery](/solutions/cancel-culture-reputation-repair) page for the full framework." },
       { q: "Do brands really check my Google results before signing?", a: "Major brands almost always do — often via a compliance or risk-management team the marketing contact never mentions. AI-assistant summaries are increasingly part of that check as well." },
       { q: "Can you help me get a Wikipedia page?", a: "Only if you meet Wikipedia's notability standard for creators — which is stricter than most people realise. When you do qualify, we handle the compliant creation and sourcing process through our [Wikipedia service](/services/wikipedia-for-celebrities)." },
       { q: "What about platform bans and shadowbans?", a: "Platform-appeal work is often part of a crisis engagement. Success rates depend on the specific policy invoked and the evidence available; we're candid about odds before you commit." },
-      { q: "How is pricing structured?", a: "Retainer-based, scaled to surface coverage and SLA. See our [cost guide](/blog/celebrity-reputation-management-cost) or request a written quote after the free audit." },
+      { q: "How is pricing structured?", a: "Retainer-based, scaled to surface coverage and crisis cover. See our [cost guide](/blog/celebrity-reputation-management-cost) or request a written quote after the free audit." },
     ],
-    testimonial: { quote: "They caught a coordinated campaign against my channel before it went viral and shut it down within 24 hours.", name: "YouTube creator, 5M+ subscribers", role: "Digital Media — 2024" },
   },
   {
     slug: "executives-ceos",
     title: "Executive Reputation Management for CEOs & Business Leaders",
     h1: "Reputation Management for CEOs & Executives",
     metaDesc: "Separate personal reputation from corporate brand. Executive reputation management for CEOs, founders and C-suite. Protect shareholder value and board confidence.",
-    emoji: "💼",
     heroDesc: "Your personal reputation directly impacts shareholder value, board confidence, and corporate brand perception. We protect both your personal and professional digital presence.",
     keyTakeaways: [
       "Clean separation of personal and corporate search results",
       "Board-, investor-, and analyst-grade diligence readiness",
       "Coordinated response with in-house comms, legal, and IR teams",
       "AI-answer control across ChatGPT, Perplexity, Gemini, and Claude",
-    ],
-    stats: [
-      { num: "90+", label: "Executive engagements" },
-      { num: "94%", label: "Page-one clearance" },
-      { num: "60 min", label: "Crisis SLA" },
-      { num: "Fortune 500", label: "Client experience" },
     ],
     sections: [
       {
@@ -313,7 +233,7 @@ export const audiencePages: AudiencePageData[] = [
       },
       {
         title: "Handling Activist and Media Scrutiny",
-        content: "Activist short-seller campaigns, investigative journalism, and coordinated employee-review attacks all follow patterns we've seen dozens of times. Our [crisis management](/services/celebrity-crisis-management) team responds inside 60 minutes and coordinates with your general counsel, IR, and PR. For sustained pressure, we implement long-cycle suppression alongside proactive owned-content build-out.",
+        content: "Activist short-seller campaigns, investigative journalism, and coordinated employee-review attacks all follow recognisable patterns. Our [crisis management](/services/celebrity-crisis-management) team coordinates with your general counsel, IR, and PR. For sustained pressure, we implement long-cycle suppression alongside proactive owned-content build-out.",
       },
       {
         title: "How We Work Alongside Your Existing Team",
@@ -321,7 +241,7 @@ export const audiencePages: AudiencePageData[] = [
       },
     ],
     challenges: [
-      { title: "Activist & Media Scrutiny", desc: "Activist campaigns and investigative journalism targeting leadership can cascade into stock price impacts. Our [crisis management team](/services/celebrity-crisis-management) responds within 60 minutes." },
+      { title: "Activist & Media Scrutiny", desc: "Activist campaigns and investigative journalism targeting leadership can cascade into stock price impacts. Our [crisis management team](/services/celebrity-crisis-management) agrees contacts and approvals with you in advance." },
       { title: "Personal vs Corporate Separation", desc: "When personal matters bleed into corporate search results, both suffer. We create clear separation through strategic [content suppression](/services/content-suppression) and entity SEO." },
       { title: "Glassdoor & Employee Reviews", desc: "Former employee reviews and workplace allegations that surface when investors search your name. Our [review management service](/services/review-management) addresses this directly." },
       { title: "Defamation & Competitor Attacks", desc: "False claims planted by competitors or disgruntled associates. Our [defamation removal service](/solutions/defamation-fake-news-removal) pursues every legal avenue available." },
@@ -331,13 +251,6 @@ export const audiencePages: AudiencePageData[] = [
       { slug: "knowledge-panel-management", title: "Knowledge Panel", anchor: "Google Knowledge Panel management for CEOs" },
       { slug: "reputation-protection", title: "Reputation Monitoring", anchor: "executive reputation monitoring" },
     ],
-    caseStudy: {
-      headline: "Fortune 500 CEO — corporate scandal cleanly separated from personal search results in 68 days",
-      situation: "A regulatory action against the company was dominating the CEO's personal Google page, mixing 'as CEO' and 'as individual' coverage in ways board members had privately flagged. Knowledge Panel description had inverted to lead with the controversy.",
-      action: "Entity SEO restructuring, structured-data reinforcement, high-authority personal profile build-out (board seats, philanthropy, prior operating record), targeted suppression of five specific URLs, Knowledge Panel description repair via authoritative source updates.",
-      outcome: "Personal search page one now leads with leadership record; Knowledge Panel corrected; corporate coverage remains on the company's SERP, cleanly separated. Board confidence restored per subsequent chair feedback.",
-      timeframe: "68 days to clean separation; ongoing quarterly monitoring.",
-    },
     faqs: [
       { q: "Will you coordinate with our in-house PR and legal teams?", a: "Yes — this is the norm rather than the exception for executive engagements. We're typically the specialist search / Wikipedia / Knowledge Panel / AI layer that complements existing corporate comms and outside counsel." },
       { q: "Can you remove Glassdoor reviews?", a: "Sometimes — where reviews violate Glassdoor policy (defamation, personal attacks, non-employees). More often we combine strategic response with balancing legitimate reviews and improving surrounding surfaces." },
@@ -345,26 +258,18 @@ export const audiencePages: AudiencePageData[] = [
       { q: "Is this disclosable to shareholders or auditors?", a: "Reputation management retainers are typically categorised alongside corporate PR and legal advisory spend. Your general counsel should confirm disclosure treatment; we operate to standard confidentiality expectations either way." },
       { q: "What's the typical engagement structure?", a: "Retainer-based for ongoing coverage, project-based for defined crises. See the [cost overview](/blog/celebrity-reputation-management-cost) or request a written quote." },
     ],
-    testimonial: { quote: "They separated my personal search results from the corporate controversy cleanly. My board was relieved.", name: "Fortune 500 CEO", role: "Business — 2024" },
   },
   {
     slug: "politicians-public-officials",
     title: "Reputation Management for Politicians & Public Officials",
     h1: "Reputation Management for Politicians & Officials",
     metaDesc: "Strategic reputation management for politicians and public officials. Navigate opposition research, manage media scrutiny, control your digital narrative.",
-    emoji: "🏛️",
     heroDesc: "Political life means permanent scrutiny. Opposition research, media investigations, and social media attacks are constant. We help you control the digital narrative so your record speaks louder than your opponents.",
     keyTakeaways: [
       "Opposition-research-grade digital footprint hardening",
       "Rapid response to manufactured scandals and coordinated attacks",
       "Wikipedia, Knowledge Panel, and AI-answer coverage under one retainer",
       "Non-partisan: we work with candidates and officials across the spectrum",
-    ],
-    stats: [
-      { num: "60+", label: "Political engagements" },
-      { num: "94%", label: "Page-one clearance" },
-      { num: "72 hrs", label: "Fastest scandal-fallout response" },
-      { num: "24/7", label: "Election-cycle coverage" },
     ],
     sections: [
       {
@@ -395,40 +300,25 @@ export const audiencePages: AudiencePageData[] = [
       { slug: "social-media-reputation", title: "Social Media Defense", anchor: "social media reputation for politicians" },
       { slug: "content-suppression", title: "Content Suppression", anchor: "suppress opposition attack content" },
     ],
-    caseStudy: {
-      headline: "Former elected official — manufactured scandal fallout contained inside 72 hours",
-      situation: "A coordinated bot-network campaign around a manufactured story reached local mainstream press. Two primary polls dropped inside 48 hours.",
-      action: "72-hour plan: origin identification and evidence preservation, coordinated first-party response across owned properties, targeted engagement with fact-check outlets, rapid Wikipedia sourcing update, direct correction submissions to two AI assistants surfacing the false claim.",
-      outcome: "Story collapsed inside 96 hours after two fact-check outlets published. Wikipedia stabilised. Poll numbers recovered by the following week. Campaign continued to a general-election victory.",
-      timeframe: "72-hour containment window; ~10 days to full narrative reset.",
-    },
     faqs: [
       { q: "Are you partisan?", a: "No — we work with candidates and officials across the political spectrum and treat every engagement with equal professionalism and confidentiality." },
       { q: "How does campaign-finance disclosure work?", a: "That depends on jurisdiction, engagement structure, and whether services are provided to the campaign, the candidate personally, or an affiliated entity. Your compliance counsel should confirm treatment; we cooperate fully with whatever disclosure framework applies." },
       { q: "Can you handle Wikipedia during a primary or general election?", a: "Yes — this is one of our most-requested political services. Wikipedia vandalism spikes during campaign periods, and we file compliant Talk-page requests and semi-protection petitions rather than editing directly (which would violate Wikipedia policy)." },
       { q: "Do you work with former officials on legacy?", a: "Frequently. Post-office Wikipedia, Knowledge Panel, and AI-answer work often has the highest long-term value of any political engagement." },
-      { q: "How fast can you respond to a breaking scandal?", a: "60-minute SLA on the crisis desk, 24/7 throughout election cycles." },
+      { q: "How fast can you respond to a breaking scandal?", a: "Call the crisis line. For campaigns we agree contacts, approvals and response times in writing before the cycle starts." },
     ],
-    testimonial: { quote: "They managed the digital fallout from a manufactured scandal in 72 hours. My campaign survived because of their speed.", name: "Former elected official", role: "Politics — 2023" },
   },
   {
     slug: "reality-tv-personalities",
     title: "Reputation Management for Reality TV Personalities",
     h1: "Reputation Management for Reality TV Stars",
     metaDesc: "Manage the lasting aftermath of reality TV. Reputation management for reality stars, contestants and personalities. Control your narrative beyond the show.",
-    emoji: "📺",
     heroDesc: "Reality TV creates a narrative you don't control — and it follows you forever. We help reality stars take back their story, suppress produced controversy, and build a lasting personal brand beyond the show.",
     keyTakeaways: [
       "Suppress produced-narrative content and reclaim page one",
       "Wikipedia and Knowledge Panel that reflect your real story",
       "Cross-platform social monitoring for post-show pile-ons",
       "Long-term brand building for the transition beyond reality TV",
-    ],
-    stats: [
-      { num: "70+", label: "Reality-TV engagements" },
-      { num: "94%", label: "Page-one clearance" },
-      { num: "3 mo", label: "Typical narrative reset" },
-      { num: "24/7", label: "Post-air crisis coverage" },
     ],
     sections: [
       {
@@ -459,20 +349,12 @@ export const audiencePages: AudiencePageData[] = [
       { slug: "social-media-reputation", title: "Social Media Management", anchor: "reality TV social media defense" },
       { slug: "wikipedia-for-celebrities", title: "Wikipedia Management", anchor: "Wikipedia page for reality TV personalities" },
     ],
-    caseStudy: {
-      headline: "Former reality contestant — produced 'villain edit' cleared from brand-search page one in 87 days",
-      situation: "Three page-one Google results dominated by the show's produced conflict, plus a Perplexity summary that quoted a reality-blog aggregation as biographical fact. A hospitality business launch had been advised to delay.",
-      action: "87-day suppression plan: authoritative owned-property build-out around the new business, three placed feature interviews reframing the personal narrative, Wikipedia sourcing improvements, AI-answer correction workflow.",
-      outcome: "All three produced-narrative results off page one; Perplexity summary corrected; hospitality launch proceeded as originally planned with clean brand-search results.",
-      timeframe: "87 days to full narrative reset; ongoing quarterly retainer.",
-    },
     faqs: [
       { q: "Can you get show clips or aggregator posts removed?", a: "Sometimes — where a policy or legal basis exists (copyright, defamation, non-consensual imagery). More often the reliable path is suppression: pushing them off page one via authoritative owned and earned content." },
       { q: "Will the network care that I've hired you?", a: "Reality-TV personalities are almost always contractually free to manage their personal reputation. We stay clear of anything that would breach a show contract and work around what's restricted." },
       { q: "How long until my Google results reflect my post-show business rather than the show?", a: "Typical narrative-reset window is 60–120 days depending on the number of produced-controversy results and how much authoritative owned content already exists." },
       { q: "Do you handle Wikipedia for reality personalities?", a: "Only if you meet Wikipedia notability standards — which for reality TV usually requires either sustained mainstream coverage or a substantive post-show career. We're candid about qualification before starting." },
-      { q: "What does it cost?", a: "Retainer scaled to surface count and SLA. See the [cost breakdown](/blog/celebrity-reputation-management-cost) or request a quote after your free audit." },
+      { q: "What does it cost?", a: "Retainer scaled to surface count and crisis cover. See the [cost breakdown](/blog/celebrity-reputation-management-cost) or request a quote after your free audit." },
     ],
-    testimonial: { quote: "The show painted a picture that wasn't me. They replaced those search results with my actual story.", name: "Former reality TV contestant", role: "Television — 2024" },
   },
 ];

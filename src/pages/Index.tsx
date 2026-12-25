@@ -1,56 +1,41 @@
-import { useEffect } from "react";
-import Navbar from "@/components/Navbar";
+import PageLayout from "@/components/PageLayout";
 import HeroSection from "@/components/HeroSection";
-import TrustBar from "@/components/TrustBar";
-import ServicesSection from "@/components/ServicesSection";
-import WhoWeServeSection from "@/components/WhoWeServeSection";
 import ProblemsSection from "@/components/ProblemsSection";
+import ServicesSection from "@/components/ServicesSection";
 import TopicalAuthoritySection from "@/components/TopicalAuthoritySection";
-import StatsBar from "@/components/StatsBar";
+import WhoWeServeSection from "@/components/WhoWeServeSection";
 import ProcessSection from "@/components/ProcessSection";
-import CtaBanner from "@/components/CtaBanner";
 import BlogPreview from "@/components/BlogPreview";
-import FaqSection from "@/components/FaqSection";
+import FaqSection, { faqs } from "@/components/FaqSection";
 import ContactSection from "@/components/ContactSection";
-import Footer from "@/components/Footer";
-import FloatingCta from "@/components/FloatingCta";
-import AboutCitationBlock from "@/components/AboutCitationBlock";
-import usePageSEO from "@/hooks/usePageSEO";
-import WorkbookLinks from '@/components/WorkbookLinks';
+import { faqJsonLd } from "@/components/HubIntro";
+import usePageSEO, { BASE_URL } from "@/hooks/usePageSEO";
 
+const jsonLd = { "@context": "https://schema.org", "@graph": [
+  { "@type": "WebPage", "@id": `${BASE_URL}/#webpage`, "url": `${BASE_URL}/`, "name": "Celebrity Reputation Management for Public Figures", "isPartOf": { "@id": `${BASE_URL}/#website` }, "about": { "@id": `${BASE_URL}/#organization` } },
+  faqJsonLd(faqs),
+] };
+
+// Order follows the visitor: promise, own problem, service, fit, process, doubts, request.
 const Index = () => {
   usePageSEO({
     title: "Celebrity Reputation Management Agency | ORM for Public Figures",
     description: "Reputation management for celebrities, executives and businesses. Content removal, search suppression, digital PR and AI search. Confidential audit.",
-    canonical: "https://celebrity-reputation-management.com/",
+    canonical: `${BASE_URL}/`,
+    jsonLd,
   });
-
-  // Remove any stale page-level JSON-LD from other pages
-  useEffect(() => {
-    const staleScript = document.querySelector('script[data-page-jsonld]');
-    if (staleScript) staleScript.remove();
-  }, []);
-
   return (
-    <main id="main-content">
-      <Navbar />
+    <PageLayout>
       <HeroSection />
-      <TrustBar />
+      <ProblemsSection />
       <ServicesSection />
       <WhoWeServeSection />
-      <ProblemsSection />
       <TopicalAuthoritySection />
-      <StatsBar />
       <ProcessSection />
-      <CtaBanner />
       <BlogPreview />
       <FaqSection />
       <ContactSection />
-      <WorkbookLinks />
-      <AboutCitationBlock />
-      <Footer />
-      <FloatingCta />
-    </main>
+    </PageLayout>
   );
 };
 

@@ -1,7 +1,7 @@
 {
   "/": {
-    "title": "Celebrity & Personal Online Reputation Management | CRM",
-    "description": "Reputation management for celebrities, executives and businesses. Content removal, search suppression, digital PR and AI search. Confidential audit.",
+    "title": "Celebrity Reputation Management for Public Figures",
+    "description": "See what people find when they search your name. Content removal, search suppression, Wikipedia and AI answers for public figures. Free confidential audit.",
     "h1": "Online Reputation Management for Celebrities & Public Figures"
   },
   "/services/personal-reputation-management": {
@@ -21,7 +21,7 @@
   },
   "/blog/remove-personal-information-from-internet": {
     "title": "How to Remove Personal Information From Google (2026)",
-    "description": "Step-by-step: Google's Results about you tool, the removal form, and opting out of data brokers \u2013 plus what Google will not remove.",
+    "description": "Step-by-step: Google's Results about you tool, the removal form, and opting out of data brokers – plus what Google will not remove.",
     "h1": "How to Remove Your Personal Information From Google"
   },
   "/services/mugshot-removal": {
@@ -31,7 +31,7 @@
   },
   "/blog/how-to-remove-mugshots-from-google": {
     "title": "How to Get Your Mugshot Removed From the Internet",
-    "description": "The four routes that work: site removal requests, Google's policy, expungement and suppression \u2013 with timelines for each.",
+    "description": "The four routes that work: site removal requests, Google's policy, expungement and suppression – with timelines for each.",
     "h1": "How to Get Your Mugshot Removed From the Internet"
   },
   "/services/wikipedia-for-celebrities": {
@@ -56,12 +56,12 @@
   },
   "/blog/google-knowledge-panel-guide": {
     "title": "How to Get (and Claim) a Google Knowledge Panel",
-    "description": "How Google builds Knowledge Panels, how to claim yours, and how to fix wrong information \u2013 step by step.",
+    "description": "How Google builds Knowledge Panels, how to claim yours, and how to fix wrong information – step by step.",
     "h1": "How to Get a Google Knowledge Panel"
   },
   "/solutions/leaked-content-removal": {
-    "title": "DMCA Takedown Service & Leaked Content Removal | CRM",
-    "description": "24/7 removal of leaked photos, videos and private content via DMCA notices, platform escalation and Google delisting.",
+    "title": "Leaked Content Removal: Photos, Videos, Messages",
+    "description": "Leaked photos, videos or messages? Copyright notices, platform reports and Google delisting, in the right order. Confidential help.",
     "h1": "DMCA Takedown & Leaked Content Removal"
   },
   "/blog/how-to-file-a-dmca-takedown": {
@@ -70,9 +70,9 @@
     "h1": "How to File a DMCA Takedown Notice"
   },
   "/services/celebrity-crisis-management": {
-    "title": "Crisis Management Agency for Celebrities & Executives",
-    "description": "24/7 crisis management and crisis PR for public figures: first 48 hours, media response, search and social containment.",
-    "h1": "24/7 Crisis Management & Crisis PR"
+    "title": "Crisis Management for Celebrities and Executives",
+    "description": "A story is breaking? What to do in the first 48 hours, who should speak, and how search and social media are handled. Call or write in confidence.",
+    "h1": "Crisis Management & Crisis PR"
   },
   "/blog/crisis-communication-plan-guide": {
     "title": "Crisis Management Plan: Template for Public Figures",
@@ -85,14 +85,9 @@
     "h1": "Celebrity PR & Tier-One Media Placements"
   },
   "/blog/celebrity-reputation-management-cost": {
-    "title": "Reputation Management Cost 2026: Real Price Ranges",
-    "description": "What reputation management costs in 2026 by service \u2013 removal, suppression, Wikipedia, crisis retainers \u2013 and what drives the price.",
+    "title": "Reputation Management Cost in 2026: What You Pay For",
+    "description": "What drives the price of reputation management, how fee models differ and which questions to ask before you sign a proposal.",
     "h1": "How Much Does Reputation Management Cost?"
-  },
-  "/blog/best-reputation-management-companies": {
-    "title": "Best Reputation Management Companies 2026 (Compared)",
-    "description": "An honest comparison of reputation management companies for individuals and public figures \u2013 criteria, strengths and who each one fits.",
-    "h1": "Best Reputation Management Companies for Individuals"
   },
   "/blog/how-long-does-reputation-management-take": {
     "title": "How Long Does Reputation Management Take? (2026)",
@@ -101,12 +96,234 @@
   },
   "/services/google-review-removal": {
     "title": "Remove Negative Google Reviews (Policy-Based) | CRM",
-    "description": "We remove Google reviews that violate Google's policies \u2013 fake, conflict-of-interest, off-topic \u2013 and help you respond to the rest.",
+    "description": "We remove Google reviews that violate Google's policies – fake, conflict-of-interest, off-topic – and help you respond to the rest.",
     "h1": "Remove Negative Google Reviews"
   },
   "/blog/how-to-remove-a-google-review": {
     "title": "How to Remove a Google Review (Step by Step)",
     "description": "How to flag a Google review, which reviews Google removes, how long it takes and what to do when it stays up.",
     "h1": "How to Remove a Google Review"
+  },
+  "/services": {
+    "title": "Celebrity Reputation Management Services Compared",
+    "description": "Compare 20 reputation services for public figures: content removal, search suppression, crisis response, Wikipedia and AI search. Free confidential audit."
+  },
+  "/solutions": {
+    "title": "Celebrity Reputation Problems and How to Solve Them",
+    "description": "Cancel culture, defamation, tabloid stories, leaks, arrest records or a scandal: what can be removed, what can be outranked and what to do first."
+  },
+  "/who-we-serve": {
+    "title": "Who We Serve: Actors, Athletes, Musicians, Executives",
+    "description": "Reputation management by field: actors, musicians, athletes, creators, executives, politicians and reality TV. See the risks that matter in yours."
+  },
+  "/blog": {
+    "title": "Celebrity Reputation Management Guides and Case Studies",
+    "description": "Step-by-step guides to removing content from Google, answering bad press, Wikipedia, AI answers and crisis planning, plus public case studies."
+  },
+  "/resources": {
+    "title": "Free Reputation Management Resources and FAQ",
+    "description": "Start here: what reputation management is, what it costs, a 48-hour crisis checklist and answers to common questions. Free, no form."
+  },
+  "/contact": {
+    "title": "Contact Us in Confidence | Crisis Line (646) 222-4346",
+    "description": "Call (646) 222-4346 or send a confidential request. Tell us what people find when they search your name. NDA available before you share details."
+  },
+  "/free-consultation": {
+    "title": "Free Celebrity Reputation Audit, Confidential",
+    "description": "Find out what Google, Wikipedia and AI answers say about you, and what can be removed or corrected. Free, confidential, NDA available."
+  },
+  "/services/complaint-site-removal": {
+    "title": "Complaint Site Removal: Ripoff Report, PissedConsumer",
+    "description": "Which complaints on Ripoff Report, PissedConsumer and similar sites can be removed, which need a legal route and which can only be outranked."
+  },
+  "/services/court-records-removal": {
+    "title": "Court Record Removal From Google, Justia and Casetext",
+    "description": "How court records get off Justia, Casetext, FindLaw and Google: sealed cases, publisher requests, delisting, and what stays public."
+  },
+  "/services/news-article-removal": {
+    "title": "News Article Removal and Unpublishing Service",
+    "description": "When newspapers unpublish, correct or noindex an article, how the right to be forgotten helps, and what to do when the answer is no."
+  },
+  "/services/website-takedown-service": {
+    "title": "Website Takedown Service: Remove Content at Source",
+    "description": "Copyright, privacy, impersonation or platform rules: the takedown route for each kind of page, the evidence you need and what happens to copies."
+  },
+  "/services/youtube-video-removal": {
+    "title": "YouTube Video Removal Service",
+    "description": "Get defamatory, impersonating, synthetic or private YouTube videos reviewed under the right policy. Routes, evidence and limits explained."
+  },
+  "/services/reputation-protection": {
+    "title": "Reputation Monitoring and Protection for Public Figures"
+  },
+  "/who-we-serve/executives-ceos": {
+    "title": "Reputation Management for CEOs and Executives"
+  },
+  "/blog/ai-reputation-management": {
+    "title": "AI Reputation Management: Fix What ChatGPT Says",
+    "description": "How to check what ChatGPT, Gemini and Perplexity say about you, trace the sources they use and get wrong statements corrected."
+  },
+  "/blog/brand-reputation-management": {
+    "title": "Brand Reputation Management: 6 Places Buyers Look",
+    "description": "The six places where buyers decide what to believe about a brand, and how to check and improve each one."
+  },
+  "/blog/business-reputation-management-guide": {
+    "title": "Business Reputation Management: A Practical Guide",
+    "description": "Reviews, search results, news and AI answers: how a company checks its reputation, sets priorities and protects its founders."
+  },
+  "/blog/can-you-sue-for-online-defamation": {
+    "title": "Can You Sue for Online Defamation? Costs and Odds",
+    "description": "What counts as defamation online, what public figures have to prove, what a case costs in the US and UK, and when not to sue."
+  },
+  "/blog/celebrity-deepfake-scandal-reputation-management": {
+    "title": "Celebrity Deepfakes: The 72-Hour Response Plan",
+    "description": "A fake video of you is spreading. What to save, where to report it, what the law says in 2026 and what to tell the public."
+  },
+  "/blog/consumer-boycott-brand-reputation-case-study": {
+    "title": "Consumer Boycott Case Study: How One Post Cost a Lead",
+    "description": "How one post turned into a boycott, how the brand answered, and what its search results looked like afterwards."
+  },
+  "/blog/defamation-lawyer-vs-reputation-management": {
+    "title": "Defamation Lawyer or Reputation Management First?",
+    "description": "When a lawyer should go first, when search work helps more, and how both work together without harming your case."
+  },
+  "/blog/depp-heard-defamation-trial-reputation-lessons": {
+    "title": "Depp v. Heard: Reputation Lessons From the Trial",
+    "description": "Winning in court did not reset the search results. What the trial shows about reputation recovery, coverage and timing."
+  },
+  "/blog/does-reputation-management-work": {
+    "title": "Does Reputation Management Work? What the Evidence Says",
+    "description": "What reputation management can change, what it cannot, and how to test a provider's claims before you pay."
+  },
+  "/blog/executive-reputation-management": {
+    "title": "Executive Reputation Management Guide for Boards",
+    "description": "A guide for boards, CEOs and founders: search checks before a deal, roles, monitoring and what belongs in the plan."
+  },
+  "/blog/first-48-hours-celebrity-crisis": {
+    "title": "The First 48 Hours of a Celebrity Crisis, Hour by Hour",
+    "description": "A story just broke. What to save, who decides, what to say and what to leave alone in the first 48 hours."
+  },
+  "/blog/generative-engine-optimization-guide": {
+    "title": "Generative Engine Optimization (GEO): Practical Guide",
+    "description": "How AI assistants pick their sources, and what makes a page about you accurate, findable and worth citing."
+  },
+  "/blog/glassdoor-review-removal": {
+    "title": "Glassdoor Review Removal: What You Can Flag",
+    "description": "Which Glassdoor reviews break the rules, how to report them, what stays anonymous and how to answer the rest."
+  },
+  "/blog/hollywood-pr-war-litigation-reputation-lessons": {
+    "title": "Hollywood PR Wars: When the Campaign Becomes the Case",
+    "description": "What happens when private PR messages end up in a lawsuit, and what public figures should agree in writing first."
+  },
+  "/blog/how-long-suppress-negative-google": {
+    "title": "How Long Does It Take to Push Down Google Results?",
+    "description": "What decides the timeline for pushing down a negative Google result, which milestones to expect and how to measure progress."
+  },
+  "/blog/how-to-choose-a-reputation-management-company": {
+    "title": "How to Choose a Reputation Management Company",
+    "description": "The questions to ask, how pricing works and the red flags that should end the call, before you hire a reputation company."
+  },
+  "/blog/how-to-fix-bad-reputation": {
+    "title": "How to Fix a Bad Reputation as a Public Figure",
+    "description": "From an honest check of the damage to new coverage: the steps that repair a public reputation, in the right order."
+  },
+  "/blog/how-to-get-featured-in-forbes": {
+    "title": "How to Get Featured in Forbes: What Really Counts",
+    "description": "Staff article, contributor piece or paid placement: which Forbes coverage counts, and how to earn it."
+  },
+  "/blog/how-to-remove-negative-articles-from-google": {
+    "title": "How to Remove Negative Articles From Google",
+    "description": "Every route to get a negative article removed, corrected or delisted, and what to do when the publisher says no."
+  },
+  "/blog/luxury-brand-campaign-backlash-case-study": {
+    "title": "Luxury Campaign Backlash: Why Suing Made It Worse",
+    "description": "A campaign goes wrong, the brand sues its vendor, the story grows. What the case teaches about the first response."
+  },
+  "/blog/old-tabloid-articles-ranking": {
+    "title": "Why Old Tabloid Articles Still Rank for Your Name",
+    "description": "Why old tabloid stories stay on page one, and what helps: updates, corrections, delisting and stronger pages about you."
+  },
+  "/blog/online-reputation-management-complete-guide": {
+    "title": "Online Reputation Management: The Complete 2026 Guide",
+    "description": "How online reputation management works from first check to monitoring: removal, suppression, reviews, Wikipedia and AI answers."
+  },
+  "/blog/online-reputation-management-strategies": {
+    "title": "Online Reputation Management Strategies That Work",
+    "description": "The strategies that hold up in 2026, when to use each one, and which shortcuts tend to backfire."
+  },
+  "/blog/personal-brand-authority-building": {
+    "title": "Authority Building: Pages That Outrank Bad Press",
+    "description": "Which pages about you can compete with bad press, how to build them and how long they need."
+  },
+  "/blog/personal-reputation-management": {
+    "title": "Personal Reputation Management: Clean Up Your Name",
+    "description": "Search yourself the way others do, then fix what you find: a step-by-step plan for your own name."
+  },
+  "/blog/reddit-celebrity-reputation": {
+    "title": "Reddit and Celebrity Reputation: What You Can Do",
+    "description": "Why Reddit threads rank for celebrity names, what moderators remove, and why answering in the thread can backfire."
+  },
+  "/blog/remove-negative-google-reviews": {
+    "title": "Remove Negative Google Reviews: What Google Deletes",
+    "description": "Which negative Google reviews Google deletes, which stay, and how to answer the ones that stay."
+  },
+  "/blog/reputation-management-for-high-profile-individuals": {
+    "title": "Reputation Management for High-Profile Individuals",
+    "description": "Wealth, family and privacy change the job. What high-profile people need beyond standard reputation management."
+  },
+  "/blog/reputation-management-software-vs-agency": {
+    "title": "Reputation Management Software or Agency?",
+    "description": "What software does well, what needs people, and how to decide which one fits your problem and budget."
+  },
+  "/blog/reputation-management-vs-pr": {
+    "title": "Reputation Management vs PR: The Difference Explained",
+    "description": "PR shapes the news of today, reputation management what people find for years. When you need one, the other or both."
+  },
+  "/blog/reputation-repair-guide": {
+    "title": "Reputation Repair: The Steps and Honest Timelines",
+    "description": "The order that works when a reputation is already damaged, with honest timelines for each step."
+  },
+  "/blog/right-to-be-forgotten-celebrities": {
+    "title": "Right to Be Forgotten: What Celebrities Can Delist",
+    "description": "Who can use the right to be forgotten, how Google weighs public interest, and what a request for a public figure needs."
+  },
+  "/blog/ripoff-report-removal": {
+    "title": "Ripoff Report Removal: What Is Possible",
+    "description": "What Ripoff Report removes, what it does not, which legal routes exist and how to deal with a report that stays."
+  },
+  "/blog/signs-you-need-reputation-management": {
+    "title": "10 Signs You Need a Reputation Manager",
+    "description": "Ten signs that your search results are costing you work, and a quick test you can run on your own name."
+  },
+  "/blog/social-media-crisis-guide": {
+    "title": "Social Media Crisis Management: Step by Step",
+    "description": "Your mentions are exploding. What to pause, what to post and when to stay quiet, step by step for public figures."
+  },
+  "/blog/website-takedown-service-guide": {
+    "title": "Website Takedown Guide: Every Legal Route Explained",
+    "description": "DMCA, privacy law, defamation, host rules: every legal route to take content down at the source, and when each one applies."
+  },
+  "/blog/what-chatgpt-says-about-you": {
+    "title": "What Does ChatGPT Say About You? How to Check",
+    "description": "How to test what ChatGPT says about you, why it says it, and what you can do when the answer is wrong."
+  },
+  "/blog/what-do-reputation-management-companies-do": {
+    "title": "What Do Reputation Management Companies Do?",
+    "description": "What reputation companies do all day, which tasks you can do yourself and what a normal month of work looks like."
+  },
+  "/blog/what-is-celebrity-reputation-management": {
+    "title": "What Is Celebrity Reputation Management? 2026 Guide",
+    "description": "What celebrity reputation management covers, how it differs from PR, what it costs and when it is worth it."
+  },
+  "/blog/why-is-reputation-management-important": {
+    "title": "Why Reputation Management Matters for Celebrities",
+    "description": "Casting, sponsors and fans check your name first. What bad results cost, and why early work is easier."
+  },
+  "/blog/will-smith-oscars-slap-crisis-management-case-study": {
+    "title": "The Oscars Slap: A Crisis Management Case Study",
+    "description": "What the order of the apologies changed, and what public figures can learn from the slap for their own first response."
+  },
+  "/blog/yelp-review-removal": {
+    "title": "Yelp Review Removal: What Yelp Will Take Down",
+    "description": "Which reviews Yelp removes, how its recommendation filter works, how to report one and how to answer an attack."
   }
 }

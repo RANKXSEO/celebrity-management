@@ -1,9 +1,9 @@
 import { Link } from "react-router-dom";
-import { motion } from "framer-motion";
 import PageLayout from "@/components/PageLayout";
 import HubIntro, { faqJsonLd } from "@/components/HubIntro";
 import HubCrossLinks from "@/components/HubCrossLinks";
 import { audiencePages } from "@/data/audiencePages";
+import CtaBanner from "@/components/CtaBanner";
 import usePageSEO, { BASE_URL } from "@/hooks/usePageSEO";
 import { useMemo } from "react";
 
@@ -17,7 +17,7 @@ const HUB_FAQS = [
 
 const HUB_INTRO = `The reputation problem an [actor](/who-we-serve/actors-entertainers) faces is not the reputation problem a [CEO](/who-we-serve/executives-ceos) faces — and treating them the same is the single most common reason a generalist agency fails a celebrity client. Casting directors, brand-partnership diligence teams, board members, opposition researchers, and reality-TV audiences all consume search and AI-assistant results differently, and each demands a different defensive strategy.
 
-We serve seven industry-specialised audiences with playbooks refined over 15+ years and 500+ engagements. Every audience page below covers the specific threats that category faces, the exact services we deploy, an anonymised client case study, and answers to the questions we hear most often from that industry.`;
+We serve seven industry-specialised audiences with a plan for each. Every audience page below covers the specific threats that category faces, the services that fit, and answers to the questions we hear most often from that industry.`;
 
 
 const WhoWeServeHub = () => {
@@ -42,46 +42,42 @@ const WhoWeServeHub = () => {
 
   usePageSEO({
     title: "Who We Serve: Actors, Athletes, Musicians & Execs (2026)",
-    description: `Reputation management for ${audiencePages.length} industries — actors, musicians, athletes, influencers, CEOs, politicians, and reality TV. Trusted by 500+ public figures since 2009.`,
+    description: `Reputation management for ${audiencePages.length} industries — actors, musicians, athletes, influencers, CEOs, politicians, and reality TV.`,
     jsonLd,
   });
   return (
     <PageLayout>
-      <section className="bg-primary pt-[120px] pb-[clamp(52px,7vw,80px)]">
+      <section className="bg-primary pt-[118px] pb-[clamp(52px,7vw,80px)]">
         <div className="max-w-[800px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="font-display text-[clamp(2rem,4vw,3.5rem)] text-primary-foreground font-bold tracking-tight mb-4">
-            Reputation Management for <em className="text-gold-light italic">Every</em> Public Figure
+          <h1 className="font-display text-[clamp(2rem,4vw,3.5rem)] text-primary-foreground font-bold mb-4">
+            Reputation Management for Every Public Figure
           </h1>
           <p className="text-primary-foreground/85 text-lg leading-relaxed">
-            We serve exclusively high-profile individuals. From <Link to="/who-we-serve/actors-entertainers" className="text-gold-light hover:underline">actors and entertainers</Link> to <Link to="/who-we-serve/executives-ceos" className="text-gold-light hover:underline">CEOs and executives</Link> — whatever your industry, we understand the unique reputational threats you face.
+            We serve exclusively high-profile individuals. From <Link to="/who-we-serve/actors-entertainers" className="text-link">actors and entertainers</Link> to <Link to="/who-we-serve/executives-ceos" className="text-link">CEOs and executives</Link> — whatever your industry, we understand the unique reputational threats you face.
           </p>
         </div>
       </section>
 
       <section className="py-[clamp(52px,7vw,80px)] bg-background">
         <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
-          <HubIntro intro={HUB_INTRO} faqs={HUB_FAQS} stats={[
-            { num: "7", label: "Audience specialisations" },
-            { num: "500+", label: "Public-figure clients" },
-            { num: "Since 2009", label: "Founded" },
-            { num: "24/7", label: "Crisis coverage" },
-          ]} />
+          <HubIntro intro={HUB_INTRO} faqs={HUB_FAQS}>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {audiencePages.map((aud, i) => (
-              <motion.article key={aud.slug} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.05 }}>
-                <Link to={`/who-we-serve/${aud.slug}`} className="block bg-card border border-border rounded-2xl p-6 hover:-translate-y-1 hover:shadow-md-custom transition-all group h-full">
-                  <div className="text-3xl mb-3">{aud.emoji}</div>
-                  <h2 className="font-body text-[16px] font-bold text-primary mb-2 group-hover:text-gold transition-colors">{aud.h1}</h2>
-                  <p className="text-sm text-ink-muted leading-relaxed mb-3">{aud.heroDesc.slice(0, 120)}...</p>
-                  <span className="text-sm font-semibold text-gold">See how we help →</span>
+              <article key={aud.slug}>
+                <Link to={`/who-we-serve/${aud.slug}`} className="block bg-card border border-border rounded-sm p-6 group h-full">
+                  <h2 className="font-body text-[16px] font-bold text-primary mb-2 group-hover:text-gold">{aud.h1}</h2>
+                  <p className="text-sm text-ink-muted leading-relaxed mb-3">{aud.heroDesc.split(/(?<=[.!?])\s/)[0]}</p>
+                  <span className="text-sm font-semibold text-gold">See how we help</span>
                 </Link>
-              </motion.article>
+              </article>
             ))}
           </div>
+          </HubIntro>
 
           <HubCrossLinks current="/who-we-serve" />
         </div>
       </section>
+      <CtaBanner />
     </PageLayout>
   );
 };

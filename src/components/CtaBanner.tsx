@@ -1,58 +1,15 @@
-import { Link } from "react-router-dom";
+import CtaPair from "./CtaPair";
 
-const CtaBanner = () => {
-  return (
-    <section className="bg-primary py-[clamp(52px,7vw,90px)] relative overflow-hidden" aria-label="Call to action">
-      <div
-        className="absolute inset-0 bg-gradient-to-br from-gold/[0.04] via-transparent to-gold/[0.025] pointer-events-none"
-        aria-hidden="true"
-      />
-      <div
-        className="absolute inset-0 pointer-events-none"
-        aria-hidden="true"
-        style={{
-          backgroundImage:
-            "linear-gradient(rgba(196,146,62,0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(196,146,62,0.02) 1px, transparent 1px)",
-          backgroundSize: "44px 44px",
-        }}
-      />
-      <div className="relative z-10 text-center max-w-[640px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="inline-flex items-center gap-1.5 text-[11px] font-bold tracking-[0.08em] uppercase text-gold border border-gold/25 rounded-full px-3 py-1 bg-gold/[0.06] mb-5">
-          Limited availability — we keep a small client list
-        </div>
-        <h2 className="font-display text-[clamp(1.625rem,3vw,2.5rem)] text-primary-foreground font-bold mb-3 tracking-tight">
-          The Longer You Wait, <em className="text-gold-light italic">the Harder It Gets.</em>
-        </h2>
-        <p className="text-primary-foreground/75 text-base leading-relaxed mb-4 max-w-[520px] mx-auto">
-          A reputation audit takes about 20 minutes and costs nothing. We'll show you exactly what's ranking, what's fixable, and what a realistic timeline looks like.
-        </p>
-
-        <div className="flex items-center justify-center gap-4 text-[11px] text-primary-foreground/60 mb-7 flex-wrap">
-          <span>Case-specific milestones</span>
-          <span>NDA before we start talking</span>
-          <span>No long-term contracts required</span>
-        </div>
-
-        <div className="flex items-center justify-center gap-3 flex-wrap">
-          <Link
-            to="/free-consultation"
-            className="inline-flex items-center gap-2 bg-gold text-primary-foreground px-7 py-3.5 rounded text-base font-bold shadow-gold hover:bg-gold-light hover:-translate-y-0.5 transition-all"
-          >
-            Get Your Free Reputation Audit
-          </Link>
-          <a
-            href="tel:+16462224346"
-            className="inline-flex items-center gap-2 border border-primary-foreground/30 text-primary-foreground px-7 py-3.5 rounded text-base font-medium hover:border-gold-light hover:text-gold-light transition-all"
-          >
-            Call Now: (646) 222-4346
-          </a>
-        </div>
-        <p className="text-[11px] text-primary-foreground/85 mt-4 tracking-[0.04em]">
-          Confidential · No obligation · NDA available
-        </p>
-      </div>
-    </section>
-  );
-};
+/** Closing band used at the end of every long page. */
+const CtaBanner = ({ title = "Find out what people see when they search your name", text = "The audit is free. You get a clear view of what is ranking, what can be fixed and what a realistic timeline looks like.", label }: { title?: string; text?: string; label?: string }) => (
+  <section className="bg-primary px-6 py-[clamp(44px,6vw,72px)]" aria-label="Free reputation audit">
+    <div className="max-w-[720px] mx-auto text-center">
+      <h2 className="font-display text-[clamp(1.9rem,3.4vw,2.8rem)] text-primary-foreground font-semibold leading-tight">{title}</h2>
+      <p className="mt-3 mb-7 text-lg leading-relaxed text-primary-foreground/80">{text}</p>
+      <CtaPair center label={label} />
+      <p className="mt-5 text-[15px] text-primary-foreground/75">Confidential. No obligation. NDA available.</p>
+    </div>
+  </section>
+);
 
 export default CtaBanner;

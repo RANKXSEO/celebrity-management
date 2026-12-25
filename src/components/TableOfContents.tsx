@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { slugifyHeading } from "@/lib/slugify";
 
 interface Props {
@@ -13,45 +12,18 @@ interface Props {
  * topical structure.
  */
 const TableOfContents = ({ headings, label = "On this page" }: Props) => {
-  const [open, setOpen] = useState(true);
   if (!headings || headings.length < 3) return null;
-
   return (
-    <nav
-      aria-label="Table of contents"
-      className="bg-card border border-border rounded-2xl p-5 mb-10"
-    >
-      <button
-        type="button"
-        onClick={() => setOpen(!open)}
-        className="flex items-center justify-between w-full text-left"
-        aria-expanded={open}
-      >
-        <span className="font-display text-base font-bold text-foreground">
-          {label}
-        </span>
-        <span
-          className={`text-gold text-lg transition-transform ${open ? "rotate-45" : ""}`}
-          aria-hidden="true"
-        >
-          +
-        </span>
-      </button>
-      {open && (
-        <ol className="mt-3 space-y-1.5 list-decimal list-inside marker:text-gold marker:font-bold">
+    <details className="toc faq border-y border-border mb-10" open>
+      <summary className="flex items-center justify-between gap-4 py-4 font-semibold">{label}<span className="faq-mark" aria-hidden="true" /></summary>
+      <nav aria-label="Table of contents">
+        <ol className="pb-4 sm:columns-2 gap-8">
           {headings.map((h) => (
-            <li key={h} className="text-sm">
-              <a
-                href={`#${slugifyHeading(h)}`}
-                className="text-muted-foreground hover:text-gold transition-colors"
-              >
-                {h}
-              </a>
-            </li>
+            <li key={h} className="break-inside-avoid"><a href={`#${slugifyHeading(h)}`} className="inline-block py-1.5 leading-snug text-muted-foreground underline decoration-border underline-offset-4 hover:text-gold">{h}</a></li>
           ))}
         </ol>
-      )}
-    </nav>
+      </nav>
+    </details>
   );
 };
 

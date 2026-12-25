@@ -1,0 +1,9 @@
+# Working on this site
+
+- Live pages contain no React. Anything interactive goes into `src/site.ts` or uses native HTML such as `<details>`.
+- Run `npm run check && npm test && npm run build && npm run audit && npm run links` before a push. The upload stops if one of them fails.
+- No success rates, client numbers, ratings, response times or client quotes without proof from the owner. Removal, rankings and AI answers are never promised.
+- A new page needs an entry in `scripts/keyword-map.json`, a title of up to 60 and a description of 70 to 155 characters, and links from at least three pages.
+- Moved pages get a line in `redirects` in `src/routes.tsx`.
+- Gold as text uses `text-gold`, which adapts to light and dark ground. Buttons use `btn btn-gold` or `btn btn-line`.
+- Design and conversion skills are in `.claude/skills` (sources in `.claude/skills/SOURCES.md`).

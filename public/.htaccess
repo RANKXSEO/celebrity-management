@@ -1,0 +1,75 @@
+Options -Indexes -MultiViews
+DirectorySlash Off
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+AddDefaultCharset UTF-8
+AddType image/webp .webp
+
+RewriteEngine On
+
+# Never touch SSL certificate checks (Let's Encrypt)
+RewriteRule ^\.well-known/ - [L]
+
+# While Apache is showing the error page, no rule may send the visitor elsewhere
+RewriteCond %{ENV:REDIRECT_STATUS} ^[45]
+RewriteRule ^ - [L]
+
+# Every redirect goes straight to the final address in ONE hop.
+# On the real domain the target starts with https://celebrity-reputation-management.com, on a test host it stays relative.
+RewriteCond %{HTTP_HOST} ^(www\.)?celebrity-reputation-management\.com\.?(:\d+)?$ [NC]
+RewriteRule ^ - [E=BASE:https://celebrity-reputation-management.com]
+
+
+
+# Moved pages
+# {{REDIRECTS}}
+
+# Home page has one address: /
+RewriteCond %{THE_REQUEST} \s/+index(\.html?|\.php)?/?[?\s] [OR]
+RewriteCond %{THE_REQUEST} \s//+[?\s]
+RewriteRule ^(index(\.html?|\.php)?/?)?$ %{ENV:BASE}/ [R=301,L]
+
+# The error page is not a page of its own
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteRule ^404(\.html?)?/?$ - [R=404,L]
+
+# One address per page: no .html, no slash at the end, no double slashes
+RewriteCond %{THE_REQUEST} \s[^?\s]*(\.html?/?|[^/\s]/+|//[^?\s]*)[?\s]
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+?)(\.html?)?/*$ %{ENV:BASE}/$1 [R=301,L]
+
+# Always https and without www
+RewriteCond %{HTTP_HOST} ^(www\.celebrity-reputation-management\.com|celebrity-reputation-management\.com\.)(:\d+)?$ [NC,OR]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{ENV:BASE} !^$
+RewriteRule ^(.*)$ %{ENV:BASE}/$1 [R=301,L]
+
+# Folders are not pages
+RewriteRule ^(assets|images|api)/?$ - [R=404,L]
+
+# Serve /services from services.html
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+?)$ /$1.html [L]
+
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=15552000" "expr=%{HTTPS} == 'on'"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "-[A-Za-z0-9_-]{8}\.(js|css|webp|jpg|png|svg|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "^(icon-|.*-(320|640|1280)\.webp)">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
+<IfModule mod_brotli.c>
+  AddOutputFilterByType BROTLI_COMPRESS text/html text/css text/plain text/xml application/xml application/javascript text/javascript application/json image/svg+xml
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/xml application/javascript text/javascript application/json image/svg+xml
+</IfModule>

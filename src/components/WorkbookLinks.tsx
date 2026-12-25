@@ -14,6 +14,6 @@ export default function WorkbookLinks() {
   if (!valid.length) return null;
   return <nav aria-label="Related topic guides" className="max-w-4xl mx-auto px-6 py-10 border-t border-border"><h2 className="font-display text-2xl mb-4">Related guidance</h2><ul className="grid sm:grid-cols-2 gap-3">{valid.map(to => {
     const label = labels[to] ?? servicePages.find(p => to === '/services/' + p.slug)?.h1 ?? solutionPages.find(p => to === '/solutions/' + p.slug)?.h1 ?? to.split('/').pop()?.replace(/-/g, ' ');
-    return <li key={to}><Link to={to} className="text-gold hover:underline">{label}</Link></li>;
+    return <li key={to}><Link to={to} className="text-link">{label}</Link></li>;
   })}</ul></nav>;
 }

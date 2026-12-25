@@ -47,9 +47,8 @@ const ContentRenderer = ({ content, className = "" }: ContentRendererProps) => {
           <a
             key={i}
             href={part.href}
-            className="text-gold hover:text-gold-light transition-colors underline-offset-2 hover:underline"
-            target="_blank"
-            rel="noopener noreferrer"
+            className="text-link"
+            rel="noopener"
           >
             {part.text}
           </a>
@@ -57,7 +56,7 @@ const ContentRenderer = ({ content, className = "" }: ContentRendererProps) => {
           <Link
             key={i}
             to={part.href}
-            className="text-gold hover:text-gold-light transition-colors underline-offset-2 hover:underline"
+            className="text-link"
           >
             {part.text}
           </Link>
