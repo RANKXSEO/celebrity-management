@@ -81,7 +81,7 @@ const AboutPage = () => {
                 { title: "Evidence and reporting", desc: "Record the affected URLs, queries and starting state. Agree a reporting cadence that distinguishes actions taken, responses received and changes actually observed." },
                 { title: "Crisis escalation", desc: "Define an approval contact, response hours, backup decision-maker and channels for urgent requests in the engagement terms. Do not assume an around-the-clock response or a fixed turnaround without a written agreement." },
               ].map((item) => (
-                <div key={item.title} className="bg-card border border-border rounded-sm p-5">
+                <div key={item.title} className="border-t border-border pt-4">
                   <h3 className="font-body text-[15px] font-bold text-foreground mb-1.5">{item.title}</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
                 </div>
@@ -96,15 +96,15 @@ const AboutPage = () => {
           </section>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
-            <Link to="/services" className="bg-card border border-border rounded-sm p-5 group">
+            <Link to="/services" className="group border-t-2 border-gold pt-4">
               <h3 className="font-body font-bold text-foreground group-hover:text-gold mb-1">Our Services</h3>
               <p className="text-sm text-muted-foreground">Explore our full range of <span className="text-gold">celebrity reputation management services</span></p>
             </Link>
-            <Link to="/who-we-serve" className="bg-card border border-border rounded-sm p-5 group">
+            <Link to="/who-we-serve" className="group border-t-2 border-gold pt-4">
               <h3 className="font-body font-bold text-foreground group-hover:text-gold mb-1">Who We Serve</h3>
               <p className="text-sm text-muted-foreground">Reputation management by <span className="text-gold">industry and profession</span></p>
             </Link>
-            <Link to="/blog" className="bg-card border border-border rounded-sm p-5 group">
+            <Link to="/blog" className="group border-t-2 border-gold pt-4">
               <h3 className="font-body font-bold text-foreground group-hover:text-gold mb-1">Expert Insights</h3>
               <p className="text-sm text-muted-foreground">Read our <span className="text-gold">celebrity reputation management blog</span></p>
             </Link>

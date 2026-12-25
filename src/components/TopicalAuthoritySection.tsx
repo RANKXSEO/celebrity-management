@@ -28,7 +28,7 @@ const pillars = [
   },
   {
     h3: "AI Search Reputation Management (GEO)",
-    body: "Generative Engine Optimisation reshapes the source material that ChatGPT, Gemini, Perplexity, and Copilot draw from when answering questions about you. There is no 'page two' in AI search — the first paragraph is everything.",
+    body: "Generative Engine Optimisation reshapes the source material that ChatGPT, Gemini, Perplexity, and Copilot draw from when answering questions about you. There is no 'page two' in AI search. The first paragraph is everything.",
     link: "/services/ai-search-reputation",
     cta: "Fix what AI says about you",
   },

@@ -61,13 +61,13 @@ const WhoWeServeHub = () => {
       <section className="py-[clamp(52px,7vw,80px)] bg-background">
         <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
           <HubIntro intro={HUB_INTRO} faqs={HUB_FAQS}>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-9">
             {audiencePages.map((aud, i) => (
               <article key={aud.slug}>
-                <Link to={`/who-we-serve/${aud.slug}`} className="block bg-card border border-border rounded-sm p-6 group h-full">
-                  <h2 className="font-body text-[16px] font-bold text-primary mb-2 group-hover:text-gold">{aud.h1}</h2>
-                  <p className="text-sm text-ink-muted leading-relaxed mb-3">{aud.heroDesc.split(/(?<=[.!?])\s/)[0]}</p>
-                  <span className="text-sm font-semibold text-gold">See how we help</span>
+                <Link to={`/who-we-serve/${aud.slug}`} className="group block h-full border-t-2 border-gold pt-4">
+                  <h2 className="font-display text-[1.4rem] font-semibold leading-tight mb-2 group-hover:text-gold">{aud.h1}</h2>
+                  <p className="text-base text-muted-foreground leading-relaxed mb-2">{aud.heroDesc.split(/(?<=[.!?])\s/)[0]}</p>
+                  <span className="text-link">See how we help</span>
                 </Link>
               </article>
             ))}

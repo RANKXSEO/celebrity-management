@@ -138,13 +138,13 @@ const BlogHub = () => {
       <section className="py-[clamp(52px,7vw,80px)] bg-background">
         <div className="max-w-[1000px] mx-auto px-4 sm:px-6 lg:px-8">
           <HubIntro intro={HUB_INTRO} faqs={HUB_FAQS}>
-          <div className="space-y-4">
+          <div>
             <nav aria-label="Reputation management topics" className="border-y border-border py-6 mb-8">
               <h2 className="font-display text-2xl mb-4">Browse by topic</h2>
               <ul className="grid sm:grid-cols-2 gap-3">{clusters.map(cluster => <li key={cluster.pillar}><Link to={cluster.pillar} className="text-link">{cluster.label}</Link></li>)}</ul>
             </nav>
             {blogPosts.map((post) => (
-              <Link key={post.slug} to={`/blog/${post.slug}`} className="flex gap-4 items-start bg-card border border-border rounded-sm p-5 group">
+              <Link key={post.slug} to={`/blog/${post.slug}`} className="group flex items-start gap-5 border-b border-border py-5">
                 {post.image && (
                   <img
                     src={`${post.image}-320.webp`}
