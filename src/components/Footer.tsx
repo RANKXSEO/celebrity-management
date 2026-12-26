@@ -7,7 +7,7 @@ const Footer = () => {
       <div className="wrap">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr] gap-12 mb-16">
           <div>
-            <Link to="/"><Logo /></Link>
+            <Link to="/"><Logo light /></Link>
             <p className="text-[15px] py-0.5 text-primary-foreground/80 leading-relaxed mt-4 mb-6">
               Specialist <Link to="/services" className="text-link">online reputation management services</Link> for celebrities, athletes, executives, entrepreneurs and businesses. Serving the <strong className="text-primary-foreground/80">United States</strong> and international clients.
             </p>
