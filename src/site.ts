@@ -1,5 +1,6 @@
-// The only script on the live site: phone menu, enquiry form, phone table of contents. Pages work without it.
+// The only script on the live site: phone menu, enquiry form, visit statistics. Pages work without it.
 import "./index.css";
+import { track } from "./analytics";
 
 const menu = document.querySelector<HTMLButtonElement>("[data-menu]");
 const panel = document.getElementById("phone-menu");
@@ -27,6 +28,7 @@ document.querySelectorAll<HTMLFormElement>("form[data-enquiry]").forEach((form) 
       const res = await fetch(form.action, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(Object.fromEntries(new FormData(form))) });
       const body = await res.json().catch(() => ({}));
       if (!res.ok || !body.success) throw new Error(body.error);
+      track("generate_lead", { page: location.pathname });
       const done = document.createElement("div");
       done.className = "bg-card border-2 border-accent p-8";
       done.tabIndex = -1;

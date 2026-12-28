@@ -15,7 +15,7 @@ const PrivacyPolicy = () => {
           <h1 className="page-title">
             Privacy Policy
           </h1>
-          <p className="text-muted-foreground text-sm">Last updated: December 25, 2026</p>
+          <p className="text-muted-foreground text-sm">Last updated: December 28, 2026</p>
         </div>
       </section>
 
@@ -31,8 +31,8 @@ const PrivacyPolicy = () => {
             <div>
               <h2 className="font-display text-xl font-bold mb-3">2. Information We Collect</h2>
               <p><strong>Personal Information You Provide:</strong> When you submit our contact or consultation forms, we collect your name, email address, phone number (if you enter it), how urgent the matter is, the page you wrote from and the details you share. The request is sent to us by email and stored on our web server, in a folder that is not reachable from the internet. All submissions are treated as strictly confidential.</p>
-              <p className="mt-2"><strong>Automatically Collected Information:</strong> We may collect your IP address, browser type, operating system, device identifiers, referring URLs, pages visited, and timestamps through standard web server logs kept by our hosting provider. We do not use analytics tools on this website.</p>
-              <p className="mt-2"><strong>Cookies and Tracking Technologies:</strong> This website does not set cookies and does not store anything in your browser. Fonts and images come from our own server, not from third parties.</p>
+              <p className="mt-2"><strong>Automatically Collected Information:</strong> We may collect your IP address, browser type, operating system, device identifiers, referring URLs, pages visited, and timestamps through standard web server logs kept by our hosting provider. Outside Europe we also use Google Analytics, as described next.</p>
+              <p className="mt-2"><strong>Cookies and Tracking Technologies:</strong> We use Google Analytics to count visits, pages viewed, form requests and clicks on our phone number and email address. It sets two cookies (_ga and _ga_T7EV6Q22M6) that last up to two years and sends your IP address, browser details and the page address to Google. We never send your name, your contact details or what you write in a form, and we have switched off advertising features. If your device is set to a European time zone, Google Analytics is not loaded and no cookie is set. Fonts and images come from our own server.</p>
               <p className="mt-2"><strong>Third-Party Data:</strong> We may receive information from publicly available sources during the course of our reputation management services. This data is used solely for the purposes of client engagements and is subject to all confidentiality protections described herein.</p>
             </div>
 
@@ -144,7 +144,7 @@ const PrivacyPolicy = () => {
 
             <div>
               <h2 className="font-display text-xl font-bold mb-3">12. Cookies Policy</h2>
-              <p>This website does not use cookies. If that changes, we will describe each cookie here and ask for your consent where the law requires it.</p>
+              <p>The only cookies on this website are _ga and _ga_T7EV6Q22M6 from Google Analytics. They tell repeat visits apart and last up to two years. They are not set on devices with a European time zone. You can block or delete them in your browser, or install <a href="https://tools.google.com/dlpage/gaoptout" className="text-link">Google's opt-out add-on</a>. The site works the same without them.</p>
             </div>
 
             <div>
