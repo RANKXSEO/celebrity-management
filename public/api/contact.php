@@ -5,6 +5,7 @@ declare(strict_types=1);
 const RECIPIENT = 'contact@celebrity-reputation-management.com';
 const SENDER = 'contact@celebrity-reputation-management.com'; // must exist as a mailbox at All-Inkl
 const URGENCY = ['crisis' => 'Happening now', 'week' => 'Within a week', 'planning' => 'Planning ahead'];
+const KEEP = '-24 months'; // older requests are deleted, as the privacy policy says
 const WAIT_SECONDS = 20;
 
 header('Cache-Control: no-store');
@@ -79,12 +80,32 @@ if (is_file($stamp) && time() - (int) filemtime($stamp) < WAIT_SECONDS) {
 // Leading = + - @ would run as a formula when the CSV is opened in Excel.
 $csv = array_map(static fn(string $v): string => preg_match('/^[=+\-@]/', $v) ? "'" . $v : $v, array_values($lead));
 $saved = false;
-if ($fh = @fopen($dir . '/leads.csv', 'ab')) {
+if ($fh = @fopen($dir . '/leads.csv', 'c+b')) {
     if (flock($fh, LOCK_EX)) {
-        if ((fstat($fh)['size'] ?? 0) === 0) {
+        $limit = strtotime(KEEP);
+        $keep = [];
+        $old = 0;
+        while (($row = fgetcsv($fh, null, ',', '"', '')) !== false) {
+            $time = $row === [null] ? false : strtotime((string) $row[0]);
+            if ($keep !== [] && $time !== false && $time < $limit) {
+                $old++;
+            } elseif ($row !== [null]) {
+                $keep[] = $row;
+            }
+        }
+        if ($old > 0) {
+            rewind($fh);
+            ftruncate($fh, 0);
+            foreach ($keep as $row) {
+                fputcsv($fh, $row, ',', '"', '');
+            }
+        }
+        fseek($fh, 0, SEEK_END);
+        if ($keep === []) {
             fputcsv($fh, array_merge(['date'], array_keys($lead)), ',', '"', '');
         }
         $saved = fputcsv($fh, array_merge([date('c')], $csv), ',', '"', '') !== false;
+        fflush($fh);
         flock($fh, LOCK_UN);
     }
     fclose($fh);

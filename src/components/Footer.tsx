@@ -77,9 +77,10 @@ const Footer = () => {
           <div className="text-[15px] text-primary-foreground/85">
             © {new Date().getFullYear()} Celebrity Reputation Management Agency. All rights reserved.
           </div>
-          <div className="flex gap-6">
+          <div className="flex flex-wrap gap-x-6 gap-y-3">
             <Link to="/privacy-policy" className="text-[15px] text-primary-foreground/85 hover:text-primary-foreground/75">Privacy Policy</Link>
             <Link to="/terms-of-service" className="text-[15px] text-primary-foreground/85 hover:text-primary-foreground/75">Terms of Service</Link>
+            <button type="button" data-cookie-settings className="text-[15px] text-primary-foreground/85 hover:text-primary-foreground/75">Cookie settings</button>
           </div>
         </div>
 

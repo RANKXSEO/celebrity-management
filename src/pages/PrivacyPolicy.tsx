@@ -25,14 +25,14 @@ const PrivacyPolicy = () => {
             <div>
               <h2 className="font-display text-xl font-bold mb-3">1. Introduction</h2>
               <p>Celebrity Reputation Management Agency ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website <strong>celebrity-reputation-management.com</strong> or engage our services.</p>
-              <p className="mt-2">By using our website or services, you consent to the practices described in this policy. If you do not agree, please discontinue use of our site.</p>
+              <p className="mt-2">You can read the whole website without telling us anything about you.</p>
             </div>
 
             <div>
               <h2 className="font-display text-xl font-bold mb-3">2. Information We Collect</h2>
               <p><strong>Personal Information You Provide:</strong> When you submit our contact or consultation forms, we collect your name, email address, phone number (if you enter it), how urgent the matter is, the page you wrote from and the details you share. The request is sent to us by email and stored on our web server, in a folder that is not reachable from the internet. All submissions are treated as strictly confidential.</p>
-              <p className="mt-2"><strong>Automatically Collected Information:</strong> We may collect your IP address, browser type, operating system, device identifiers, referring URLs, pages visited, and timestamps through standard web server logs kept by our hosting provider. Outside Europe we also use Google Analytics, as described next.</p>
-              <p className="mt-2"><strong>Cookies and Tracking Technologies:</strong> We use Google Analytics to count visits, pages viewed, form requests and clicks on our phone number and email address. It sets two cookies (_ga and _ga_T7EV6Q22M6) that last up to two years and sends your IP address, browser details and the page address to Google. We never send your name, your contact details or what you write in a form, and we have switched off advertising features. If your device is set to a European time zone, Google Analytics is not loaded and no cookie is set. Fonts and images come from our own server.</p>
+              <p className="mt-2"><strong>Automatically Collected Information:</strong> We may collect your IP address, browser type, operating system, device identifiers, referring URLs, pages visited, and timestamps through standard web server logs kept by our hosting provider. The logs are kept by ALL-INKL.COM, Neue Medien Münnich, in Germany. They are needed to deliver the website and to protect it against attacks.</p>
+              <p className="mt-2"><strong>Cookies and Tracking Technologies:</strong> We use Google Analytics only as described in section 12. In Europe nothing is loaded from Google before you agree. Fonts and images come from our own server.</p>
               <p className="mt-2"><strong>Third-Party Data:</strong> We may receive information from publicly available sources during the course of our reputation management services. This data is used solely for the purposes of client engagements and is subject to all confidentiality protections described herein.</p>
             </div>
 
@@ -40,10 +40,10 @@ const PrivacyPolicy = () => {
               <h2 className="font-display text-xl font-bold mb-3">3. Legal Basis for Processing (GDPR / UK GDPR)</h2>
               <p>Where applicable under the General Data Protection Regulation (GDPR) or UK GDPR, we process your personal data on the following legal bases:</p>
               <ul className="list-disc pl-6 space-y-1.5 mt-2">
-                <li><strong>Consent:</strong> When you voluntarily submit a form or subscribe to communications</li>
-                <li><strong>Contractual Necessity:</strong> When processing is necessary to perform our services under an engagement agreement</li>
-                <li><strong>Legitimate Interest:</strong> For website security and fraud prevention, balanced against your privacy rights</li>
-                <li><strong>Legal Obligation:</strong> When we are required to retain or disclose data under applicable law</li>
+                <li><strong>Consent (Art. 6(1)(a)):</strong> For Google Analytics, if you press “Accept”</li>
+                <li><strong>Contract (Art. 6(1)(b)):</strong> To answer your request, prepare an offer and perform our services</li>
+                <li><strong>Legitimate interest (Art. 6(1)(f)):</strong> For website security and fraud prevention, balanced against your privacy rights</li>
+                <li><strong>Legal obligation (Art. 6(1)(c)):</strong> When we are required to retain or disclose data under applicable law</li>
               </ul>
             </div>
 
@@ -63,20 +63,16 @@ const PrivacyPolicy = () => {
 
             <div>
               <h2 className="font-display text-xl font-bold mb-3">5. Confidentiality</h2>
-              <p>We understand the highly sensitive nature of reputation management. All client enquiries are treated with the highest level of confidentiality. Upon engagement, a mutual Non-Disclosure Agreement (NDA) is executed before any substantive discussion takes place. We do not maintain a public client list and have never disclosed a client's identity without their explicit prior consent.</p>
-              <p className="mt-2">All team members are bound by confidentiality agreements, and access to client data is restricted on a need-to-know basis. We employ role-based access controls and audit trails for all client data access.</p>
+              <p>We understand the highly sensitive nature of reputation management. Enquiries are treated as confidential. You can have a Non-Disclosure Agreement (NDA) signed before you share details. We do not publish a client list and do not name clients without their consent.</p>
             </div>
 
             <div>
               <h2 className="font-display text-xl font-bold mb-3">6. Data Security</h2>
-              <p>We implement industry-standard and enterprise-grade security measures to protect your information, including:</p>
+              <p>This is what protects your data on this website:</p>
               <ul className="list-disc pl-6 space-y-1.5 mt-2">
-                <li>TLS/SSL encryption for all data transmitted between your browser and our servers</li>
-                <li>Encryption at rest for all stored personal data</li>
-                <li>Regular security audits and vulnerability assessments</li>
-                <li>Multi-factor authentication for all internal systems</li>
-                <li>Access controls and audit logs for client data</li>
-                <li>Employee security training and background checks</li>
+                <li>Every page and every form is sent encrypted (HTTPS)</li>
+                <li>Requests are stored in a folder that cannot be opened from the internet</li>
+                <li>Limits against automated and repeated form requests, for which a scrambled form of your IP address is kept for a short time</li>
               </ul>
               <p className="mt-2">However, no method of electronic transmission or storage is 100% secure, and we cannot guarantee absolute security. In the event of a data breach, we will notify affected individuals and relevant authorities in accordance with applicable law.</p>
             </div>
@@ -85,7 +81,7 @@ const PrivacyPolicy = () => {
               <h2 className="font-display text-xl font-bold mb-3">7. Data Retention</h2>
               <p>We retain personal information only for as long as necessary to fulfil the purposes outlined in this policy, unless a longer retention period is required by law. Specific retention periods include:</p>
               <ul className="list-disc pl-6 space-y-1.5 mt-2">
-                <li><strong>Contact form submissions:</strong> Retained for up to 24 months unless you request earlier deletion</li>
+                <li><strong>Contact form submissions:</strong> Deleted after 24 months at the latest, or earlier if you ask us to</li>
                 <li><strong>Client engagement data:</strong> Retained for the duration of the engagement plus 7 years for legal and regulatory compliance</li>
                 <li><strong>Financial records:</strong> Retained for 7 years as required by tax and accounting regulations</li>
               </ul>
@@ -123,28 +119,31 @@ const PrivacyPolicy = () => {
 
             <div>
               <h2 className="font-display text-xl font-bold mb-3">10. International Data Transfers</h2>
-              <p>We operate in the United States, United Kingdom, and internationally. Your information may be transferred to and processed in countries other than your own. We ensure appropriate safeguards are in place in accordance with applicable data protection laws, including:</p>
-              <ul className="list-disc pl-6 space-y-1.5 mt-2">
-                <li>Standard Contractual Clauses (SCCs) approved by the European Commission</li>
-                <li>UK International Data Transfer Agreements (IDTAs) where applicable</li>
-                <li>Ensuring receiving countries provide adequate levels of data protection</li>
-              </ul>
+              <p>Our web server is in Germany. If Google Analytics is active, Google may process data in the USA. Google LLC is certified under the EU-US Data Privacy Framework. Other data is transferred to another country only if it is needed for your request or our contract with you.</p>
             </div>
 
             <div>
               <h2 className="font-display text-xl font-bold mb-3">11. Third-Party Services and Sharing</h2>
               <p>We may share your information with the following categories of third parties, solely for the purposes described in this policy:</p>
               <ul className="list-disc pl-6 space-y-1.5 mt-2">
-                <li><strong>Service providers:</strong> Hosting, email delivery, and payment processing partners who are contractually bound to protect your data</li>
+                <li><strong>Service providers:</strong> Hosting and email (ALL-INKL.COM), Google for Analytics as described in section 12, and payment providers if you become a client</li>
                 <li><strong>Professional advisors:</strong> Legal counsel, accountants, and auditors under professional confidentiality obligations</li>
                 <li><strong>Law enforcement:</strong> When required by law, subpoena, or court order</li>
               </ul>
               <p className="mt-2">We do not share client data with other clients, competitors, media outlets, or any party outside the scope of our engagement.</p>
             </div>
 
-            <div>
-              <h2 className="font-display text-xl font-bold mb-3">12. Cookies Policy</h2>
-              <p>The only cookies on this website are _ga and _ga_T7EV6Q22M6 from Google Analytics. They tell repeat visits apart and last up to two years. They are not set on devices with a European time zone. You can block or delete them in your browser, or install <a href="https://tools.google.com/dlpage/gaoptout" className="text-link">Google's opt-out add-on</a>. The site works the same without them.</p>
+            <div id="cookies">
+              <h2 className="font-display text-xl font-bold mb-3">12. Cookies and Google Analytics</h2>
+              <p>We would like to know which pages are read and whether people contact us. For this we use Google Analytics from Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. It counts visits, pages viewed, form requests and clicks on our phone number and email address. We never send your name, your contact details or what you write in a form, and advertising features are switched off.</p>
+              <ul className="list-disc pl-6 space-y-1.5 mt-2">
+                <li><strong>In Europe:</strong> Nothing is loaded from Google until you press “Accept”. We recognize this by the time zone of your device. If your device hides it, we ask as well.</li>
+                <li><strong>Elsewhere:</strong> Visits are counted unless you say no in the cookie settings. If your browser sends the Global Privacy Control signal, we treat it as a no.</li>
+                <li><strong>Cookies:</strong> _ga and _ga_T7EV6Q22M6 tell repeat visits apart and last up to two years. Google keeps the event data for 14 months.</li>
+                <li><strong>Your answer:</strong> It is stored in your browser under the name “cookie-choice” for six months, so that we do not ask on every page. This is technically necessary.</li>
+              </ul>
+              <p className="mt-2">You can change your mind at any time, and the cookies are then deleted. The website works the same either way.</p>
+              <p className="mt-4"><button type="button" data-cookie-settings className="btn btn-small btn-main">Open cookie settings</button></p>
             </div>
 
             <div>
@@ -159,12 +158,12 @@ const PrivacyPolicy = () => {
 
             <div>
               <h2 className="font-display text-xl font-bold mb-3">15. Changes to This Policy</h2>
-              <p>We may update this Privacy Policy from time to time. Material changes will be posted on this page with an updated "Last updated" date. Where required by law, we will notify you directly of significant changes. Continued use of our website after changes constitutes acceptance of the revised policy.</p>
+              <p>We update this page when the website or the law changes. The date at the top shows the latest version.</p>
             </div>
 
             <div>
-              <h2 className="font-display text-xl font-bold mb-3">16. Data Protection Officer</h2>
-              <p>For GDPR and UK GDPR purposes, our designated Data Protection contact can be reached at:</p>
+              <h2 className="font-display text-xl font-bold mb-3">16. Privacy Contact</h2>
+              <p>For all questions about your data, write or call:</p>
               <p className="mt-2">
                 <strong>Email:</strong> <a href="mailto:contact@celebrity-reputation-management.com" className="text-link">contact@celebrity-reputation-management.com</a><br />
                 <strong>Phone:</strong> <a href="tel:+16462224346" className="text-link">(646) 222-4346</a>
@@ -175,9 +174,9 @@ const PrivacyPolicy = () => {
               <h2 className="font-display text-xl font-bold mb-3">17. Complaints</h2>
               <p>If you are not satisfied with our response to a privacy concern, you have the right to lodge a complaint with a supervisory authority:</p>
               <ul className="list-disc pl-6 space-y-1.5 mt-2">
-                <li><strong>UK:</strong> Information Commissioner's Office (ICO) — <a href="https://ico.org.uk" target="_blank" rel="noopener noreferrer" className="text-link">ico.org.uk</a></li>
+                <li><strong>UK:</strong> Information Commissioner's Office (ICO), <a href="https://ico.org.uk" target="_blank" rel="noopener noreferrer" className="text-link">ico.org.uk</a></li>
                 <li><strong>EU:</strong> Your local Data Protection Authority</li>
-                <li><strong>US:</strong> Federal Trade Commission (FTC) — <a href="https://ftc.gov" target="_blank" rel="noopener noreferrer" className="text-link">ftc.gov</a></li>
+                <li><strong>US:</strong> Federal Trade Commission (FTC), <a href="https://ftc.gov" target="_blank" rel="noopener noreferrer" className="text-link">ftc.gov</a></li>
               </ul>
             </div>
 
